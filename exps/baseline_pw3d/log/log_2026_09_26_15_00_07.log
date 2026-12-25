@@ -1,0 +1,113 @@
+[2026-09-26 15:00:15,332] INFO: {
+    "abs_dir": "D:\\siMLPe\\exps\\baseline_pw3d",
+    "amass_anno_dir": "D:\\siMLPe\\data/amass/",
+    "batch_size": 32,
+    "cos_lr_max": 0.0003,
+    "cos_lr_min": 5e-08,
+    "cos_lr_total_iters": 60000,
+    "data_aug": true,
+    "deriv_input": true,
+    "deriv_output": true,
+    "link_log_file": "D:\\siMLPe\\exps\\baseline_pw3d\\log/log_last.log",
+    "link_val_log_file": "D:\\siMLPe\\exps\\baseline_pw3d\\log/val_last.log",
+    "log_dir": "D:\\siMLPe\\exps\\baseline_pw3d\\log",
+    "log_file": "D:\\siMLPe\\exps\\baseline_pw3d\\log/log_2026_09_26_15_00_07.log",
+    "model_pth": null,
+    "motion": {
+        "amass_input_length": 50,
+        "amass_input_length_dct": 50,
+        "amass_target_length_eval": 25,
+        "amass_target_length_train": 25,
+        "dim": 69,
+        "pw3d_input_length": 50,
+        "pw3d_input_length_dct": 50,
+        "pw3d_target_length": 25,
+        "pw3d_target_length_eval": 25,
+        "pw3d_target_length_train": 25
+    },
+    "motion_fc_in": {
+        "activation": "relu",
+        "in_features": 69,
+        "init_w_trunc_normal": false,
+        "out_features": 69,
+        "temporal_fc": false,
+        "with_norm": false
+    },
+    "motion_fc_out": {
+        "activation": "relu",
+        "in_features": 69,
+        "init_w_trunc_normal": true,
+        "out_features": 69,
+        "temporal_fc": false,
+        "with_norm": false
+    },
+    "motion_mlp": {
+        "hidden_dim": 69,
+        "norm_axis": "spatial",
+        "num_layers": 48,
+        "seq_len": 50,
+        "spatial_fc_only": false,
+        "with_normalization": true
+    },
+    "num_workers": 8,
+    "post_dct": false,
+    "pre_dct": false,
+    "print_every": 100,
+    "pw3d_anno_dir": "D:\\siMLPe\\data/3dpw/sequenceFiles/",
+    "repo_name": "siMLPe",
+    "root_dir": "D:\\siMLPe",
+    "save_every": 5000,
+    "seed": 888,
+    "shift_step": 5,
+    "snapshot_dir": "D:\\siMLPe\\exps\\baseline_pw3d\\log\\snapshot",
+    "this_dir": "baseline_pw3d",
+    "use_relative_loss": true,
+    "val_log_file": "D:\\siMLPe\\exps\\baseline_pw3d\\log/val_2026_09_26_15_00_07.log",
+    "weight_decay": 0.0001
+}
+[2026-09-26 15:07:30,526] INFO: Iter 100 Summary: 
+[2026-09-26 15:07:30,528] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.11183517552912235
+[2026-09-26 15:14:37,210] INFO: Iter 200 Summary: 
+[2026-09-26 15:14:37,211] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.10400986097753048
+[2026-09-26 15:21:44,574] INFO: Iter 300 Summary: 
+[2026-09-26 15:21:44,574] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09858658917248249
+[2026-09-26 15:28:58,344] INFO: Iter 400 Summary: 
+[2026-09-26 15:28:58,344] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09691462457180024
+[2026-09-26 15:36:10,902] INFO: Iter 500 Summary: 
+[2026-09-26 15:36:10,902] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09573474533855915
+[2026-09-26 15:43:25,470] INFO: Iter 600 Summary: 
+[2026-09-26 15:43:25,470] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09498322173953057
+[2026-09-26 15:50:40,722] INFO: Iter 700 Summary: 
+[2026-09-26 15:50:40,722] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09325442209839821
+[2026-09-26 15:57:52,136] INFO: Iter 800 Summary: 
+[2026-09-26 15:57:52,136] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09512196220457554
+[2026-09-26 16:04:47,904] INFO: Iter 900 Summary: 
+[2026-09-26 16:04:47,904] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09298126347362995
+[2026-09-26 16:11:47,505] INFO: Iter 1000 Summary: 
+[2026-09-26 16:11:47,505] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09217439509928227
+[2026-09-26 16:18:42,825] INFO: Iter 1100 Summary: 
+[2026-09-26 16:18:42,825] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09269933059811591
+[2026-09-26 16:25:40,189] INFO: Iter 1200 Summary: 
+[2026-09-26 16:25:40,189] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09270269051194191
+[2026-09-26 16:32:36,221] INFO: Iter 1300 Summary: 
+[2026-09-26 16:32:36,221] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09059400863945484
+[2026-09-26 16:39:27,972] INFO: Iter 1400 Summary: 
+[2026-09-26 16:39:27,972] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09060190498828888
+[2026-09-26 16:47:30,713] INFO: Iter 1500 Summary: 
+[2026-09-26 16:47:30,715] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.08948545217514038
+[2026-09-26 16:55:49,220] INFO: Iter 1600 Summary: 
+[2026-09-26 16:55:49,220] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09033809781074524
+[2026-09-26 17:04:09,688] INFO: Iter 1700 Summary: 
+[2026-09-26 17:04:09,688] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09027311094105243
+[2026-09-26 17:12:31,549] INFO: Iter 1800 Summary: 
+[2026-09-26 17:12:31,552] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.09019937343895436
+[2026-09-26 17:20:46,996] INFO: Iter 1900 Summary: 
+[2026-09-26 17:20:46,996] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.08839613378047943
+[2026-09-26 17:29:20,409] INFO: Iter 2000 Summary: 
+[2026-09-26 17:29:20,410] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.0888341098278761
+[2026-09-26 17:37:32,398] INFO: Iter 2100 Summary: 
+[2026-09-26 17:37:32,402] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.08970004938542843
+[2026-09-26 17:45:35,503] INFO: Iter 2200 Summary: 
+[2026-09-26 17:45:35,505] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.08890479885041713
+[2026-09-26 17:53:28,978] INFO: Iter 2300 Summary: 
+[2026-09-26 17:53:28,978] INFO: 	 lr: 0.00030000000000000073 	 Training loss: 0.08957085832953453

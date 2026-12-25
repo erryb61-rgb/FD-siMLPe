@@ -1,0 +1,36 @@
+{
+  "split": "validation",
+  "subject": "S11",
+  "total_windows": 3840,
+  "samples_per_action": {
+    "walking": 256,
+    "eating": 256,
+    "smoking": 256,
+    "discussion": 256,
+    "directions": 256,
+    "greeting": 256,
+    "phoning": 256,
+    "posing": 256,
+    "purchases": 256,
+    "sitting": 256,
+    "sittingdown": 256,
+    "takingphoto": 256,
+    "waiting": 256,
+    "walkingdog": 256,
+    "walkingtogether": 256
+  },
+  "stored_sequences": 30,
+  "history_shape": [
+    50,
+    32,
+    3
+  ],
+  "future_shape": [
+    25,
+    32,
+    3
+  ],
+  "units": "meters",
+  "fps": 25,
+  "status": "DATA_CHECK_ONLY_NO_MODEL_EVALUATION"
+}

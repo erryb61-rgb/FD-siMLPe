@@ -1,0 +1,72 @@
+{
+  "baseline": {
+    "parameters": 137580,
+    "hidden_dim": 66,
+    "status": "not_trained"
+  },
+  "lie": {
+    "parameters": 140946,
+    "hidden_dim": 66,
+    "status": "not_trained"
+  },
+  "wide": {
+    "parameters": 178466,
+    "hidden_dim": 200,
+    "status": "not_trained"
+  },
+  "kinematic": {
+    "parameters": 140946,
+    "hidden_dim": 66,
+    "status": "not_trained"
+  },
+  "grouped_only": {
+    "parameters": 155301,
+    "hidden_dim": 200,
+    "status": "not_trained"
+  },
+  "frontend": {
+    "parameters": 155734,
+    "hidden_dim": 200,
+    "status": "not_trained"
+  },
+  "interleaved": {
+    "parameters": 174981,
+    "hidden_dim": 200,
+    "status": "not_trained"
+  },
+  "multihyp": {
+    "parameters": 154212,
+    "hidden_dim": 66,
+    "status": "not_trained"
+  },
+  "full": {
+    "parameters": 215212,
+    "hidden_dim": 200,
+    "status": "not_trained"
+  },
+  "identity": {
+    "parameters": 215212,
+    "hidden_dim": 200,
+    "status": "not_trained"
+  },
+  "matched_fc": {
+    "parameters": 215396,
+    "hidden_dim": 194,
+    "status": "not_trained"
+  },
+  "full_reg_0.0": {
+    "parameters": 215212,
+    "hidden_dim": 200,
+    "status": "not_trained"
+  },
+  "full_reg_1e-07": {
+    "parameters": 215212,
+    "hidden_dim": 200,
+    "status": "not_trained"
+  },
+  "full_reg_1e-05": {
+    "parameters": 215212,
+    "hidden_dim": 200,
+    "status": "not_trained"
+  }
+}

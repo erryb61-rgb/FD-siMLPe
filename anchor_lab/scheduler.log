@@ -1,0 +1,6 @@
+traintrain R1_2026 cuda:0
+train R2_2026 train R3_2026 cuda:0
+traintraincuda:0 D_2026 C2_2026  
+ cuda:0cuda:0C1_2026
+
+ cuda:0

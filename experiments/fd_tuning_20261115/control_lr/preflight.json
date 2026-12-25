@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "initial_state_exact": true,
+  "rng_exact": true,
+  "adam_three_updates_equivalent": true,
+  "full_multiplier2_resume_exact": true
+}

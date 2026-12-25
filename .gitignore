@@ -1,0 +1,66 @@
+# Dataset contents (keep split definitions and Python dataset loaders)
+/data/*
+!/data/amass_*.txt
+!/data/h36m_*.txt
+/datasets/
+/body_models/
+*.npy
+*.npz
+
+# Checkpoints and model weights
+checkpoints/
+checkpoint/
+*.pth
+*.pt
+*.ckpt
+*.pth.tar
+*.safetensors
+*.onnx
+*.pkl
+
+# Local environments and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vs/
+/.round2_deps/
+/.runtime_fd/
+/tmp/
+*.pid
+*.lock
+events.out.tfevents.*
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Credentials
+.env
+.env.*
+*.env
+.ssh/
+.aws/
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+id_ecdsa*
+id_dsa*
+*secret*
+*credential*
+*api_key*
+*apikey*
+*private_key*
+token.*
+*.token
+
+# Above 50 MB (also checked by the local pre-commit hook)
+/experiments/fd_next_20261109/results/paired_per_joint.csv

@@ -1,0 +1,89 @@
+--- lib/models/fd_simlpe.py
++++ lib/models/fd_simlpe.py
+@@ -65,6 +65,30 @@
+         return F.softplus(d)*mask, F.softplus(k)*pair_valid, torch.tanh(c)*pair_valid
+ 
+ 
++
++class SplitOutput(nn.Module):
++    def __init__(self, original, control_rows):
++        super().__init__()
++        self.control = nn.Linear(original.in_features, control_rows)
++        self.roots = nn.Linear(original.in_features, original.out_features-control_rows)
++        with torch.no_grad():
++            self.control.weight.copy_(original.weight[:control_rows])
++            self.control.bias.copy_(original.bias[:control_rows])
++            self.roots.weight.copy_(original.weight[control_rows:])
++            self.roots.bias.copy_(original.bias[control_rows:])
++
++    @property
++    def weight(self):
++        return torch.cat((self.control.weight, self.roots.weight))
++
++    @property
++    def bias(self):
++        return torch.cat((self.control.bias, self.roots.bias))
++
++    def forward(self, x):
++        # Keep one GEMM to preserve original forward summation order.
++        return F.linear(x, self.weight, self.bias)
++
+ class FDSiMLPe(nn.Module):
+     """Meters in/out. Ordinary FC/LN backbone: no full-network equivariance claim."""
+     def __init__(self, config):
+@@ -91,6 +115,10 @@
+         if self.mode in ('free_control', 'damping', 'potential', 'full'):
+             # Same parameter budget in all four dynamics ablations.
+             self.dynamics_head = HistoryDynamicsHead(self.skeleton)
++
++        if config.get('control_lr_multiplier', 1.) != 1. or config.get('split_output', False):
++            with torch.random.fork_rng(devices=[]):
++                self.backbone.motion_fc_out = SplitOutput(self.backbone.motion_fc_out, 3*self.k)
+ 
+     def forward(self, x_obs, horizon=None, observed_context=None):
+         horizon = self.config['output_length'] if horizon is None else horizon
+--- exps/fd_simlpe_h36m/train.py
++++ exps/fd_simlpe_h36m/train.py
+@@ -46,7 +46,8 @@
+             saved.write_bytes(p.read_bytes())
+     initial_rng = rng_state()
+     model = FDSiMLPe(config).to(device)
+-    optimizer = torch.optim.Adam(model.parameters(), lr=config['learning_rate'], weight_decay=config['weight_decay'])
++    from control_optimizer import build_optimizer
++    optimizer = build_optimizer(model, config)
+     train = FDH36M(resolve_path(config['data_root']), 'train', config['input_length'], config['output_length'], config['data_aug'])
+     val = FDH36M(resolve_path(config['data_root']), 'validation', config['input_length'], 25)
+     sampler = ReplayBatchSampler(len(train), config['batch_size'], config.get('seed_dataloader', config['seed']))
+@@ -76,7 +77,7 @@
+             model.train()
+             lr = config['learning_rate_after'] if iteration > config['lr_drop'] else config['learning_rate']
+             for group in optimizer.param_groups:
+-                group['lr'] = lr
++                group['lr'] = lr * group.get('lr_multiplier', 1.)
+             optimizer.zero_grad(set_to_none=True)
+             totals = {}
+             for _ in range(accum):
+--- exps/fd_simlpe_h36m/diagnosis_stats.py
++++ exps/fd_simlpe_h36m/diagnosis_stats.py
+@@ -2,6 +2,12 @@
+ import torch
+ from lib.models.fd_dynamics import potential
+ from lib.geometry.so3 import tangent
++
++def output_gradient(model):
++    layer = model.backbone.motion_fc_out
++    if hasattr(layer, 'control'):
++        return torch.sqrt(layer.control.weight.grad.square().sum()+layer.roots.weight.grad.square().sum()).item()
++    return layer.weight.grad.norm().item()
+ 
+ @torch.no_grad()
+ def record(output, model, result, history, losses, iteration):
+@@ -15,7 +21,7 @@
+     encoded=model.encoder(history.to(raw.device))
+     previous=torch.cat((encoded['u'][:,-1:],aux['u'][:,:-1]),1)
+     row=dict(iteration=iteration,losses=losses,mean_d=aux['damping'].mean().item(),mean_kappa=aux['kappa'].mean().item(),
+-             mean_c=aux['preferred_cos'].mean().item(),output_grad_norm=model.backbone.motion_fc_out.weight.grad.norm().item())
++             mean_c=aux['preferred_cos'].mean().item(),output_grad_norm=output_gradient(model))
+     if 'omega' in aux:
+         before=torch.cat((encoded['omega'][:,-1:],aux['omega'][:,:-1]),1)
+         coupling=[]

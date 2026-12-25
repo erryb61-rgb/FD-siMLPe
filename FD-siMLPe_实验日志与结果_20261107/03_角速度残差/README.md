@@ -1,0 +1,9 @@
+# FD validation round 2: velocity-residual diagnostic experiment
+
+Preserve original full35k, E1/E2/E3 and all source/results. This directory contains independent code, diagnostics and one new 35k trial.
+
+S11-only diagnosis (3840 samples per model): original full35k selected22 average over 80/160/320/400 ms is 31.62288 mm; true-root substitution gives 23.84955 mm; true-direction substitution gives 16.74581 mm. These are non-deployable diagnostic substitutions, NOT official predictions or additive attribution. Full all-action, joint, bone-angle and boundary-velocity arrays are in diagnostics/. E3 shows a similar pattern.
+
+Chosen hypothesis: predicting residual angular velocity directly may simplify learning relative to integrating learned angular acceleration. omega_t = tangent(omega0 + delta_omega_t, u_previous); u_t = Exp(dt * omega_t) u_previous. omega0 stays fixed within each block; re-encoded on rolling boundaries. Root head is unchanged. All parameters of the original dynamics head remain allocated for initialization/parameter-count matching but damping/potential are disabled, like E2. The backbone output now has rad/s units. Control and control-smoothing penalties are disabled explicitly: old rad/s^2 coefficients cannot be silently reused. Consequently this is a kinematic diagnostic variant (including a regularization difference), NOT an isolated proof of integration-order causality and NOT the full physical FD model.
+
+Same seed888, Adam, batch32 x accumulation8, 48 layers, 50->10, autoregressive25, 35k updates, LR3e-4 then1e-5 after30k, S11 best selection, S5 reporting and legacy32_fill metric. Compare both original full and E2. No automatic additional variants, hyperparameter search, or S5-driven model selection. Each checkpoint, source snapshot, manifest, training/evaluation log and metric is retained. Queue stops on failure.

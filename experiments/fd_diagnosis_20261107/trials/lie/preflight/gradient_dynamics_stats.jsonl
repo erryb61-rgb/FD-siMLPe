@@ -1,0 +1,1 @@
+{"iteration": 0, "losses": {"xyz": 0.1440180391073227, "velocity": 0.03177458047866821, "control": 0.0, "control_smooth": 0.0, "total": 0.1757926195859909}, "mean_d": 0.0, "mean_kappa": 0.0, "mean_c": 0.0, "output_grad_norm": 3.023387908935547, "rotation_increment_rad_p10_p50_p90": [2.952391664479137e-09, 7.227681564359045e-09, 1.402969207475735e-08]}

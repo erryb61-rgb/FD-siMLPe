@@ -1,0 +1,546 @@
+[2026-09-24 21:08:48,294] INFO: {
+    "abs_dir": "D:\\siMLPe\\exps\\baseline_amass",
+    "amass_anno_dir": "D:\\siMLPe\\data/amass/",
+    "batch_size": 64,
+    "cos_lr_max": 0.0003,
+    "cos_lr_min": 5e-08,
+    "cos_lr_total_iters": 115000,
+    "data_aug": true,
+    "deriv_input": true,
+    "deriv_output": true,
+    "link_log_file": "D:\\siMLPe\\exps\\baseline_amass\\log/log_last.log",
+    "link_val_log_file": "D:\\siMLPe\\exps\\baseline_amass\\log/val_last.log",
+    "log_dir": "D:\\siMLPe\\exps\\baseline_amass\\log",
+    "log_file": "D:\\siMLPe\\exps\\baseline_amass\\log/log_2026_09_24_21_07_55.log",
+    "model_pth": null,
+    "motion": {
+        "amass_input_length": 50,
+        "amass_input_length_dct": 50,
+        "amass_target_length": 25,
+        "amass_target_length_eval": 25,
+        "amass_target_length_train": 25,
+        "dim": 75,
+        "pw3d_input_length": 50,
+        "pw3d_target_length_eval": 25,
+        "pw3d_target_length_train": 25
+    },
+    "motion_fc_in": {
+        "activation": "relu",
+        "in_features": 75,
+        "init_w_trunc_normal": false,
+        "out_features": 75,
+        "temporal_fc": false,
+        "with_norm": false
+    },
+    "motion_fc_out": {
+        "activation": "relu",
+        "in_features": 75,
+        "init_w_trunc_normal": true,
+        "out_features": 75,
+        "temporal_fc": false,
+        "with_norm": false
+    },
+    "motion_mlp": {
+        "hidden_dim": 75,
+        "norm_axis": "spatial",
+        "num_layers": 48,
+        "seq_len": 50,
+        "spatial_fc_only": false,
+        "with_normalization": true
+    },
+    "num_workers": 8,
+    "post_dct": false,
+    "pre_dct": false,
+    "print_every": 1,
+    "pw3d_anno_dir": "D:\\siMLPe\\data/3dpw/sequenceFiles/",
+    "repo_name": "siMLPe",
+    "root_dir": "D:\\siMLPe",
+    "save_every": 5000,
+    "seed": 888,
+    "shift_step": 5,
+    "snapshot_dir": "D:\\siMLPe\\exps\\baseline_amass\\log\\snapshot",
+    "this_dir": "baseline_amass",
+    "use_relative_loss": true,
+    "val_log_file": "D:\\siMLPe\\exps\\baseline_amass\\log/val_2026_09_24_21_07_55.log",
+    "weight_decay": 0.0001
+}
+[2026-09-24 21:09:16,036] INFO: Iter 1 Summary: 
+[2026-09-24 21:09:16,036] INFO: 	 lr: 0.0003 	 Training loss: 0.14460274577140808
+[2026-09-24 21:09:16,093] INFO: Iter 2 Summary: 
+[2026-09-24 21:09:16,093] INFO: 	 lr: 0.0003 	 Training loss: 0.1275475025177002
+[2026-09-24 21:09:16,155] INFO: Iter 3 Summary: 
+[2026-09-24 21:09:16,155] INFO: 	 lr: 0.0003 	 Training loss: 0.11874894797801971
+[2026-09-24 21:09:16,241] INFO: Iter 4 Summary: 
+[2026-09-24 21:09:16,241] INFO: 	 lr: 0.0003 	 Training loss: 0.14888706803321838
+[2026-09-24 21:09:16,322] INFO: Iter 5 Summary: 
+[2026-09-24 21:09:16,324] INFO: 	 lr: 0.0003 	 Training loss: 0.23016005754470825
+[2026-09-24 21:09:16,381] INFO: Iter 6 Summary: 
+[2026-09-24 21:09:16,381] INFO: 	 lr: 0.0003 	 Training loss: 0.23076575994491577
+[2026-09-24 21:09:16,437] INFO: Iter 7 Summary: 
+[2026-09-24 21:09:16,437] INFO: 	 lr: 0.0003 	 Training loss: 0.2597386837005615
+[2026-09-24 21:09:16,478] INFO: Iter 8 Summary: 
+[2026-09-24 21:09:16,478] INFO: 	 lr: 0.0003 	 Training loss: 0.2202673703432083
+[2026-09-24 21:09:16,528] INFO: Iter 9 Summary: 
+[2026-09-24 21:09:16,530] INFO: 	 lr: 0.0003 	 Training loss: 0.22442398965358734
+[2026-09-24 21:09:16,575] INFO: Iter 10 Summary: 
+[2026-09-24 21:09:16,575] INFO: 	 lr: 0.0003 	 Training loss: 0.23631539940834045
+[2026-09-24 21:09:16,636] INFO: Iter 11 Summary: 
+[2026-09-24 21:09:16,636] INFO: 	 lr: 0.0003 	 Training loss: 0.20428934693336487
+[2026-09-24 21:09:16,702] INFO: Iter 12 Summary: 
+[2026-09-24 21:09:16,702] INFO: 	 lr: 0.0003 	 Training loss: 0.16635341942310333
+[2026-09-24 21:09:16,772] INFO: Iter 13 Summary: 
+[2026-09-24 21:09:16,772] INFO: 	 lr: 0.0003 	 Training loss: 0.15203212201595306
+[2026-09-24 21:09:16,825] INFO: Iter 14 Summary: 
+[2026-09-24 21:09:16,827] INFO: 	 lr: 0.0003 	 Training loss: 0.1374778151512146
+[2026-09-24 21:09:16,883] INFO: Iter 15 Summary: 
+[2026-09-24 21:09:16,883] INFO: 	 lr: 0.0003 	 Training loss: 0.14934884011745453
+[2026-09-24 21:09:16,930] INFO: Iter 16 Summary: 
+[2026-09-24 21:09:16,930] INFO: 	 lr: 0.0003 	 Training loss: 0.1296265721321106
+[2026-09-24 21:09:16,983] INFO: Iter 17 Summary: 
+[2026-09-24 21:09:16,983] INFO: 	 lr: 0.0003 	 Training loss: 0.13712067902088165
+[2026-09-24 21:09:17,040] INFO: Iter 18 Summary: 
+[2026-09-24 21:09:17,040] INFO: 	 lr: 0.0003 	 Training loss: 0.16187763214111328
+[2026-09-24 21:09:17,094] INFO: Iter 19 Summary: 
+[2026-09-24 21:09:17,094] INFO: 	 lr: 0.0003 	 Training loss: 0.15436497330665588
+[2026-09-24 21:09:17,171] INFO: Iter 20 Summary: 
+[2026-09-24 21:09:17,171] INFO: 	 lr: 0.0003 	 Training loss: 0.15494541823863983
+[2026-09-24 21:09:17,225] INFO: Iter 21 Summary: 
+[2026-09-24 21:09:17,225] INFO: 	 lr: 0.0003 	 Training loss: 0.12576106190681458
+[2026-09-24 21:09:17,273] INFO: Iter 22 Summary: 
+[2026-09-24 21:09:17,273] INFO: 	 lr: 0.0003 	 Training loss: 0.1463620662689209
+[2026-09-24 21:09:17,346] INFO: Iter 23 Summary: 
+[2026-09-24 21:09:17,346] INFO: 	 lr: 0.0003 	 Training loss: 0.13518497347831726
+[2026-09-24 21:09:17,419] INFO: Iter 24 Summary: 
+[2026-09-24 21:09:17,421] INFO: 	 lr: 0.0003 	 Training loss: 0.11899986118078232
+[2026-09-24 21:09:44,399] INFO: Iter 25 Summary: 
+[2026-09-24 21:09:44,399] INFO: 	 lr: 0.0003 	 Training loss: 0.15230992436408997
+[2026-09-24 21:09:44,447] INFO: Iter 26 Summary: 
+[2026-09-24 21:09:44,447] INFO: 	 lr: 0.0003 	 Training loss: 0.11863984912633896
+[2026-09-24 21:09:44,514] INFO: Iter 27 Summary: 
+[2026-09-24 21:09:44,514] INFO: 	 lr: 0.0003 	 Training loss: 0.16113878786563873
+[2026-09-24 21:09:44,567] INFO: Iter 28 Summary: 
+[2026-09-24 21:09:44,567] INFO: 	 lr: 0.0003 	 Training loss: 0.17339444160461426
+[2026-09-24 21:09:44,619] INFO: Iter 29 Summary: 
+[2026-09-24 21:09:44,619] INFO: 	 lr: 0.0003 	 Training loss: 0.1338927447795868
+[2026-09-24 21:09:44,668] INFO: Iter 30 Summary: 
+[2026-09-24 21:09:44,668] INFO: 	 lr: 0.0003 	 Training loss: 0.12509246170520782
+[2026-09-24 21:09:44,765] INFO: Iter 31 Summary: 
+[2026-09-24 21:09:44,765] INFO: 	 lr: 0.0003 	 Training loss: 0.15553870797157288
+[2026-09-24 21:09:44,820] INFO: Iter 32 Summary: 
+[2026-09-24 21:09:44,820] INFO: 	 lr: 0.0003 	 Training loss: 0.137880340218544
+[2026-09-24 21:09:44,871] INFO: Iter 33 Summary: 
+[2026-09-24 21:09:44,871] INFO: 	 lr: 0.0003 	 Training loss: 0.17400555312633514
+[2026-09-24 21:09:44,923] INFO: Iter 34 Summary: 
+[2026-09-24 21:09:44,923] INFO: 	 lr: 0.0003 	 Training loss: 0.14835302531719208
+[2026-09-24 21:09:44,981] INFO: Iter 35 Summary: 
+[2026-09-24 21:09:44,981] INFO: 	 lr: 0.0003 	 Training loss: 0.11198469996452332
+[2026-09-24 21:09:45,029] INFO: Iter 36 Summary: 
+[2026-09-24 21:09:45,029] INFO: 	 lr: 0.0003 	 Training loss: 0.15173988044261932
+[2026-09-24 21:09:45,075] INFO: Iter 37 Summary: 
+[2026-09-24 21:09:45,075] INFO: 	 lr: 0.0003 	 Training loss: 0.1310771405696869
+[2026-09-24 21:09:45,137] INFO: Iter 38 Summary: 
+[2026-09-24 21:09:45,137] INFO: 	 lr: 0.0003 	 Training loss: 0.1291002333164215
+[2026-09-24 21:09:45,189] INFO: Iter 39 Summary: 
+[2026-09-24 21:09:45,189] INFO: 	 lr: 0.0003 	 Training loss: 0.1354352980852127
+[2026-09-24 21:09:45,229] INFO: Iter 40 Summary: 
+[2026-09-24 21:09:45,229] INFO: 	 lr: 0.0003 	 Training loss: 0.11956612765789032
+[2026-09-24 21:09:45,290] INFO: Iter 41 Summary: 
+[2026-09-24 21:09:45,290] INFO: 	 lr: 0.0003 	 Training loss: 0.13709129393100739
+[2026-09-24 21:09:45,361] INFO: Iter 42 Summary: 
+[2026-09-24 21:09:45,361] INFO: 	 lr: 0.0003 	 Training loss: 0.12122994661331177
+[2026-09-24 21:09:45,412] INFO: Iter 43 Summary: 
+[2026-09-24 21:09:45,412] INFO: 	 lr: 0.0003 	 Training loss: 0.13122184574604034
+[2026-09-24 21:09:45,462] INFO: Iter 44 Summary: 
+[2026-09-24 21:09:45,462] INFO: 	 lr: 0.0003 	 Training loss: 0.12088271975517273
+[2026-09-24 21:09:45,533] INFO: Iter 45 Summary: 
+[2026-09-24 21:09:45,533] INFO: 	 lr: 0.0003 	 Training loss: 0.12654392421245575
+[2026-09-24 21:09:45,574] INFO: Iter 46 Summary: 
+[2026-09-24 21:09:45,574] INFO: 	 lr: 0.0003 	 Training loss: 0.13757136464118958
+[2026-09-24 21:09:45,625] INFO: Iter 47 Summary: 
+[2026-09-24 21:09:45,625] INFO: 	 lr: 0.0003 	 Training loss: 0.13399481773376465
+[2026-09-24 21:09:45,675] INFO: Iter 48 Summary: 
+[2026-09-24 21:09:45,675] INFO: 	 lr: 0.0003 	 Training loss: 0.11163651943206787
+[2026-09-24 21:10:11,821] INFO: Iter 49 Summary: 
+[2026-09-24 21:10:11,821] INFO: 	 lr: 0.0003 	 Training loss: 0.13770955801010132
+[2026-09-24 21:10:11,876] INFO: Iter 50 Summary: 
+[2026-09-24 21:10:11,876] INFO: 	 lr: 0.0003 	 Training loss: 0.13454100489616394
+[2026-09-24 21:10:11,951] INFO: Iter 51 Summary: 
+[2026-09-24 21:10:11,953] INFO: 	 lr: 0.0003 	 Training loss: 0.12727445363998413
+[2026-09-24 21:10:12,011] INFO: Iter 52 Summary: 
+[2026-09-24 21:10:12,011] INFO: 	 lr: 0.0003 	 Training loss: 0.10488218069076538
+[2026-09-24 21:10:12,069] INFO: Iter 53 Summary: 
+[2026-09-24 21:10:12,069] INFO: 	 lr: 0.0003 	 Training loss: 0.12955597043037415
+[2026-09-24 21:10:12,122] INFO: Iter 54 Summary: 
+[2026-09-24 21:10:12,122] INFO: 	 lr: 0.0003 	 Training loss: 0.12543047964572906
+[2026-09-24 21:10:12,184] INFO: Iter 55 Summary: 
+[2026-09-24 21:10:12,184] INFO: 	 lr: 0.0003 	 Training loss: 0.12773557007312775
+[2026-09-24 21:10:12,247] INFO: Iter 56 Summary: 
+[2026-09-24 21:10:12,247] INFO: 	 lr: 0.0003 	 Training loss: 0.12967148423194885
+[2026-09-24 21:10:12,303] INFO: Iter 57 Summary: 
+[2026-09-24 21:10:12,303] INFO: 	 lr: 0.0003 	 Training loss: 0.13671919703483582
+[2026-09-24 21:10:12,341] INFO: Iter 58 Summary: 
+[2026-09-24 21:10:12,341] INFO: 	 lr: 0.0003 	 Training loss: 0.15350496768951416
+[2026-09-24 21:10:12,420] INFO: Iter 59 Summary: 
+[2026-09-24 21:10:12,420] INFO: 	 lr: 0.0003 	 Training loss: 0.13490861654281616
+[2026-09-24 21:10:12,495] INFO: Iter 60 Summary: 
+[2026-09-24 21:10:12,495] INFO: 	 lr: 0.0003 	 Training loss: 0.153102308511734
+[2026-09-24 21:10:12,539] INFO: Iter 61 Summary: 
+[2026-09-24 21:10:12,539] INFO: 	 lr: 0.0003 	 Training loss: 0.12544327974319458
+[2026-09-24 21:10:12,602] INFO: Iter 62 Summary: 
+[2026-09-24 21:10:12,602] INFO: 	 lr: 0.0003 	 Training loss: 0.14059950411319733
+[2026-09-24 21:10:12,662] INFO: Iter 63 Summary: 
+[2026-09-24 21:10:12,662] INFO: 	 lr: 0.0003 	 Training loss: 0.10842378437519073
+[2026-09-24 21:10:12,727] INFO: Iter 64 Summary: 
+[2026-09-24 21:10:12,727] INFO: 	 lr: 0.0003 	 Training loss: 0.12893936038017273
+[2026-09-24 21:10:12,769] INFO: Iter 65 Summary: 
+[2026-09-24 21:10:12,769] INFO: 	 lr: 0.0003 	 Training loss: 0.1304370015859604
+[2026-09-24 21:10:12,823] INFO: Iter 66 Summary: 
+[2026-09-24 21:10:12,823] INFO: 	 lr: 0.0003 	 Training loss: 0.11859522014856339
+[2026-09-24 21:10:12,864] INFO: Iter 67 Summary: 
+[2026-09-24 21:10:12,864] INFO: 	 lr: 0.0003 	 Training loss: 0.1652437448501587
+[2026-09-24 21:10:12,913] INFO: Iter 68 Summary: 
+[2026-09-24 21:10:12,913] INFO: 	 lr: 0.0003 	 Training loss: 0.1393267810344696
+[2026-09-24 21:10:12,999] INFO: Iter 69 Summary: 
+[2026-09-24 21:10:12,999] INFO: 	 lr: 0.0003 	 Training loss: 0.14457164704799652
+[2026-09-24 21:10:13,034] INFO: Iter 70 Summary: 
+[2026-09-24 21:10:13,034] INFO: 	 lr: 0.0003 	 Training loss: 0.15262986719608307
+[2026-09-24 21:10:13,086] INFO: Iter 71 Summary: 
+[2026-09-24 21:10:13,086] INFO: 	 lr: 0.0003 	 Training loss: 0.1289934664964676
+[2026-09-24 21:10:13,134] INFO: Iter 72 Summary: 
+[2026-09-24 21:10:13,134] INFO: 	 lr: 0.0003 	 Training loss: 0.12223390489816666
+[2026-09-24 21:10:38,874] INFO: Iter 73 Summary: 
+[2026-09-24 21:10:38,874] INFO: 	 lr: 0.0003 	 Training loss: 0.15408147871494293
+[2026-09-24 21:10:38,954] INFO: Iter 74 Summary: 
+[2026-09-24 21:10:38,954] INFO: 	 lr: 0.0003 	 Training loss: 0.1467125564813614
+[2026-09-24 21:10:39,010] INFO: Iter 75 Summary: 
+[2026-09-24 21:10:39,010] INFO: 	 lr: 0.0003 	 Training loss: 0.15639150142669678
+[2026-09-24 21:10:39,055] INFO: Iter 76 Summary: 
+[2026-09-24 21:10:39,055] INFO: 	 lr: 0.0003 	 Training loss: 0.14484071731567383
+[2026-09-24 21:10:39,128] INFO: Iter 77 Summary: 
+[2026-09-24 21:10:39,128] INFO: 	 lr: 0.0003 	 Training loss: 0.15070827305316925
+[2026-09-24 21:10:39,186] INFO: Iter 78 Summary: 
+[2026-09-24 21:10:39,186] INFO: 	 lr: 0.0003 	 Training loss: 0.1335211992263794
+[2026-09-24 21:10:39,266] INFO: Iter 79 Summary: 
+[2026-09-24 21:10:39,266] INFO: 	 lr: 0.0003 	 Training loss: 0.12727069854736328
+[2026-09-24 21:10:39,318] INFO: Iter 80 Summary: 
+[2026-09-24 21:10:39,318] INFO: 	 lr: 0.0003 	 Training loss: 0.1435922086238861
+[2026-09-24 21:10:39,390] INFO: Iter 81 Summary: 
+[2026-09-24 21:10:39,390] INFO: 	 lr: 0.0003 	 Training loss: 0.13758794963359833
+[2026-09-24 21:10:39,469] INFO: Iter 82 Summary: 
+[2026-09-24 21:10:39,469] INFO: 	 lr: 0.0003 	 Training loss: 0.14645859599113464
+[2026-09-24 21:10:39,532] INFO: Iter 83 Summary: 
+[2026-09-24 21:10:39,534] INFO: 	 lr: 0.0003 	 Training loss: 0.11608891189098358
+[2026-09-24 21:10:39,584] INFO: Iter 84 Summary: 
+[2026-09-24 21:10:39,584] INFO: 	 lr: 0.0003 	 Training loss: 0.13555002212524414
+[2026-09-24 21:10:39,633] INFO: Iter 85 Summary: 
+[2026-09-24 21:10:39,633] INFO: 	 lr: 0.0003 	 Training loss: 0.1304558366537094
+[2026-09-24 21:10:39,703] INFO: Iter 86 Summary: 
+[2026-09-24 21:10:39,703] INFO: 	 lr: 0.0003 	 Training loss: 0.13915938138961792
+[2026-09-24 21:10:39,770] INFO: Iter 87 Summary: 
+[2026-09-24 21:10:39,770] INFO: 	 lr: 0.0003 	 Training loss: 0.13007202744483948
+[2026-09-24 21:10:39,833] INFO: Iter 88 Summary: 
+[2026-09-24 21:10:39,833] INFO: 	 lr: 0.0003 	 Training loss: 0.14296790957450867
+[2026-09-24 21:10:39,879] INFO: Iter 89 Summary: 
+[2026-09-24 21:10:39,879] INFO: 	 lr: 0.0003 	 Training loss: 0.14254434406757355
+[2026-09-24 21:10:39,935] INFO: Iter 90 Summary: 
+[2026-09-24 21:10:39,937] INFO: 	 lr: 0.0003 	 Training loss: 0.12905940413475037
+[2026-09-24 21:10:39,996] INFO: Iter 91 Summary: 
+[2026-09-24 21:10:39,996] INFO: 	 lr: 0.0003 	 Training loss: 0.13682270050048828
+[2026-09-24 21:10:40,057] INFO: Iter 92 Summary: 
+[2026-09-24 21:10:40,057] INFO: 	 lr: 0.0003 	 Training loss: 0.12176245450973511
+[2026-09-24 21:10:40,117] INFO: Iter 93 Summary: 
+[2026-09-24 21:10:40,117] INFO: 	 lr: 0.0003 	 Training loss: 0.1367211788892746
+[2026-09-24 21:10:40,187] INFO: Iter 94 Summary: 
+[2026-09-24 21:10:40,187] INFO: 	 lr: 0.0003 	 Training loss: 0.12653547525405884
+[2026-09-24 21:10:40,247] INFO: Iter 95 Summary: 
+[2026-09-24 21:10:40,247] INFO: 	 lr: 0.0003 	 Training loss: 0.13738597929477692
+[2026-09-24 21:10:40,301] INFO: Iter 96 Summary: 
+[2026-09-24 21:10:40,301] INFO: 	 lr: 0.0003 	 Training loss: 0.1378561407327652
+[2026-09-24 21:11:06,124] INFO: Iter 97 Summary: 
+[2026-09-24 21:11:06,124] INFO: 	 lr: 0.0003 	 Training loss: 0.1418103277683258
+[2026-09-24 21:11:06,171] INFO: Iter 98 Summary: 
+[2026-09-24 21:11:06,171] INFO: 	 lr: 0.0003 	 Training loss: 0.13535380363464355
+[2026-09-24 21:11:06,230] INFO: Iter 99 Summary: 
+[2026-09-24 21:11:06,230] INFO: 	 lr: 0.0003 	 Training loss: 0.13369785249233246
+[2026-09-24 21:11:06,305] INFO: Iter 100 Summary: 
+[2026-09-24 21:11:06,305] INFO: 	 lr: 0.0003 	 Training loss: 0.14947576820850372
+[2026-09-24 21:11:06,361] INFO: Iter 101 Summary: 
+[2026-09-24 21:11:06,361] INFO: 	 lr: 0.0003 	 Training loss: 0.1359058916568756
+[2026-09-24 21:11:06,424] INFO: Iter 102 Summary: 
+[2026-09-24 21:11:06,424] INFO: 	 lr: 0.0003 	 Training loss: 0.14054402709007263
+[2026-09-24 21:11:06,486] INFO: Iter 103 Summary: 
+[2026-09-24 21:11:06,486] INFO: 	 lr: 0.0003 	 Training loss: 0.12584689259529114
+[2026-09-24 21:11:06,561] INFO: Iter 104 Summary: 
+[2026-09-24 21:11:06,561] INFO: 	 lr: 0.0003 	 Training loss: 0.14554919302463531
+[2026-09-24 21:11:06,637] INFO: Iter 105 Summary: 
+[2026-09-24 21:11:06,637] INFO: 	 lr: 0.0003 	 Training loss: 0.14324364066123962
+[2026-09-24 21:11:06,688] INFO: Iter 106 Summary: 
+[2026-09-24 21:11:06,688] INFO: 	 lr: 0.0003 	 Training loss: 0.14373064041137695
+[2026-09-24 21:11:06,743] INFO: Iter 107 Summary: 
+[2026-09-24 21:11:06,743] INFO: 	 lr: 0.0003 	 Training loss: 0.16393420100212097
+[2026-09-24 21:11:06,804] INFO: Iter 108 Summary: 
+[2026-09-24 21:11:06,804] INFO: 	 lr: 0.0003 	 Training loss: 0.14046984910964966
+[2026-09-24 21:11:06,859] INFO: Iter 109 Summary: 
+[2026-09-24 21:11:06,865] INFO: 	 lr: 0.0003 	 Training loss: 0.13881085813045502
+[2026-09-24 21:11:06,922] INFO: Iter 110 Summary: 
+[2026-09-24 21:11:06,924] INFO: 	 lr: 0.0003 	 Training loss: 0.11466879397630692
+[2026-09-24 21:11:06,978] INFO: Iter 111 Summary: 
+[2026-09-24 21:11:06,978] INFO: 	 lr: 0.0003 	 Training loss: 0.12238297611474991
+[2026-09-24 21:11:07,033] INFO: Iter 112 Summary: 
+[2026-09-24 21:11:07,033] INFO: 	 lr: 0.0003 	 Training loss: 0.13252200186252594
+[2026-09-24 21:11:07,080] INFO: Iter 113 Summary: 
+[2026-09-24 21:11:07,080] INFO: 	 lr: 0.0003 	 Training loss: 0.14086471498012543
+[2026-09-24 21:11:07,135] INFO: Iter 114 Summary: 
+[2026-09-24 21:11:07,135] INFO: 	 lr: 0.0003 	 Training loss: 0.1462210863828659
+[2026-09-24 21:11:07,185] INFO: Iter 115 Summary: 
+[2026-09-24 21:11:07,185] INFO: 	 lr: 0.0003 	 Training loss: 0.1433306187391281
+[2026-09-24 21:11:07,251] INFO: Iter 116 Summary: 
+[2026-09-24 21:11:07,251] INFO: 	 lr: 0.0003 	 Training loss: 0.15371838212013245
+[2026-09-24 21:11:07,301] INFO: Iter 117 Summary: 
+[2026-09-24 21:11:07,301] INFO: 	 lr: 0.0003 	 Training loss: 0.12167467921972275
+[2026-09-24 21:11:07,342] INFO: Iter 118 Summary: 
+[2026-09-24 21:11:07,342] INFO: 	 lr: 0.0003 	 Training loss: 0.11318422108888626
+[2026-09-24 21:11:07,402] INFO: Iter 119 Summary: 
+[2026-09-24 21:11:07,402] INFO: 	 lr: 0.0003 	 Training loss: 0.12870237231254578
+[2026-09-24 21:11:07,456] INFO: Iter 120 Summary: 
+[2026-09-24 21:11:07,456] INFO: 	 lr: 0.0003 	 Training loss: 0.1173306554555893
+[2026-09-24 21:11:33,206] INFO: Iter 121 Summary: 
+[2026-09-24 21:11:33,206] INFO: 	 lr: 0.0003 	 Training loss: 0.10665346682071686
+[2026-09-24 21:11:33,262] INFO: Iter 122 Summary: 
+[2026-09-24 21:11:33,262] INFO: 	 lr: 0.0003 	 Training loss: 0.15139564871788025
+[2026-09-24 21:11:33,310] INFO: Iter 123 Summary: 
+[2026-09-24 21:11:33,310] INFO: 	 lr: 0.0003 	 Training loss: 0.15710780024528503
+[2026-09-24 21:11:33,378] INFO: Iter 124 Summary: 
+[2026-09-24 21:11:33,378] INFO: 	 lr: 0.0003 	 Training loss: 0.13195915520191193
+[2026-09-24 21:11:33,437] INFO: Iter 125 Summary: 
+[2026-09-24 21:11:33,437] INFO: 	 lr: 0.0003 	 Training loss: 0.12546096742153168
+[2026-09-24 21:11:33,489] INFO: Iter 126 Summary: 
+[2026-09-24 21:11:33,489] INFO: 	 lr: 0.0003 	 Training loss: 0.1401287019252777
+[2026-09-24 21:11:33,538] INFO: Iter 127 Summary: 
+[2026-09-24 21:11:33,538] INFO: 	 lr: 0.0003 	 Training loss: 0.11919321864843369
+[2026-09-24 21:11:33,589] INFO: Iter 128 Summary: 
+[2026-09-24 21:11:33,589] INFO: 	 lr: 0.0003 	 Training loss: 0.13171109557151794
+[2026-09-24 21:11:33,641] INFO: Iter 129 Summary: 
+[2026-09-24 21:11:33,641] INFO: 	 lr: 0.0003 	 Training loss: 0.14591681957244873
+[2026-09-24 21:11:33,686] INFO: Iter 130 Summary: 
+[2026-09-24 21:11:33,686] INFO: 	 lr: 0.0003 	 Training loss: 0.15559209883213043
+[2026-09-24 21:11:33,730] INFO: Iter 131 Summary: 
+[2026-09-24 21:11:33,730] INFO: 	 lr: 0.0003 	 Training loss: 0.1595226526260376
+[2026-09-24 21:11:33,790] INFO: Iter 132 Summary: 
+[2026-09-24 21:11:33,790] INFO: 	 lr: 0.0003 	 Training loss: 0.1373731642961502
+[2026-09-24 21:11:33,837] INFO: Iter 133 Summary: 
+[2026-09-24 21:11:33,837] INFO: 	 lr: 0.0003 	 Training loss: 0.12217066437005997
+[2026-09-24 21:11:33,911] INFO: Iter 134 Summary: 
+[2026-09-24 21:11:33,911] INFO: 	 lr: 0.0003 	 Training loss: 0.1305021345615387
+[2026-09-24 21:11:33,977] INFO: Iter 135 Summary: 
+[2026-09-24 21:11:33,977] INFO: 	 lr: 0.0003 	 Training loss: 0.1327437162399292
+[2026-09-24 21:11:34,032] INFO: Iter 136 Summary: 
+[2026-09-24 21:11:34,032] INFO: 	 lr: 0.0003 	 Training loss: 0.14011484384536743
+[2026-09-24 21:11:34,104] INFO: Iter 137 Summary: 
+[2026-09-24 21:11:34,104] INFO: 	 lr: 0.0003 	 Training loss: 0.10685735940933228
+[2026-09-24 21:11:34,157] INFO: Iter 138 Summary: 
+[2026-09-24 21:11:34,157] INFO: 	 lr: 0.0003 	 Training loss: 0.11687010526657104
+[2026-09-24 21:11:34,195] INFO: Iter 139 Summary: 
+[2026-09-24 21:11:34,195] INFO: 	 lr: 0.0003 	 Training loss: 0.14121176302433014
+[2026-09-24 21:11:34,239] INFO: Iter 140 Summary: 
+[2026-09-24 21:11:34,241] INFO: 	 lr: 0.0003 	 Training loss: 0.14582163095474243
+[2026-09-24 21:11:34,294] INFO: Iter 141 Summary: 
+[2026-09-24 21:11:34,294] INFO: 	 lr: 0.0003 	 Training loss: 0.14033757150173187
+[2026-09-24 21:11:34,345] INFO: Iter 142 Summary: 
+[2026-09-24 21:11:34,345] INFO: 	 lr: 0.0003 	 Training loss: 0.14101801812648773
+[2026-09-24 21:11:34,395] INFO: Iter 143 Summary: 
+[2026-09-24 21:11:34,395] INFO: 	 lr: 0.0003 	 Training loss: 0.15265749394893646
+[2026-09-24 21:11:34,445] INFO: Iter 144 Summary: 
+[2026-09-24 21:11:34,445] INFO: 	 lr: 0.0003 	 Training loss: 0.1334594190120697
+[2026-09-24 21:12:00,157] INFO: Iter 145 Summary: 
+[2026-09-24 21:12:00,157] INFO: 	 lr: 0.0003 	 Training loss: 0.10257797688245773
+[2026-09-24 21:12:00,200] INFO: Iter 146 Summary: 
+[2026-09-24 21:12:00,200] INFO: 	 lr: 0.0003 	 Training loss: 0.1472606211900711
+[2026-09-24 21:12:00,261] INFO: Iter 147 Summary: 
+[2026-09-24 21:12:00,261] INFO: 	 lr: 0.0003 	 Training loss: 0.13890716433525085
+[2026-09-24 21:12:00,316] INFO: Iter 148 Summary: 
+[2026-09-24 21:12:00,316] INFO: 	 lr: 0.0003 	 Training loss: 0.1352643072605133
+[2026-09-24 21:12:00,366] INFO: Iter 149 Summary: 
+[2026-09-24 21:12:00,366] INFO: 	 lr: 0.0003 	 Training loss: 0.11121292412281036
+[2026-09-24 21:12:00,422] INFO: Iter 150 Summary: 
+[2026-09-24 21:12:00,422] INFO: 	 lr: 0.0003 	 Training loss: 0.14361009001731873
+[2026-09-24 21:12:00,478] INFO: Iter 151 Summary: 
+[2026-09-24 21:12:00,478] INFO: 	 lr: 0.0003 	 Training loss: 0.1630113273859024
+[2026-09-24 21:12:00,538] INFO: Iter 152 Summary: 
+[2026-09-24 21:12:00,540] INFO: 	 lr: 0.0003 	 Training loss: 0.1256992667913437
+[2026-09-24 21:12:00,592] INFO: Iter 153 Summary: 
+[2026-09-24 21:12:00,592] INFO: 	 lr: 0.0003 	 Training loss: 0.13330602645874023
+[2026-09-24 21:12:00,667] INFO: Iter 154 Summary: 
+[2026-09-24 21:12:00,667] INFO: 	 lr: 0.0003 	 Training loss: 0.1418817639350891
+[2026-09-24 21:12:00,715] INFO: Iter 155 Summary: 
+[2026-09-24 21:12:00,715] INFO: 	 lr: 0.0003 	 Training loss: 0.11325125396251678
+[2026-09-24 21:12:00,780] INFO: Iter 156 Summary: 
+[2026-09-24 21:12:00,780] INFO: 	 lr: 0.0003 	 Training loss: 0.11868850886821747
+[2026-09-24 21:12:00,832] INFO: Iter 157 Summary: 
+[2026-09-24 21:12:00,832] INFO: 	 lr: 0.0003 	 Training loss: 0.10722145438194275
+[2026-09-24 21:12:00,888] INFO: Iter 158 Summary: 
+[2026-09-24 21:12:00,888] INFO: 	 lr: 0.0003 	 Training loss: 0.12399561703205109
+[2026-09-24 21:12:00,940] INFO: Iter 159 Summary: 
+[2026-09-24 21:12:00,940] INFO: 	 lr: 0.0003 	 Training loss: 0.15260490775108337
+[2026-09-24 21:12:00,994] INFO: Iter 160 Summary: 
+[2026-09-24 21:12:00,994] INFO: 	 lr: 0.0003 	 Training loss: 0.14118526875972748
+[2026-09-24 21:12:01,056] INFO: Iter 161 Summary: 
+[2026-09-24 21:12:01,056] INFO: 	 lr: 0.0003 	 Training loss: 0.13087697327136993
+[2026-09-24 21:12:01,112] INFO: Iter 162 Summary: 
+[2026-09-24 21:12:01,112] INFO: 	 lr: 0.0003 	 Training loss: 0.10637295246124268
+[2026-09-24 21:12:01,161] INFO: Iter 163 Summary: 
+[2026-09-24 21:12:01,161] INFO: 	 lr: 0.0003 	 Training loss: 0.1311349719762802
+[2026-09-24 21:12:01,203] INFO: Iter 164 Summary: 
+[2026-09-24 21:12:01,203] INFO: 	 lr: 0.0003 	 Training loss: 0.15082111954689026
+[2026-09-24 21:12:01,266] INFO: Iter 165 Summary: 
+[2026-09-24 21:12:01,266] INFO: 	 lr: 0.0003 	 Training loss: 0.13960283994674683
+[2026-09-24 21:12:01,339] INFO: Iter 166 Summary: 
+[2026-09-24 21:12:01,339] INFO: 	 lr: 0.0003 	 Training loss: 0.1340869665145874
+[2026-09-24 21:12:01,378] INFO: Iter 167 Summary: 
+[2026-09-24 21:12:01,378] INFO: 	 lr: 0.0003 	 Training loss: 0.1375654637813568
+[2026-09-24 21:12:01,438] INFO: Iter 168 Summary: 
+[2026-09-24 21:12:01,438] INFO: 	 lr: 0.0003 	 Training loss: 0.12744450569152832
+[2026-09-24 21:12:27,157] INFO: Iter 169 Summary: 
+[2026-09-24 21:12:27,157] INFO: 	 lr: 0.0003 	 Training loss: 0.12367234379053116
+[2026-09-24 21:12:27,206] INFO: Iter 170 Summary: 
+[2026-09-24 21:12:27,206] INFO: 	 lr: 0.0003 	 Training loss: 0.1483301967382431
+[2026-09-24 21:12:27,266] INFO: Iter 171 Summary: 
+[2026-09-24 21:12:27,266] INFO: 	 lr: 0.0003 	 Training loss: 0.10893598198890686
+[2026-09-24 21:12:27,342] INFO: Iter 172 Summary: 
+[2026-09-24 21:12:27,342] INFO: 	 lr: 0.0003 	 Training loss: 0.13001440465450287
+[2026-09-24 21:12:27,398] INFO: Iter 173 Summary: 
+[2026-09-24 21:12:27,398] INFO: 	 lr: 0.0003 	 Training loss: 0.13548612594604492
+[2026-09-24 21:12:27,469] INFO: Iter 174 Summary: 
+[2026-09-24 21:12:27,469] INFO: 	 lr: 0.0003 	 Training loss: 0.12393780052661896
+[2026-09-24 21:12:27,510] INFO: Iter 175 Summary: 
+[2026-09-24 21:12:27,510] INFO: 	 lr: 0.0003 	 Training loss: 0.13339748978614807
+[2026-09-24 21:12:27,569] INFO: Iter 176 Summary: 
+[2026-09-24 21:12:27,571] INFO: 	 lr: 0.0003 	 Training loss: 0.1251489669084549
+[2026-09-24 21:12:27,640] INFO: Iter 177 Summary: 
+[2026-09-24 21:12:27,640] INFO: 	 lr: 0.0003 	 Training loss: 0.12136294692754745
+[2026-09-24 21:12:27,696] INFO: Iter 178 Summary: 
+[2026-09-24 21:12:27,700] INFO: 	 lr: 0.0003 	 Training loss: 0.13531143963336945
+[2026-09-24 21:12:27,782] INFO: Iter 179 Summary: 
+[2026-09-24 21:12:27,782] INFO: 	 lr: 0.0003 	 Training loss: 0.1208096593618393
+[2026-09-24 21:12:27,834] INFO: Iter 180 Summary: 
+[2026-09-24 21:12:27,834] INFO: 	 lr: 0.0003 	 Training loss: 0.13363032042980194
+[2026-09-24 21:12:27,881] INFO: Iter 181 Summary: 
+[2026-09-24 21:12:27,881] INFO: 	 lr: 0.0003 	 Training loss: 0.1183050349354744
+[2026-09-24 21:12:27,926] INFO: Iter 182 Summary: 
+[2026-09-24 21:12:27,926] INFO: 	 lr: 0.0003 	 Training loss: 0.11902522295713425
+[2026-09-24 21:12:27,974] INFO: Iter 183 Summary: 
+[2026-09-24 21:12:27,974] INFO: 	 lr: 0.0003 	 Training loss: 0.136347696185112
+[2026-09-24 21:12:28,055] INFO: Iter 184 Summary: 
+[2026-09-24 21:12:28,055] INFO: 	 lr: 0.0003 	 Training loss: 0.11139731854200363
+[2026-09-24 21:12:28,093] INFO: Iter 185 Summary: 
+[2026-09-24 21:12:28,093] INFO: 	 lr: 0.0003 	 Training loss: 0.11078768223524094
+[2026-09-24 21:12:28,155] INFO: Iter 186 Summary: 
+[2026-09-24 21:12:28,155] INFO: 	 lr: 0.0003 	 Training loss: 0.1260293424129486
+[2026-09-24 21:12:28,205] INFO: Iter 187 Summary: 
+[2026-09-24 21:12:28,205] INFO: 	 lr: 0.0003 	 Training loss: 0.14255793392658234
+[2026-09-24 21:12:28,276] INFO: Iter 188 Summary: 
+[2026-09-24 21:12:28,276] INFO: 	 lr: 0.0003 	 Training loss: 0.12002510577440262
+[2026-09-24 21:12:28,333] INFO: Iter 189 Summary: 
+[2026-09-24 21:12:28,333] INFO: 	 lr: 0.0003 	 Training loss: 0.13196836411952972
+[2026-09-24 21:12:28,368] INFO: Iter 190 Summary: 
+[2026-09-24 21:12:28,368] INFO: 	 lr: 0.0003 	 Training loss: 0.12409255653619766
+[2026-09-24 21:12:28,426] INFO: Iter 191 Summary: 
+[2026-09-24 21:12:28,426] INFO: 	 lr: 0.0003 	 Training loss: 0.12077377736568451
+[2026-09-24 21:12:28,464] INFO: Iter 192 Summary: 
+[2026-09-24 21:12:28,464] INFO: 	 lr: 0.0003 	 Training loss: 0.14786092936992645
+[2026-09-24 21:12:54,115] INFO: Iter 193 Summary: 
+[2026-09-24 21:12:54,115] INFO: 	 lr: 0.0003 	 Training loss: 0.11949026584625244
+[2026-09-24 21:12:54,194] INFO: Iter 194 Summary: 
+[2026-09-24 21:12:54,194] INFO: 	 lr: 0.0003 	 Training loss: 0.1192966178059578
+[2026-09-24 21:12:54,237] INFO: Iter 195 Summary: 
+[2026-09-24 21:12:54,237] INFO: 	 lr: 0.0003 	 Training loss: 0.10775522142648697
+[2026-09-24 21:12:54,268] INFO: Iter 196 Summary: 
+[2026-09-24 21:12:54,268] INFO: 	 lr: 0.0003 	 Training loss: 0.1342105120420456
+[2026-09-24 21:12:54,338] INFO: Iter 197 Summary: 
+[2026-09-24 21:12:54,338] INFO: 	 lr: 0.0003 	 Training loss: 0.10026419907808304
+[2026-09-24 21:12:54,387] INFO: Iter 198 Summary: 
+[2026-09-24 21:12:54,387] INFO: 	 lr: 0.0003 	 Training loss: 0.1412045657634735
+[2026-09-24 21:12:54,426] INFO: Iter 199 Summary: 
+[2026-09-24 21:12:54,426] INFO: 	 lr: 0.0003 	 Training loss: 0.12780877947807312
+[2026-09-24 21:12:54,475] INFO: Iter 200 Summary: 
+[2026-09-24 21:12:54,475] INFO: 	 lr: 0.0003 	 Training loss: 0.16118790209293365
+[2026-09-24 21:12:54,533] INFO: Iter 201 Summary: 
+[2026-09-24 21:12:54,533] INFO: 	 lr: 0.0003 	 Training loss: 0.12946560978889465
+[2026-09-24 21:12:54,585] INFO: Iter 202 Summary: 
+[2026-09-24 21:12:54,585] INFO: 	 lr: 0.0003 	 Training loss: 0.1243681088089943
+[2026-09-24 21:12:54,651] INFO: Iter 203 Summary: 
+[2026-09-24 21:12:54,651] INFO: 	 lr: 0.0003 	 Training loss: 0.13941636681556702
+[2026-09-24 21:12:54,724] INFO: Iter 204 Summary: 
+[2026-09-24 21:12:54,724] INFO: 	 lr: 0.0003 	 Training loss: 0.13306483626365662
+[2026-09-24 21:12:54,792] INFO: Iter 205 Summary: 
+[2026-09-24 21:12:54,792] INFO: 	 lr: 0.0003 	 Training loss: 0.11432911455631256
+[2026-09-24 21:12:54,845] INFO: Iter 206 Summary: 
+[2026-09-24 21:12:54,845] INFO: 	 lr: 0.0003 	 Training loss: 0.1371716558933258
+[2026-09-24 21:12:54,905] INFO: Iter 207 Summary: 
+[2026-09-24 21:12:54,905] INFO: 	 lr: 0.0003 	 Training loss: 0.1375921368598938
+[2026-09-24 21:12:54,946] INFO: Iter 208 Summary: 
+[2026-09-24 21:12:54,946] INFO: 	 lr: 0.0003 	 Training loss: 0.13226093351840973
+[2026-09-24 21:12:55,010] INFO: Iter 209 Summary: 
+[2026-09-24 21:12:55,010] INFO: 	 lr: 0.0003 	 Training loss: 0.1301465630531311
+[2026-09-24 21:12:55,054] INFO: Iter 210 Summary: 
+[2026-09-24 21:12:55,054] INFO: 	 lr: 0.0003 	 Training loss: 0.15260374546051025
+[2026-09-24 21:12:55,124] INFO: Iter 211 Summary: 
+[2026-09-24 21:12:55,124] INFO: 	 lr: 0.0003 	 Training loss: 0.10999690741300583
+[2026-09-24 21:12:55,192] INFO: Iter 212 Summary: 
+[2026-09-24 21:12:55,192] INFO: 	 lr: 0.0003 	 Training loss: 0.11574358493089676
+[2026-09-24 21:12:55,265] INFO: Iter 213 Summary: 
+[2026-09-24 21:12:55,265] INFO: 	 lr: 0.0003 	 Training loss: 0.12561315298080444
+[2026-09-24 21:12:55,325] INFO: Iter 214 Summary: 
+[2026-09-24 21:12:55,325] INFO: 	 lr: 0.0003 	 Training loss: 0.11454781889915466
+[2026-09-24 21:12:55,377] INFO: Iter 215 Summary: 
+[2026-09-24 21:12:55,377] INFO: 	 lr: 0.0003 	 Training loss: 0.14364244043827057
+[2026-09-24 21:12:55,443] INFO: Iter 216 Summary: 
+[2026-09-24 21:12:55,443] INFO: 	 lr: 0.0003 	 Training loss: 0.13076433539390564
+[2026-09-24 21:13:21,003] INFO: Iter 217 Summary: 
+[2026-09-24 21:13:21,003] INFO: 	 lr: 0.0003 	 Training loss: 0.11803887784481049
+[2026-09-24 21:13:21,072] INFO: Iter 218 Summary: 
+[2026-09-24 21:13:21,072] INFO: 	 lr: 0.0003 	 Training loss: 0.13089999556541443
+[2026-09-24 21:13:21,134] INFO: Iter 219 Summary: 
+[2026-09-24 21:13:21,134] INFO: 	 lr: 0.0003 	 Training loss: 0.13140976428985596
+[2026-09-24 21:13:21,175] INFO: Iter 220 Summary: 
+[2026-09-24 21:13:21,175] INFO: 	 lr: 0.0003 	 Training loss: 0.10861136019229889
+[2026-09-24 21:13:21,231] INFO: Iter 221 Summary: 
+[2026-09-24 21:13:21,231] INFO: 	 lr: 0.0003 	 Training loss: 0.11522889882326126
+[2026-09-24 21:13:21,300] INFO: Iter 222 Summary: 
+[2026-09-24 21:13:21,300] INFO: 	 lr: 0.0003 	 Training loss: 0.11327984929084778
+[2026-09-24 21:13:21,378] INFO: Iter 223 Summary: 
+[2026-09-24 21:13:21,378] INFO: 	 lr: 0.0003 	 Training loss: 0.11723005026578903
+[2026-09-24 21:13:21,449] INFO: Iter 224 Summary: 
+[2026-09-24 21:13:21,449] INFO: 	 lr: 0.0003 	 Training loss: 0.11707735061645508
+[2026-09-24 21:13:21,516] INFO: Iter 225 Summary: 
+[2026-09-24 21:13:21,516] INFO: 	 lr: 0.0003 	 Training loss: 0.12084515392780304
+[2026-09-24 21:13:21,592] INFO: Iter 226 Summary: 
+[2026-09-24 21:13:21,594] INFO: 	 lr: 0.0003 	 Training loss: 0.11905444413423538
+[2026-09-24 21:13:21,642] INFO: Iter 227 Summary: 
+[2026-09-24 21:13:21,642] INFO: 	 lr: 0.0003 	 Training loss: 0.11119110137224197
+[2026-09-24 21:13:21,695] INFO: Iter 228 Summary: 
+[2026-09-24 21:13:21,695] INFO: 	 lr: 0.0003 	 Training loss: 0.12866494059562683
+[2026-09-24 21:13:21,745] INFO: Iter 229 Summary: 
+[2026-09-24 21:13:21,747] INFO: 	 lr: 0.0003 	 Training loss: 0.1292736679315567
+[2026-09-24 21:13:21,790] INFO: Iter 230 Summary: 
+[2026-09-24 21:13:21,790] INFO: 	 lr: 0.0003 	 Training loss: 0.11304130405187607
+[2026-09-24 21:13:21,860] INFO: Iter 231 Summary: 
+[2026-09-24 21:13:21,860] INFO: 	 lr: 0.0003 	 Training loss: 0.13668562471866608
+[2026-09-24 21:13:21,931] INFO: Iter 232 Summary: 
+[2026-09-24 21:13:21,931] INFO: 	 lr: 0.0003 	 Training loss: 0.12649250030517578
+[2026-09-24 21:13:21,991] INFO: Iter 233 Summary: 
+[2026-09-24 21:13:21,991] INFO: 	 lr: 0.0003 	 Training loss: 0.10709106177091599
+[2026-09-24 21:13:22,073] INFO: Iter 234 Summary: 
+[2026-09-24 21:13:22,073] INFO: 	 lr: 0.0003 	 Training loss: 0.13958895206451416
+[2026-09-24 21:13:22,142] INFO: Iter 235 Summary: 
+[2026-09-24 21:13:22,142] INFO: 	 lr: 0.0003 	 Training loss: 0.12686723470687866
+[2026-09-24 21:13:22,195] INFO: Iter 236 Summary: 
+[2026-09-24 21:13:22,195] INFO: 	 lr: 0.0003 	 Training loss: 0.14350710809230804
+[2026-09-24 21:13:22,243] INFO: Iter 237 Summary: 
+[2026-09-24 21:13:22,243] INFO: 	 lr: 0.0003 	 Training loss: 0.13378308713436127
+[2026-09-24 21:13:22,292] INFO: Iter 238 Summary: 
+[2026-09-24 21:13:22,292] INFO: 	 lr: 0.0003 	 Training loss: 0.13094238936901093
+[2026-09-24 21:13:22,348] INFO: Iter 239 Summary: 
+[2026-09-24 21:13:22,348] INFO: 	 lr: 0.0003 	 Training loss: 0.1377141922712326
+[2026-09-24 21:13:22,407] INFO: Iter 240 Summary: 
+[2026-09-24 21:13:22,407] INFO: 	 lr: 0.0003 	 Training loss: 0.0907827839255333

@@ -1,0 +1,12 @@
+[
+  {
+    "config": "exps/fd_simlpe_h36m/configs/c1_hybrid_seed304.json",
+    "output_dir": "runs/next/c1_hybrid_seed304",
+    "gpu": 0
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/c1_hybrid_seed888.json",
+    "output_dir": "runs/next/c1_hybrid_seed888",
+    "gpu": 0
+  }
+]

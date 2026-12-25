@@ -1,0 +1,33 @@
+{
+  "created": "2026-10-27T09:06:25.732864+08:00",
+  "original_run": "D:\\siMLPe1\\runs\\fd_simlpe_h36m\\full_seed888",
+  "data_root": "D:\\siMLPe1\\data",
+  "selection": "S11 mean of eight timepoints; no selection on S5",
+  "seed": 888,
+  "trials": [
+    {
+      "name": "extend50k",
+      "kind": "continue",
+      "workspace": "D:\\siMLPe1\\experiments\\fd_validation_20261027_090624\\trials\\extend50k\\workspace",
+      "output": "D:\\siMLPe1\\experiments\\fd_validation_20261027_090624\\trials\\extend50k\\workspace\\runs\\fd_simlpe_h36m\\full_seed888",
+      "config": "D:\\siMLPe1\\experiments\\fd_validation_20261027_090624\\trials\\extend50k\\config.json",
+      "target": 50000
+    },
+    {
+      "name": "free_control35k",
+      "kind": "free_control",
+      "workspace": "D:\\siMLPe1\\experiments\\fd_validation_20261027_090624\\trials\\free_control35k\\workspace",
+      "output": "D:\\siMLPe1\\experiments\\fd_validation_20261027_090624\\trials\\free_control35k\\workspace\\runs\\fd_simlpe_h36m\\full_seed888",
+      "config": "D:\\siMLPe1\\experiments\\fd_validation_20261027_090624\\trials\\free_control35k\\config.json",
+      "target": 35000
+    },
+    {
+      "name": "omega_history35k",
+      "kind": "omega",
+      "workspace": "D:\\siMLPe1\\experiments\\fd_validation_20261027_090624\\trials\\omega_history35k\\workspace",
+      "output": "D:\\siMLPe1\\experiments\\fd_validation_20261027_090624\\trials\\omega_history35k\\workspace\\runs\\fd_simlpe_h36m\\full_seed888",
+      "config": "D:\\siMLPe1\\experiments\\fd_validation_20261027_090624\\trials\\omega_history35k\\config.json",
+      "target": 35000
+    }
+  ]
+}

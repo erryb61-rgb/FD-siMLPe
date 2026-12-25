@@ -1,0 +1,65 @@
+import torch
+
+
+def fd_loss(outputs, target, config):
+    if 'xyz_hypotheses' in outputs:
+        return multi_hypothesis_loss(outputs, target, config)
+    pred = outputs['xyz']
+    xyz = (pred-target).norm(dim=-1).mean()
+    # Matches original baseline: adjacent FUTURE frames; no added boundary term.
+    vel = ((pred[:, 1:]-pred[:, :-1])-(target[:, 1:]-target[:, :-1])).norm(dim=-1).mean()
+    if config['velocity_loss_uses_dt']:
+        vel = vel*config['fps']
+    control = xyz*0
+    smooth = xyz*0
+    if config['mode'] in ('free_control', 'damping', 'potential', 'full'):
+        raw = outputs['aux']['controls_raw']
+        mask = outputs['aux']['edge_valid'][:, None]
+        control = (raw.square().sum(-1)*mask).sum()/(mask.sum()*raw.shape[1]).clamp_min(1)
+        diff = raw[:, 1:]-raw[:, :-1]
+        if config['control_smooth_uses_dt']:
+            diff = diff*config['fps']
+        smooth = (diff.square().sum(-1)*mask).sum()/(mask.sum()*diff.shape[1]).clamp_min(1)
+    total = xyz+config['lambda_velocity']*vel+config['lambda_control']*control+config['lambda_control_smooth']*smooth
+    return total, {'xyz': xyz, 'velocity': vel, 'control': control, 'control_smooth': smooth, 'total': total}
+
+
+def multi_hypothesis_loss(outputs, target, config):
+    hypotheses = outputs['xyz_hypotheses']
+    frame_errors = (hypotheses-target[:, None]).norm(dim=-1).mean(-1)
+    weighting = config.get('temporal_weight', 'none')
+    weights = torch.arange(1,target.shape[1]+1,device=target.device,dtype=target.dtype)
+    if weighting == 'none':
+        errors = (hypotheses-target[:, None]).norm(dim=-1).mean((2, 3))
+    else:
+        if weighting == 'exp':
+            weights = torch.exp(weights/config['fps']/config.get('temporal_tau', .5))
+        elif weighting != 'linear':
+            raise ValueError(weighting)
+        errors = (frame_errors*weights).sum(-1)/weights.sum()
+    winner = errors.argmin(1)
+    batch = torch.arange(len(target), device=target.device)
+    xyz = errors[batch, winner].mean()
+    pred = hypotheses[batch, winner] if config.get('wta_on_velocity', False) else outputs['xyz']
+    vel = ((pred[:, 1:]-pred[:, :-1])-(target[:, 1:]-target[:, :-1])).norm(dim=-1).mean() if target.shape[1] > 1 else xyz*0
+    if config['velocity_loss_uses_dt']:
+        vel = vel*config['fps']
+    raw = outputs['aux']['controls_hypotheses'][batch, winner]
+    mask = outputs['aux']['edge_valid'][:, None]
+    control = (raw.square().sum(-1)*mask).sum()/(mask.sum()*raw.shape[1]).clamp_min(1)
+    diff = raw[:, 1:]-raw[:, :-1]
+    if config.get('control_smooth_uses_dt', False):
+        diff = diff*config['fps']
+    smooth = (diff.square().sum(-1)*mask).sum()/(mask.sum()*diff.shape[1]).clamp_min(1)
+    # Bounded hinge avoids rewarding arbitrarily distant hypotheses.
+    diversity = xyz*0
+    if hypotheses.shape[1] > 1 and config.get('lambda_diversity', 0):
+        if config.get('diversity_mode','hinge') == 'negative_variance':
+            diversity = -(hypotheses-hypotheses.mean(1,keepdim=True)).square().sum(-1).mean()
+        else:
+            pairs = torch.triu_indices(hypotheses.shape[1], hypotheses.shape[1], 1, device=target.device)
+            distance = (hypotheses[:, pairs[0]]-hypotheses[:, pairs[1]]).norm(dim=-1).mean((2,3))
+            diversity = (config.get('diversity_margin', .01)-distance).clamp_min(0).mean()
+    total = xyz+config['lambda_velocity']*vel+config['lambda_control']*control+config['lambda_control_smooth']*smooth+config.get('lambda_diversity', 0)*diversity
+    return total, dict(xyz=xyz, velocity=vel, control=control, control_smooth=smooth,
+                       diversity=diversity, hypothesis_variance=hypotheses.var(1, unbiased=False).mean(), total=total)

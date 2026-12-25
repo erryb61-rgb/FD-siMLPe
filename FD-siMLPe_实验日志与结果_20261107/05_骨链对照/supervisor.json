@@ -1,0 +1,38 @@
+{
+  "state": "completed",
+  "supervisor_pid": 8340,
+  "child_pid": null,
+  "completed": [
+    "full_control35k",
+    "chain_control35k"
+  ],
+  "trial": "chain_control35k",
+  "workspace": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_chain_20261103\\trials\\chain_control35k\\workspace",
+  "output_dir": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_chain_20261103\\trials\\chain_control35k\\workspace\\runs\\chain_control35k",
+  "command": [
+    "exps/fd_simlpe_h36m/test.py",
+    "--model-pth",
+    "G:\\siMLPe1\\siMLPe1\\experiments\\fd_chain_20261103\\trials\\chain_control35k\\workspace\\runs\\chain_control35k\\model-iter-35000.pth",
+    "--split",
+    "test",
+    "--output",
+    "G:\\siMLPe1\\siMLPe1\\experiments\\fd_chain_20261103\\trials\\chain_control35k\\workspace\\runs\\chain_control35k\\test_best.json"
+  ],
+  "updated_at": "2026-11-04T16:24:43.724213+08:00",
+  "last_progress": {
+    "iteration": 35000,
+    "lr": 1e-05,
+    "losses": {
+      "xyz": 0.029745257226750255,
+      "velocity": 0.008780125994235277,
+      "control": 28.89600682258606,
+      "control_smooth": 3.9569462537765503,
+      "total": 0.038558235857635736
+    },
+    "gradient_norm": 0.3130779266357422,
+    "elapsed_seconds": 37549.66948210001
+  },
+  "best_trial_by_validation": "full_control35k",
+  "improved_validation": true,
+  "comparison": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_chain_20261103\\comparison.json"
+}

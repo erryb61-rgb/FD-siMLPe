@@ -1,0 +1,22 @@
+[
+  {
+    "model": "full_304",
+    "checkpoint_sha256": "86cfb37fada8eaccec4572ae4c85e7c773c0c84a2a8a245eabf9caf022d3e62a",
+    "max_action_horizon_difference_mm": 0.0
+  },
+  {
+    "model": "lie_304",
+    "checkpoint_sha256": "25564bf34adc19e93830b37496bb2289a73656fedba399dd29337b0cbcba3b5a",
+    "max_action_horizon_difference_mm": 0.0
+  },
+  {
+    "model": "full_2026",
+    "checkpoint_sha256": "831cb2ec4ce87db4c81296c1debd4f9491dc8f78d5a8c701136209548cde30bc",
+    "max_action_horizon_difference_mm": 0.0
+  },
+  {
+    "model": "lie_2026",
+    "checkpoint_sha256": "09945461e7225f6eb97bd8c3c261d0c47fb6bb11e8b2b93fd33b5b3db52d0ab4",
+    "max_action_horizon_difference_mm": 0.0
+  }
+]

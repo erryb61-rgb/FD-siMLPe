@@ -1,0 +1,28 @@
+usage: train.py [-h] [--config CONFIG]
+                [--mode {baseline,geometry,lie,constant,free_control,damping,potential,full}]
+                [--seed SEED] [--iterations ITERATIONS]
+                [--batch-size BATCH_SIZE]
+                [--accumulation-steps ACCUMULATION_STEPS]
+                [--num-workers NUM_WORKERS] [--output-length OUTPUT_LENGTH]
+                [--substeps SUBSTEPS] [--lambda-control LAMBDA_CONTROL]
+                [--lambda-control-smooth LAMBDA_CONTROL_SMOOTH]
+                [--data-root DATA_ROOT] [--device DEVICE]
+                [--output-dir OUTPUT_DIR] [--resume RESUME]
+
+options:
+  -h, --help            show this help message and exit
+  --config CONFIG
+  --mode {baseline,geometry,lie,constant,free_control,damping,potential,full}
+  --seed SEED
+  --iterations ITERATIONS
+  --batch-size BATCH_SIZE
+  --accumulation-steps ACCUMULATION_STEPS
+  --num-workers NUM_WORKERS
+  --output-length OUTPUT_LENGTH
+  --substeps SUBSTEPS
+  --lambda-control LAMBDA_CONTROL
+  --lambda-control-smooth LAMBDA_CONTROL_SMOOTH
+  --data-root DATA_ROOT
+  --device DEVICE
+  --output-dir OUTPUT_DIR
+  --resume RESUME

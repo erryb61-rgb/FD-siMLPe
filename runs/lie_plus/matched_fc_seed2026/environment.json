@@ -1,0 +1,31 @@
+{
+  "python": "3.10.20",
+  "torch": "2.1.0+cu121",
+  "cuda": "12.1",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "source_sha256": {
+    "lib\\geometry\\motion_codec.py": "ba9aa7e7ea12dffc974ae9311d9843bef843c3e6de8fc800683a211811024443",
+    "lib\\geometry\\skeleton.py": "e41ccc13fa8cd919ec181e617f6a0eb4a4bd5b8578ae6c6b83659791bcbeef95",
+    "lib\\geometry\\so3.py": "4a17807d5cb571db2fd5c396dc4ca40da8eebab273c2d319f99687c86b038d59",
+    "lib\\geometry\\__init__.py": "c96a3f86e886ff3c4e79f06424d1ae1fa59b098f95750532a3fabbfd82650845",
+    "lib\\models\\fd_dynamics.py": "d048c10c88bc2d23dca6d1537af1af8daff14f4b9d017f1cdfb556c3c9ddad72",
+    "lib\\models\\fd_simlpe.py": "f8d8b9f8f2a5e7edaa1281cd0523a4b59e9f8cb39caa637e03b443a97304b609",
+    "lib\\losses\\fd_losses.py": "3cef86835f121ac4843ed3555136e4b054558284f724134f9668c85e28136253",
+    "exps\\fd_simlpe_h36m\\check_data.py": "3c0d6d929074e6b02aa1ed85ea0ce2318da30f59ff248d22cb79118b1c38b86e",
+    "exps\\fd_simlpe_h36m\\common.py": "b61981995829ff12ac65dbc002fbd7f7aa6255902130a1092c53008b4177fb1b",
+    "exps\\fd_simlpe_h36m\\config.py": "a66f73baa2544eb5c6a1c29245298b40752db368e3d295a5d11c461afb111e0b",
+    "exps\\fd_simlpe_h36m\\evaluate.py": "5d12acd1c95dbd5d55172b1202eff149d54a45cc09211ddfdd92f93d4911ef35",
+    "exps\\fd_simlpe_h36m\\preflight.py": "37fb623cd99057af4808124dd0ce12ad50a2c07c4b314cefdfd1fdd618d0d5c7",
+    "exps\\fd_simlpe_h36m\\prepare_configs.py": "f9b68f6f8d357ae704603f19898cf79831a2ca182226d676d25be68b6fac75c3",
+    "exps\\fd_simlpe_h36m\\prepare_lie_plus.py": "fdd62769c4afc1c76dbdbd0137195689cac194838b43994efe0f804f7148dfd0",
+    "exps\\fd_simlpe_h36m\\run_full.py": "1738dedb3d8d773e4df0b519ab331f3d7441db7ca2b5bd87b36e1e1633cac8e5",
+    "exps\\fd_simlpe_h36m\\summarize.py": "c53559f4990ab251f2f8ddca7b0d0a9879053b28d061e90ec80e3d22eec00ef4",
+    "exps\\fd_simlpe_h36m\\test.py": "219b2dcfd79522967c21c66e6c31720e64c22515890215b082238ad138f7b9ae",
+    "exps\\fd_simlpe_h36m\\train.py": "db1e68b532b072d001996c47d80f5b988f351d1c35693f74fc9b19e7cc9da041",
+    "lib\\datasets\\fd_h36m.py": "b43f28bb4c2d8ed52a21fa26af44b0eae7cec3e2d9d570bff7c868ce7627771f",
+    "exps\\baseline_h36m\\mlp.py": "cd491a6c0ce4c9f797b99b251e5c8b43fcb19f7c37eabb4506ff73494af843d6",
+    "lib\\models\\lie_plus.py": "2d5c1322cc16b38aaeed2df9584b58a8fcefde164f74ec56f24c454eb676b273",
+    "lib\\gcn.py": "42db2c008a108255f89751f6bd16cff0622da4b75628210b8c323e0cf04be586"
+  }
+}

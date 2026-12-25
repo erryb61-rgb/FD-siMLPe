@@ -1,0 +1,38 @@
+--- full/fd_simlpe.py
++++ chain/fd_simlpe.py
+@@ -92,6 +92,17 @@
+             # Same parameter budget in all four dynamics ablations.
+             self.dynamics_head = HistoryDynamicsHead(self.skeleton)
+ 
++        if config.get('chain_control', False):
++            # Preserve baseline RNG stream and initialization of existing layers.
++            with torch.random.fork_rng(devices=[]):
++                self.chain_head = nn.Sequential(nn.Linear(60, 32), nn.SiLU(), nn.Linear(32, 30))
++                nn.init.zeros_(self.chain_head[-1].weight)
++                nn.init.zeros_(self.chain_head[-1].bias)
++            adjacency = torch.zeros(self.k, self.k)
++            for i, j in self.skeleton.pairs:
++                adjacency[i, j] = adjacency[j, i] = 1
++            self.register_buffer('chain_adjacency', adjacency)
++
+     def forward(self, x_obs, horizon=None, observed_context=None):
+         horizon = self.config['output_length'] if horizon is None else horizon
+         if x_obs.ndim != 4 or x_obs.shape[1:] != (self.config['input_length'], 22, 3):
+@@ -108,6 +119,17 @@
+         else:
+             out = self.backbone(encoded['features'], horizon)
+         controls = out[..., :3*self.k].reshape(b, horizon, self.k, 3)
++        if hasattr(self, 'chain_head'):
++            # Only observable neighboring edges; no extra joints or future labels.
++            local = torch.cat((encoded['u'][:, -5:], encoded['omega'][:, -5:]*self.dt), -1)
++            valid = encoded['edge_valid']
++            local = local*valid[:, None, :, None]
++            weights = self.chain_adjacency[None]*valid[:, None, :]
++            weights = weights/weights.sum(-1, keepdim=True).clamp_min(1)
++            neighbor = torch.einsum('bij,btjc->btic', weights, local)
++            features = torch.cat((local, neighbor), -1).permute(0, 2, 1, 3).flatten(2)
++            correction = self.chain_head(features).reshape(b, self.k, 10, 3).permute(0, 2, 1, 3)
++            controls = controls + correction[:, :horizon]
+         root_delta = out[..., 3*self.k:].reshape(b, horizon, self.r, 3)*encoded['context']['scale'][:, None, None, None]
+         u0, w0 = encoded['u'][:, -1], encoded['omega'][:, -1]
+         mask = encoded['edge_valid']

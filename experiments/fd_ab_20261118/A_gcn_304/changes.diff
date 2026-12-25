@@ -1,0 +1,42 @@
+--- baseline
++++ A_gcn_304
+@@ -29,11 +29,14 @@
+         nn.init.zeros_(self.motion_fc_out.bias)
+         self.register_buffer('dct', dct_matrix(frames))
+ 
+-    def forward(self, x, horizon):
++    def forward(self, x, horizon, auxiliary=None):
+         if x.shape[1] != self.dct.shape[0] or not 1 <= horizon <= x.shape[1]:
+             raise ValueError('Fixed history length required, with 1 <= horizon <= history')
+         x = torch.matmul(self.dct, x)
+-        x = self.motion_fc_in(x).transpose(1, 2)
++        x = self.motion_fc_in(x)
++        if auxiliary is not None:
++            x = x + torch.matmul(self.dct, auxiliary)
++        x = x.transpose(1, 2)
+         x = self.motion_mlp(x).transpose(1, 2)
+         return torch.matmul(self.dct.T, self.motion_fc_out(x))[:, :horizon]
+ 
+@@ -92,6 +95,12 @@
+             # Same parameter budget in all four dynamics ablations.
+             self.dynamics_head = HistoryDynamicsHead(self.skeleton)
+ 
++        if config.get('auxiliary_branch'):
++            from lib.models.fd_auxiliary import AuxiliaryBranch
++            with torch.random.fork_rng(devices=[]):
++                torch.manual_seed(config.get('seed_init', config['seed'])+7301)
++                self.auxiliary = AuxiliaryBranch(config['auxiliary_branch'], self.skeleton, config['hidden_dim'])
++
+     def forward(self, x_obs, horizon=None, observed_context=None):
+         horizon = self.config['output_length'] if horizon is None else horizon
+         if x_obs.ndim != 4 or x_obs.shape[1:] != (self.config['input_length'], 22, 3):
+@@ -106,7 +115,8 @@
+         if self.mode == 'constant':
+             out = x_obs.new_zeros(b, horizon, 3*self.k+3*self.r)
+         else:
+-            out = self.backbone(encoded['features'], horizon)
++            auxiliary = self.auxiliary(encoded) if hasattr(self, 'auxiliary') else None
++            out = self.backbone(encoded['features'], horizon, auxiliary)
+         controls = out[..., :3*self.k].reshape(b, horizon, self.k, 3)
+         root_delta = out[..., 3*self.k:].reshape(b, horizon, self.r, 3)*encoded['context']['scale'][:, None, None, None]
+         u0, w0 = encoded['u'][:, -1], encoded['omega'][:, -1]

@@ -1,0 +1,18 @@
+test_constant_static_and_damping (__main__.DynamicsTests) ... ok
+test_potential_and_continuous_energy (__main__.DynamicsTests) ... ok
+test_refinement (__main__.DynamicsTests) ... ok
+test_exp_log_and_gradients (__main__.GeometryTests) ... ok
+test_native_mapping_and_codec (__main__.GeometryTests) ... ok
+test_swing_boundary (__main__.GeometryTests) ... ok
+test_accumulation_equivalence (__main__.ModelTests) ... ok
+test_all_modes_shapes_finite_backward (__main__.ModelTests) ... ok
+test_baseline_matches_original (__main__.ModelTests) ... ok
+test_checkpoint_resume_matches_uninterrupted (__main__.ModelTests) ... ok
+test_evaluation_matches_original_script (__main__.ModelTests) ... ok
+test_resume_batch_sampler (__main__.ModelTests) ... ok
+test_rollout_context_no_label_leak (__main__.ModelTests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.167s
+
+OK

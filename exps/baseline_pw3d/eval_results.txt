@@ -1,0 +1,4 @@
+checkpoint: D:\siMLPe\exps\baseline_pw3d\log\snapshot_3dpw_kinematics\model-iter-60000.pth
+exit_code: 0
+mpjpe_mm (#2 #4 #8 #10 #14 #18 #22 #25):
+[12.839428, 25.216514, 50.527315, 61.825712, 79.662542, 92.179079, 99.617893, 103.621879]

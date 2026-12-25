@@ -1,0 +1,18 @@
+{
+  "s1_lr1e4_seed304": "ok",
+  "s1_lr1e4_seed2026": "ok",
+  "s2_nhyp2_seed304": "ok",
+  "s1_lr3e4_seed304": "ok",
+  "s1_lr3e4_seed2026": "ok",
+  "s2_softwta_seed2026": "ok",
+  "s2_softwta_seed304": "ok",
+  "s2_nhyp2_seed2026": "ok",
+  "s4_nogcn_seed304": "ok",
+  "s4_nogcn_seed2026": "ok",
+  "s4_nobg_seed304": "ok",
+  "s4_nobg_seed2026": "ok",
+  "s3_reproj_seed304": "ok",
+  "s3_reproj_seed2026": "ok",
+  "s5_t1learn_seed2026": "ok",
+  "s5_t1learn_seed304": "ok"
+}

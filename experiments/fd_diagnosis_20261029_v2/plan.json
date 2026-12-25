@@ -1,0 +1,15 @@
+{
+  "original_run": "D:\\siMLPe1\\runs\\fd_simlpe_h36m\\full_seed888",
+  "data_root": "D:\\siMLPe1\\data",
+  "selection": "S11 mean of eight timepoints only; S5 after freezing checkpoint",
+  "trials": [
+    {
+      "name": "velocity_residual35k",
+      "kind": "velocity",
+      "workspace": "D:\\siMLPe1\\experiments\\fd_diagnosis_20261029_v2\\trials\\velocity_residual35k\\workspace",
+      "output": "D:\\siMLPe1\\experiments\\fd_diagnosis_20261029_v2\\trials\\velocity_residual35k\\workspace\\runs\\velocity_residual35k",
+      "config": "D:\\siMLPe1\\experiments\\fd_diagnosis_20261029_v2\\trials\\velocity_residual35k\\config.json",
+      "target": 35000
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "state": "completed",
+  "supervisor_pid": 105932,
+  "training_pid": 99276,
+  "evaluation_pid": 67464,
+  "output_dir": "D:\\siMLPe1\\runs\\fd_simlpe_h36m\\full_seed888",
+  "log_dir": "D:\\siMLPe1\\runs\\launch_logs\\full_seed888_20261026_175415",
+  "config": "D:\\siMLPe1\\exps\\fd_simlpe_h36m\\configs\\full_seed888.json",
+  "updated_at": "2026-10-27T08:16:11.326541+08:00",
+  "last_progress": {
+    "iteration": 35000,
+    "lr": 1e-05,
+    "losses": {
+      "xyz": 0.029486058745533228,
+      "velocity": 0.008745272469241172,
+      "control": 28.37920904159546,
+      "control_smooth": 3.9481143057346344,
+      "total": 0.03826365899294615
+    },
+    "gradient_norm": 0.24894969165325165,
+    "elapsed_seconds": 51633.780838000006
+  },
+  "checkpoints": [
+    "model-iter-10000.pth",
+    "model-iter-15000.pth",
+    "model-iter-20000.pth",
+    "model-iter-25000.pth",
+    "model-iter-30000.pth",
+    "model-iter-5000.pth"
+  ],
+  "selected_checkpoint": "model-iter-35000.pth",
+  "selected_iteration": 35000,
+  "result_file": "D:\\siMLPe1\\runs\\fd_simlpe_h36m\\full_seed888\\test_best.json",
+  "time_ms": [
+    80,
+    160,
+    320,
+    400,
+    560,
+    720,
+    880,
+    1000
+  ],
+  "mpjpe_mm": [
+    10.134443637123331,
+    22.905169208456453,
+    48.57535401514421,
+    60.06543135456741,
+    79.48433816004544,
+    94.2593202367425,
+    106.57894063492616,
+    114.45758981605371
+  ]
+}

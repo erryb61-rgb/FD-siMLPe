@@ -1,0 +1,88 @@
+{
+  "route": "A",
+  "split": {
+    "train": [
+      "S1",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "validation": [
+      "S11"
+    ],
+    "test": [
+      "S5"
+    ]
+  },
+  "frames_zero_based": [
+    1,
+    3,
+    7,
+    9,
+    13,
+    17,
+    21,
+    24
+  ],
+  "times_ms": [
+    80,
+    160,
+    320,
+    400,
+    560,
+    720,
+    880,
+    1000
+  ],
+  "joints": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    21,
+    22,
+    25,
+    26,
+    27,
+    29,
+    30
+  ],
+  "action_order": [
+    "walking",
+    "eating",
+    "smoking",
+    "discussion",
+    "directions",
+    "greeting",
+    "phoning",
+    "posing",
+    "purchases",
+    "sitting",
+    "sittingdown",
+    "takingphoto",
+    "waiting",
+    "walkingdog",
+    "walkingtogether"
+  ],
+  "sha256": {
+    "exps/fd_simlpe_h36m/test.py": "219b2dcfd79522967c21c66e6c31720e64c22515890215b082238ad138f7b9ae",
+    "exps/fd_simlpe_h36m/evaluate.py": "d91c8822ed3b9bcc08c4896e2b870c5f1747d3995c7f0e825fcd3a230a86a190",
+    "lib/datasets/fd_h36m.py": "b43f28bb4c2d8ed52a21fa26af44b0eae7cec3e2d9d570bff7c868ce7627771f",
+    "lib/datasets/h36m_eval.py": "1aa4e560c02a374e6576ef7142ca19b748faf96f34a5d1ef8830506753643d69",
+    "lib/utils/misc.py": "3904da3b3c352120d1e36310d29b90ea419200cb74483bee788120be5661d1e4"
+  },
+  "manifest_sha256": "ea994a88a459e977fdd42a588a2b99a7130cec29e63b4c434c58dd0f08748d1a",
+  "tolerance_mm": 0.001
+}

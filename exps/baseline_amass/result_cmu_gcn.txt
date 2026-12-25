@@ -1,0 +1,36 @@
+CMU_test GCN Evaluation Results (siMLPe + SpatialGCN)
+Train: batch=32, num_workers=0, iters=60000, dim=75, joints=25
+Eval horizons (ms): 80 / 160 / 320 / 400 / 560 / 720 / 880 / 1000
+
+=== Baseline MLP ===
+Model: log/snapshot/model-iter-60000.pth | params ≈ 141000
+MPJPE (mm):  11.578   26.894   58.376   71.601   91.270  104.260  112.913  117.676
+
+=== Variant A: spatial (in/out GCN) — still best GCN so far ===
+Best: log/snapshot_gcn/model-iter-50000.pth | params ≈ 130874
+MPJPE (mm):  11.675   27.240   58.406   71.675   91.237  104.102  113.182  118.153
+Note: closest to baseline; does not beat it.
+
+=== Variant B: mid (Linear IO + 8 residual GCN, MLP 48→40, A renorm) ===
+Params ≈ 125696
+Best: log/snapshot_gcn_mid/model-iter-60000.pth
+MPJPE (mm):  12.829   27.749   59.160   72.362   91.441  103.424  112.121  117.438
+Raw: [12.828579, 27.748884, 59.160287, 72.362331, 91.441098, 103.424242, 112.121069, 117.43766]
+Note: long-horizon slightly ≤ baseline, short-horizon clearly worse.
+
+=== Variant C: spatial_out (Linear in + GCN out + A renorm) ===
+Params ≈ 135937
+Best: log/snapshot_gcn_spatial_out/model-iter-50000.pth
+MPJPE (mm):  12.302   27.884   59.297   72.290   91.800  105.090  114.282  119.828
+Raw: [12.301826, 27.883849, 59.297057, 72.289915, 91.800256, 105.089998, 114.28156, 119.827601]
+Other:
+  30k: [12.343901, 28.484535, 61.64796, 75.326674, 95.488742, 108.339539, 116.854595, 121.658324]
+  35k: [12.386489, 28.251143, 61.164951, 74.802542, 95.06686, 108.029667, 116.297177, 120.797913]
+  40k: [12.311959, 28.037084, 59.806869, 72.929976, 92.981057, 106.469132, 115.571092, 120.775743]
+  60k: [12.098035, 27.68589, 59.76051, 73.045246, 92.964898, 106.284591, 115.506715, 120.858846]
+Note: worse than baseline and worse than spatial / mid.
+
+=== Conclusion (CMU) ===
+Tried 3 GCN structures (spatial / mid / spatial_out), all with fewer params than MLP.
+None beats the MLP baseline on CMU_test. Best GCN remains spatial@50k (near-baseline).
+Report honestly: structure changes attempted; GCN helps 3DPW but not CMU.

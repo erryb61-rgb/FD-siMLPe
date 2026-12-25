@@ -1,0 +1,10 @@
+{
+  "selection": "minimum S11 validation mean across training checkpoints",
+  "best": {
+    "checkpoint": "model-iter-35000.pth",
+    "iteration": 35000,
+    "validation_mean_mm": 55.04065089421444
+  },
+  "checkpoint": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_ab_20261118\\A_gcn_304\\workspace\\runs\\train\\model-iter-35000.pth",
+  "sha256": "fa9fb911321e713dd908176f3e9981f65c0de0e64d1851eccf0e5ded51faf630"
+}

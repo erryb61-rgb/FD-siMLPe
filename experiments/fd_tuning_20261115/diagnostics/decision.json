@@ -1,0 +1,5 @@
+{
+  "status": "passed",
+  "regularization_sweep": "exploratory; test all eight as preregistered",
+  "note": "Fixed-batch gradients are observations, not proof of causal performance gains"
+}

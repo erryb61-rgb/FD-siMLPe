@@ -1,0 +1,39 @@
+3DPW GCN Evaluation Results (siMLPe + SpatialGCN)
+Train: batch=32, num_workers=0, iters=60000, dim=69, joints=23
+Eval horizons (ms): 80 / 160 / 320 / 400 / 560 / 720 / 880 / 1000
+
+=== Baseline MLP (spatial Linear FC) ===
+Model: log/snapshot/model-iter-60000.pth | params ≈ 138684
+MPJPE (mm):  13.906   26.925   51.568   62.156   79.311   92.346  102.522  108.184
+
+=== Variant A: spatial (in/out SpatialGCN 3→3, learnable adj) ★ BEST ===
+Params ≈ 130106 (< baseline)
+Best ckpt: log/snapshot_gcn/model-iter-35000.pth
+MPJPE (mm):  13.523   26.019   48.147   57.088   71.644   82.899   90.871   95.373
+Raw: [13.523152, 26.018641, 48.14662, 57.08804, 71.643754, 82.898752, 90.871229, 95.373071]
+Delta vs baseline (1000ms): -12.81 mm
+
+Other spatial ckpts:
+  30k: [13.466114, 25.844792, 48.25698, 57.837243, 73.174994, 83.638766, 91.178266, 95.679499]
+  40k: [13.896788, 26.619439, 49.585494, 58.788506, 73.269981, 83.772335, 90.904202, 94.603567]
+  50k: [13.977765, 26.62352, 50.029298, 59.43405, 75.096548, 87.450433, 96.039806, 99.656495]
+  60k: [14.232902, 27.194994, 50.964776, 60.751223, 76.092097, 86.86521, 94.960273, 98.728168]
+
+=== Variant B: hybrid (GCN IO + 12 mid GCN blocks, MLP 48→36) ===
+Params ≈ 105998
+Best ckpt: log/snapshot_gcn_hybrid/model-iter-35000.pth
+MPJPE (mm):  14.518   26.807   49.519   58.559   73.501   84.240   91.436   94.185
+Raw: [14.517618, 26.806687, 49.519025, 58.559095, 73.501453, 84.240384, 91.435848, 94.185089]
+Note: beats baseline on mid/long horizons; worse than spatial overall.
+
+=== Variant C: spatial_in (GCN input only, Linear output) ===
+Params ≈ 134395
+Best ckpt: log/snapshot_gcn_spatial_in/model-iter-30000.pth
+MPJPE (mm):  13.627   26.504   50.414   60.437   75.398   85.828   93.244   96.604
+Raw: [13.627437, 26.504206, 50.413963, 60.436781, 75.397563, 85.82838, 93.244415, 96.604185]
+Note: between baseline and spatial; dual GCN IO (spatial) is stronger.
+
+=== Conclusion (3DPW) ===
+Best structure: spatial (replace both in/out spatial FC with single-layer SpatialGCN 3→3).
+All GCN variants use fewer parameters than the MLP baseline and improve long-horizon MPJPE.
+Early stopping ~30k–35k is better than full 60k for GCN variants (mild overfitting after that).

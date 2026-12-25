@@ -1,0 +1,18 @@
+{
+  "rows": 983040,
+  "recomputed_delta_mm": 1.2709535270685637,
+  "models": [
+    {
+      "mode": "fd",
+      "params": 144991,
+      "latency_ms_sample": 5.114893489610495,
+      "peak_eval_mb": 75.115234375
+    },
+    {
+      "mode": "lie",
+      "params": 140946,
+      "latency_ms_sample": 2.141515026172177,
+      "peak_eval_mb": 73.9111328125
+    }
+  ]
+}

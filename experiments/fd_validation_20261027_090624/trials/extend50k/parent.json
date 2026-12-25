@@ -1,0 +1,12 @@
+{
+  "checkpoint": "D:\\siMLPe1\\runs\\fd_simlpe_h36m\\full_seed888\\model-iter-35000.pth",
+  "sha256": "0a73de8b56351588ecbc1b9337a90ce213aa04830d7adc5560088ae32c9fcad6",
+  "iteration": 35000,
+  "restore": [
+    "model",
+    "optimizer",
+    "rng",
+    "sampler",
+    "best_validation"
+  ]
+}

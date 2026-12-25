@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "loss": 0.1476663500070572,
+  "auxiliary_grad_norms": {
+    "depthwise.weight": 3.899160942039126e-12,
+    "depthwise.bias": 2.596386213665758e-12,
+    "output.weight": 1.7182774092461273e-09,
+    "output.bias": 4.382444407369235e-10
+  },
+  "parameters": 153247,
+  "peak_memory_bytes": 153492992,
+  "base_initialization_identical": true,
+  "disabled_branch_exact": true,
+  "rollout25": true,
+  "checkpoint_roundtrip": true
+}

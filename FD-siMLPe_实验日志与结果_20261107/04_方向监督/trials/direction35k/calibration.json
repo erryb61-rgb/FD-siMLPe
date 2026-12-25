@@ -1,0 +1,15 @@
+{
+  "losses": {
+    "xyz": 0.13775140047073364,
+    "velocity": 0.034200482070446014,
+    "control": 7.56023426062113e-17,
+    "control_smooth": 9.940493291665138e-18,
+    "direction": 0.16535736620426178,
+    "total": 0.18848761916160583
+  },
+  "base_gradient_norm": 0.07861998677253723,
+  "weighted_direction_gradient_norm": 0.00046269502490758896,
+  "gradient_ratio": 0.005885208633349874,
+  "lambda_direction": 0.1,
+  "selection": "fixed a priori 0.1; training S1 only; no optimizer updates"
+}

@@ -1,0 +1,13 @@
+{
+  "subject": "S1",
+  "sequence": "walking_1",
+  "starts": [
+    0,
+    75,
+    150,
+    225
+  ],
+  "input": 50,
+  "target": 10,
+  "augmentation": false
+}

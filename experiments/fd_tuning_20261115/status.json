@@ -1,0 +1,6 @@
+{
+  "child_status": "control_lr/status.json",
+  "stage": "control_lr_conditional_experiments",
+  "optimization_screening": "screening.json",
+  "final_stage_report_complete": false
+}

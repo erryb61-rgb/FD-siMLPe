@@ -1,0 +1,21 @@
+{
+  "trial": "free_control35k",
+  "status": "passed",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "parameters": 144991,
+  "forward_shape": [
+    32,
+    10,
+    22,
+    3
+  ],
+  "rollout_shape": [
+    2,
+    25,
+    22,
+    3
+  ],
+  "accumulation_steps": 8,
+  "optimizer_updates": 0,
+  "peak_allocated_mb": 150.1337890625
+}

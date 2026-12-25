@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "G:\siMLPe1\siMLPe1\reports\next\run_phase1.py", line 31, in <module>
+    future.result()
+  File "E:\miniconda\envs\pdanet\lib\concurrent\futures\_base.py", line 458, in result
+    return self.__get_result()
+  File "E:\miniconda\envs\pdanet\lib\concurrent\futures\_base.py", line 403, in __get_result
+    raise self._exception
+  File "E:\miniconda\envs\pdanet\lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "G:\siMLPe1\siMLPe1\reports\next\run_phase1.py", line 15, in call
+    subprocess.run([sys.executable, '-u', SCRIPT, *args], cwd=ROOT,
+  File "E:\miniconda\envs\pdanet\lib\subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['E:\\miniconda\\envs\\pdanet\\python.exe', '-u', 'exps/fd_simlpe_h36m/ensemble_probe.py', 'predict', '--legacy-model-pth', 'checkpoints/h36m_model_35000.pth', '--split', 'validation', '--device', 'cuda:0', '--tta-axis', '0', '--out', 'preds/{split}_simlpe_ax0.npz']' returned non-zero exit status 1.

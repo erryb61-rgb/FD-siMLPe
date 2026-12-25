@@ -1,0 +1,6 @@
+Waiting for 40-step smoke validation
+Smoke passed, launching 3 workers
+DONE triple_seed888: ok
+DONE triple_seed304: ok
+DONE triple_seed2026: ok
+SUMMARY: {"triple_seed888": "ok", "triple_seed304": "ok", "triple_seed2026": "ok"}

@@ -1,0 +1,9 @@
+3DPW Test Evaluation Results (siMLPe)
+Model: log/snapshot/model-iter-60000.pth
+Train iters: 60000 | joints: 23 | dim: 69 | batch_size: 32 | num_workers: 0
+
+Time (ms):     80      160      320      400      560      720      880     1000
+MPJPE (mm):  13.906   26.925   51.568   62.156   79.311   92.346  102.522  108.184
+
+Raw:
+[13.906043, 26.924813, 51.567502, 62.156394, 79.310504, 92.34602, 102.522036, 108.183824]

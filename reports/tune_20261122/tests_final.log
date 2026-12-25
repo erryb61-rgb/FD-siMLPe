@@ -1,0 +1,36 @@
+test_constant_static_and_damping (test_fd_h36m.DynamicsTests) ... ok
+test_potential_and_continuous_energy (test_fd_h36m.DynamicsTests) ... ok
+test_refinement (test_fd_h36m.DynamicsTests) ... ok
+test_exp_log_and_gradients (test_fd_h36m.GeometryTests) ... ok
+test_native_mapping_and_codec (test_fd_h36m.GeometryTests) ... ok
+test_swing_boundary (test_fd_h36m.GeometryTests) ... ok
+test_accumulation_equivalence (test_fd_h36m.ModelTests) ... ok
+test_all_modes_shapes_finite_backward (test_fd_h36m.ModelTests) ... ok
+test_baseline_matches_original (test_fd_h36m.ModelTests) ... ok
+{"status": "START", "config": {"model_name": "fd_simlpe", "mode": "baseline", "input_length": 50, "output_length": 10, "fps": 25, "num_layers": 1, "hidden_dim": 66, "substeps": 1, "fixed_inertia": 1.0, "geometry_mode": "observable_forest", "backbone_mode": "standard_simlpe", "velocity_loss_uses_dt": false, "lambda_velocity": 1.0, "lambda_control": 1e-06, "lambda_control_smooth": 1e-06, "control_smooth_uses_dt": false, "batch_size": 2, "accumulation_steps": 2, "num_workers": 0, "iterations": 2, "learning_rate": 0.0003, "learning_rate_after": 1e-05, "lr_drop": 30000, "weight_decay": 0.0001, "seed": 888, "data_aug": true, "save_every": 1, "print_every": 100, "device": "cpu", "data_root": "data", "output_dir": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\tmpwki73xcv\\continuous"}, "parameters": 11526, "train_windows": 16, "validation_windows": 16}
+{"iteration": 1, "lr": 0.0003, "losses": {"xyz": 0.0687624141573906, "velocity": 0.011431533843278885, "control": 0.0, "control_smooth": 0.0, "total": 0.08019395172595978}, "gradient_norm": 0.40909406542778015, "elapsed_seconds": 0.005974599858745933}
+SAVED model-iter-1.pth validation_mean_mm=1.00000
+SAVED model-iter-2.pth validation_mean_mm=1.00000
+{"status": "START", "config": {"model_name": "fd_simlpe", "mode": "baseline", "input_length": 50, "output_length": 10, "fps": 25, "num_layers": 1, "hidden_dim": 66, "substeps": 1, "fixed_inertia": 1.0, "geometry_mode": "observable_forest", "backbone_mode": "standard_simlpe", "velocity_loss_uses_dt": false, "lambda_velocity": 1.0, "lambda_control": 1e-06, "lambda_control_smooth": 1e-06, "control_smooth_uses_dt": false, "batch_size": 2, "accumulation_steps": 2, "num_workers": 0, "iterations": 1, "learning_rate": 0.0003, "learning_rate_after": 1e-05, "lr_drop": 30000, "weight_decay": 0.0001, "seed": 888, "data_aug": true, "save_every": 1, "print_every": 100, "device": "cpu", "data_root": "data", "output_dir": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\tmpwki73xcv\\resumed"}, "parameters": 11526, "train_windows": 16, "validation_windows": 16}
+{"iteration": 1, "lr": 0.0003, "losses": {"xyz": 0.0687624141573906, "velocity": 0.011431533843278885, "control": 0.0, "control_smooth": 0.0, "total": 0.08019395172595978}, "gradient_norm": 0.40909406542778015, "elapsed_seconds": 0.005344400182366371}
+SAVED model-iter-1.pth validation_mean_mm=1.00000
+{"status": "START", "config": {"model_name": "fd_simlpe", "mode": "baseline", "input_length": 50, "output_length": 10, "fps": 25, "num_layers": 1, "hidden_dim": 66, "substeps": 1, "fixed_inertia": 1.0, "geometry_mode": "observable_forest", "backbone_mode": "standard_simlpe", "velocity_loss_uses_dt": false, "lambda_velocity": 1.0, "lambda_control": 1e-06, "lambda_control_smooth": 1e-06, "control_smooth_uses_dt": false, "batch_size": 2, "accumulation_steps": 2, "num_workers": 0, "iterations": 2, "learning_rate": 0.0003, "learning_rate_after": 1e-05, "lr_drop": 30000, "weight_decay": 0.0001, "seed": 888, "data_aug": true, "save_every": 1, "print_every": 100, "device": "cpu", "data_root": "data", "output_dir": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\tmpwki73xcv\\resumed"}, "parameters": 11526, "train_windows": 16, "validation_windows": 16}
+SAVED model-iter-2.pth validation_mean_mm=1.00000
+test_checkpoint_resume_matches_uninterrupted (test_fd_h36m.ModelTests) ... ok
+test_evaluation_matches_original_script (test_fd_h36m.ModelTests) ... ok
+test_resume_batch_sampler (test_fd_h36m.ModelTests) ... ok
+test_rollout_context_no_label_leak (test_fd_h36m.ModelTests) ... ok
+test_disabled_groups_and_mixers_equal_original (test_lie_plus.LiePlusTests) ... ok
+test_evaluation_variance_and_full_cpu (test_lie_plus.LiePlusTests) ... ok
+test_full_depth_cuda (test_lie_plus.LiePlusTests) ... ok
+test_mask_and_no_future_leakage_rollout (test_lie_plus.LiePlusTests) ... ok
+test_optimizer_checkpoint_resume (test_lie_plus.LiePlusTests) ... ok
+test_shapes_gradients_and_bone_lengths (test_lie_plus.LiePlusTests) ... ok
+test_wta_routes_only_winner (test_lie_plus.LiePlusTests) ... ok
+test_zero_control_great_circle_and_static (test_lie_plus.LiePlusTests) ... ok
+test_zero_mixers_and_identity_parameter_count (test_lie_plus.LiePlusTests) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 3.721s
+
+OK

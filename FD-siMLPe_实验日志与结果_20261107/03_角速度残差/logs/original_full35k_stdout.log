@@ -1,0 +1,5 @@
+batch 0
+batch 30
+batch 60
+batch 90
+{"pred_selected22_eight_time_mean_mm": 60.305431020388475, "oracle_root_selected22_eight_time_mean_mm": 44.88244593805445, "oracle_direction_selected22_eight_time_mean_mm": 29.876758084412096, "oracle_both_selected22_eight_time_mean_mm": 2.756574091483018e-05, "root_joint_eight_time_mean_mm": 29.6505324177753, "nonroot_chain_relative_eight_time_mean_mm": 58.08316603963795}

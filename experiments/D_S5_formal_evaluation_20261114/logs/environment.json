@@ -1,0 +1,10 @@
+{
+  "torch": "2.1.0+cu121",
+  "cuda": "12.1",
+  "cudnn": 8801,
+  "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "deterministic": true,
+  "tf32_matmul": false,
+  "tf32_cudnn": true
+}

@@ -1,0 +1,11 @@
+{
+  "criterion": "minimum S11 validation_mean_mm; no S5 read",
+  "winner": "c1_hybrid",
+  "s11_scores": {
+    "b1_cos50k": 54.46713458742791,
+    "b2_cos35k": 54.50385182530057,
+    "c1_hybrid": 52.57080057924322,
+    "c2_hybrid_cos50k": 53.14111238277789
+  },
+  "passes_53_6": true
+}

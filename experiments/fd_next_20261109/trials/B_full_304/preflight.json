@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "seed": 304,
+  "mode": "full",
+  "updates": 0,
+  "params": 144991,
+  "gpu": "NVIDIA GeForce RTX 2080",
+  "torch": "2.1.0+cu121",
+  "numpy": "1.26.4",
+  "cudnn": 8801,
+  "cuda": "12.1"
+}

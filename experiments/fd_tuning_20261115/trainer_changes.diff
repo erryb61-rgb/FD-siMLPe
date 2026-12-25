@@ -1,0 +1,54 @@
+--- C2/train.py
++++ tuning/train.py
+@@ -7,6 +7,8 @@
+ import platform
+ import hashlib
+ import time
++import os
++import datetime
+ from pathlib import Path
+ import torch
+ from torch.utils.data import DataLoader
+@@ -42,6 +44,7 @@
+             saved = output/'source'/p.relative_to(ROOT)
+             saved.parent.mkdir(parents=True, exist_ok=True)
+             saved.write_bytes(p.read_bytes())
++    initial_rng = rng_state()
+     model = FDSiMLPe(config).to(device)
+     optimizer = torch.optim.Adam(model.parameters(), lr=config['learning_rate'], weight_decay=config['weight_decay'])
+     train = FDH36M(resolve_path(config['data_root']), 'train', config['input_length'], config['output_length'], config['data_aug'])
+@@ -49,6 +52,10 @@
+     sampler = ReplayBatchSampler(len(train), config['batch_size'], config['seed_dataloader'])
+     start, best = 0, float('inf')
+     torch.manual_seed(config['seed_augmentation'])  # paired data augmentation stream
++    if resume is None:
++        torch.save(dict(initialization=initial_rng, augmentation=rng_state(),
++                        sampler=sampler.state_dict(),loader_seed=config['seed_dataloader']+1),
++                   output/'initial_rng_states.pth')
+     if resume:
+         checkpoint = torch.load(resolve_path(resume), map_location='cpu', weights_only=False)
+         model.load_state_dict(checkpoint['model'])
+@@ -85,12 +92,23 @@
+             if iteration == 1 or iteration % 500 == 0:
+                 from diagnosis_stats import record
+                 record(output, model, result, history, totals, iteration)
++            if iteration == 1 or iteration % 500 == 0:
++                from tuning_stats import snapshot
++                before_update = snapshot(model)
+             optimizer.step()
++            if iteration == 1 or iteration % 500 == 0:
++                from tuning_stats import updates
++                updates(output, model, before_update, iteration)
++
+             if iteration == 1 or iteration % config['print_every'] == 0:
+                 row = dict(iteration=iteration, lr=lr, losses=totals, gradient_norm=float(grad), elapsed_seconds=time.perf_counter()-total_seconds)
+                 log.write(json.dumps(row, allow_nan=False)+'\n')
+                 log.flush()
+                 print(json.dumps(row, allow_nan=False), flush=True)
++                write_json(output/'heartbeat.json', dict(state='training',pid=os.getpid(),
++                           iteration=iteration,last_checkpoint=(iteration//config['save_every'])*config['save_every'],
++                           time=datetime.datetime.now().astimezone().isoformat(),error=None))
++
+             if iteration % config['save_every'] == 0 or iteration == config['iterations']:
+                 # Validation only, never select a model using S5 test errors.
+                 score = evaluate(model, val_loader, device)

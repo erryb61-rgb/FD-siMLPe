@@ -1,0 +1,6 @@
+{
+  "python": "3.10.20",
+  "torch": "2.1.0+cu121",
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce RTX 2080"
+}

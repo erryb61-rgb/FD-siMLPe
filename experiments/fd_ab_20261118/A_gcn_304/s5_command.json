@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "E:\\miniconda\\envs\\pdanet\\python.exe",
+    "-Bu",
+    "exps/fd_simlpe_h36m/test.py",
+    "--model-pth",
+    "G:\\siMLPe1\\siMLPe1\\experiments\\fd_ab_20261118\\A_gcn_304\\workspace\\runs\\train\\model-iter-35000.pth",
+    "--split",
+    "test",
+    "--device",
+    "cuda",
+    "--output",
+    "G:\\siMLPe1\\siMLPe1\\experiments\\fd_ab_20261118\\A_gcn_304\\s5_result.json"
+  ],
+  "cwd": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_ab_20261118\\A_gcn_304\\workspace"
+}

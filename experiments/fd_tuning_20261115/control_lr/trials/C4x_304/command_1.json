@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "E:\\miniconda\\envs\\pdanet\\python.exe",
+    "-Bu",
+    "exps/fd_simlpe_h36m/train.py",
+    "--config",
+    "G:\\siMLPe1\\siMLPe1\\experiments\\fd_tuning_20261115\\control_lr\\trials\\C4x_304\\config.json",
+    "--iterations",
+    "15000"
+  ],
+  "cwd": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_tuning_20261115\\control_lr\\trials\\C4x_304\\workspace",
+  "parent_checkpoint": null,
+  "target_updates": 15000
+}

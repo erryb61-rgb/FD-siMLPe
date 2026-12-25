@@ -1,0 +1,22 @@
+{
+  "original_run": "G:\\siMLPe1\\siMLPe1\\runs\\fd_simlpe_h36m\\full_seed888",
+  "data_root": "G:\\siMLPe1\\siMLPe1\\data",
+  "trials": [
+    {
+      "name": "full_control35k",
+      "kind": "fresh",
+      "workspace": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_chain_20261103\\trials\\full_control35k\\workspace",
+      "output": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_chain_20261103\\trials\\full_control35k\\workspace\\runs\\full_control35k",
+      "config": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_chain_20261103\\trials\\full_control35k\\config.json",
+      "target": 35000
+    },
+    {
+      "name": "chain_control35k",
+      "kind": "fresh",
+      "workspace": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_chain_20261103\\trials\\chain_control35k\\workspace",
+      "output": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_chain_20261103\\trials\\chain_control35k\\workspace\\runs\\chain_control35k",
+      "config": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_chain_20261103\\trials\\chain_control35k\\config.json",
+      "target": 35000
+    }
+  ]
+}

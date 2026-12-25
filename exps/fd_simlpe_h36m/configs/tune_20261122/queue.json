@@ -1,0 +1,42 @@
+[
+  {
+    "config": "exps/fd_simlpe_h36m/configs/tune_20261122/full_repeat_seed304.json",
+    "output_dir": "runs/tune_20261122/full_repeat_seed304",
+    "device": "cuda:0"
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/tune_20261122/full_seed888.json",
+    "output_dir": "runs/tune_20261122/full_seed888",
+    "device": "cuda:0"
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/tune_20261122/t3_e4_seed304.json",
+    "output_dir": "runs/tune_20261122/t3_e4_seed304",
+    "device": "cuda:0"
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/tune_20261122/t3_e4_seed2026.json",
+    "output_dir": "runs/tune_20261122/t3_e4_seed2026",
+    "device": "cuda:0"
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/tune_20261122/t3_e4_seed888.json",
+    "output_dir": "runs/tune_20261122/t3_e4_seed888",
+    "device": "cuda:0"
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/tune_20261122/t3_e8_seed304.json",
+    "output_dir": "runs/tune_20261122/t3_e8_seed304",
+    "device": "cuda:0"
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/tune_20261122/t3_e8_seed2026.json",
+    "output_dir": "runs/tune_20261122/t3_e8_seed2026",
+    "device": "cuda:0"
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/tune_20261122/t3_e8_seed888.json",
+    "output_dir": "runs/tune_20261122/t3_e8_seed888",
+    "device": "cuda:0"
+  }
+]

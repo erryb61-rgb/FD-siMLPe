@@ -1,0 +1,32 @@
+[
+  {
+    "config": "exps/fd_simlpe_h36m/configs/dual25_seed304.json",
+    "output_dir": "runs/direct25/dual25_seed304",
+    "gpu": 0
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/dual25_seed2026.json",
+    "output_dir": "runs/direct25/dual25_seed2026",
+    "gpu": 0
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/dual25_seed888.json",
+    "output_dir": "runs/direct25/dual25_seed888",
+    "gpu": 0
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/simlpe25_seed304.json",
+    "output_dir": "runs/direct25/simlpe25_seed304",
+    "gpu": 0
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/simlpe25_seed2026.json",
+    "output_dir": "runs/direct25/simlpe25_seed2026",
+    "gpu": 0
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/simlpe25_seed888.json",
+    "output_dir": "runs/direct25/simlpe25_seed888",
+    "gpu": 0
+  }
+]

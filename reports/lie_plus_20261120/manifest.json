@@ -1,0 +1,11 @@
+{
+  "lib/models/lie_plus.py": "2d5c1322cc16b38aaeed2df9584b58a8fcefde164f74ec56f24c454eb676b273",
+  "lib/models/fd_simlpe.py": "f8d8b9f8f2a5e7edaa1281cd0523a4b59e9f8cb39caa637e03b443a97304b609",
+  "lib/losses/fd_losses.py": "3cef86835f121ac4843ed3555136e4b054558284f724134f9668c85e28136253",
+  "exps/fd_simlpe_h36m/train.py": "db1e68b532b072d001996c47d80f5b988f351d1c35693f74fc9b19e7cc9da041",
+  "exps/fd_simlpe_h36m/evaluate.py": "5d12acd1c95dbd5d55172b1202eff149d54a45cc09211ddfdd92f93d4911ef35",
+  "exps/fd_simlpe_h36m/prepare_lie_plus.py": "fdd62769c4afc1c76dbdbd0137195689cac194838b43994efe0f804f7148dfd0",
+  "tests/test_lie_plus.py": "990815322fb645079f841e887fe961e9ace101ad28d3e59598d9003dfe32ed8a",
+  "docs/lie_plus.md": "bc5cf3b245c282c33650d388aca3e4ff708c55a45212aa7327e70dbfd9559cfb",
+  "PROJECT.md": "357be409895e968963c3de71062bb5d39aa15836d22f9e3d1ab5c930e41767ba"
+}

@@ -1,0 +1,8 @@
+{
+  "state": "training",
+  "pid": 33676,
+  "iteration": 15000,
+  "last_checkpoint": 15000,
+  "time": "2026-11-17T09:38:32.413973+08:00",
+  "error": null
+}

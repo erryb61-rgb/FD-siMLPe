@@ -1,0 +1,23 @@
+{
+  "trial": "extend50k",
+  "status": "passed",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "parameters": 144991,
+  "restored_iteration": 35000,
+  "optimizer_states": 200,
+  "forward_shape": [
+    32,
+    10,
+    22,
+    3
+  ],
+  "rollout_shape": [
+    2,
+    25,
+    22,
+    3
+  ],
+  "accumulation_steps": 8,
+  "optimizer_updates": 0,
+  "peak_allocated_mb": 151.3408203125
+}

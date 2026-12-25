@@ -1,0 +1,39 @@
+{
+  "state": "completed",
+  "supervisor_pid": 50752,
+  "child_pid": null,
+  "completed": [
+    "extend50k",
+    "free_control35k",
+    "omega_history35k"
+  ],
+  "trial": "omega_history35k",
+  "workspace": "D:\\siMLPe1\\experiments\\fd_validation_20261027_recovery01\\trials\\omega_history35k\\workspace",
+  "output_dir": "D:\\siMLPe1\\experiments\\fd_validation_20261027_recovery01\\trials\\omega_history35k\\workspace\\runs\\fd_simlpe_h36m\\full_seed888",
+  "command": [
+    "exps/fd_simlpe_h36m/test.py",
+    "--model-pth",
+    "D:\\siMLPe1\\experiments\\fd_validation_20261027_recovery01\\trials\\omega_history35k\\workspace\\runs\\fd_simlpe_h36m\\full_seed888\\model-iter-35000.pth",
+    "--split",
+    "test",
+    "--output",
+    "D:\\siMLPe1\\experiments\\fd_validation_20261027_recovery01\\trials\\omega_history35k\\workspace\\runs\\fd_simlpe_h36m\\full_seed888\\test_best.json"
+  ],
+  "updated_at": "2026-10-29T07:41:11.407363+08:00",
+  "last_progress": {
+    "iteration": 35000,
+    "lr": 1e-05,
+    "losses": {
+      "xyz": 0.02936237188987434,
+      "velocity": 0.008724269166123122,
+      "control": 27.68619406223297,
+      "control_smooth": 3.859559714794159,
+      "total": 0.038118187338113785
+    },
+    "gradient_norm": 0.29234495759010315,
+    "elapsed_seconds": 55154.49741060007
+  },
+  "best_trial_by_validation": "extend50k",
+  "improved_validation": true,
+  "comparison": "D:\\siMLPe1\\experiments\\fd_validation_20261027_recovery01\\comparison.json"
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "name": "original_full35k",
+    "workspace": "D:\\siMLPe1",
+    "checkpoint": "D:\\siMLPe1\\runs\\fd_simlpe_h36m\\full_seed888\\model-iter-35000.pth"
+  },
+  {
+    "name": "E3_omega35k",
+    "workspace": "D:\\siMLPe1\\experiments\\fd_validation_20261027_recovery01\\trials\\omega_history35k\\workspace",
+    "checkpoint": "D:\\siMLPe1\\experiments\\fd_validation_20261027_recovery01\\trials\\omega_history35k\\workspace\\runs\\fd_simlpe_h36m\\full_seed888\\model-iter-35000.pth"
+  }
+]

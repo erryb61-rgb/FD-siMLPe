@@ -1,0 +1,14 @@
+{
+  "original_run": "G:\\siMLPe1\\siMLPe1\\runs\\fd_simlpe_h36m\\full_seed888",
+  "data_root": "G:\\siMLPe1\\siMLPe1\\data",
+  "trials": [
+    {
+      "name": "direction35k",
+      "kind": "fresh",
+      "workspace": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_direction_20261102\\trials\\direction35k\\workspace",
+      "output": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_direction_20261102\\trials\\direction35k\\workspace\\runs\\direction35k",
+      "config": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_direction_20261102\\trials\\direction35k\\config.json",
+      "target": 35000
+    }
+  ]
+}

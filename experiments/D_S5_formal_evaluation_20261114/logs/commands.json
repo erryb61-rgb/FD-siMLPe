@@ -1,0 +1,20 @@
+{
+  "python": "E:/miniconda/envs/pdanet/python.exe",
+  "pythonpath": "G:\\siMLPe1\\siMLPe1\\.runtime_fd",
+  "training_cwd": "G:\\siMLPe1\\siMLPe1\\experiments\\D_S5_formal_evaluation_20261114\\Lie_888\\workspace",
+  "training_args": [
+    "-Bu",
+    "exps/fd_simlpe_h36m/train.py",
+    "--config",
+    "G:\\siMLPe1\\siMLPe1\\experiments\\D_S5_formal_evaluation_20261114\\Lie_888\\config.json"
+  ],
+  "evaluation_args": [
+    "-Bu",
+    "G:\\siMLPe1\\siMLPe1\\experiments\\D_S5_formal_evaluation_20261114\\formal_eval_v1.py"
+  ],
+  "report_args": [
+    "-B",
+    "G:\\siMLPe1\\siMLPe1\\experiments\\D_S5_formal_evaluation_20261114\\report_results.py"
+  ],
+  "note": "Historical external siMLPe training command and seed unavailable. Evaluation uses archived weight and verified original-model equivalence."
+}

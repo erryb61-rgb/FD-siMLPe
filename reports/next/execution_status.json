@@ -1,0 +1,9 @@
+{
+  "updated": "2026-12-11T12:20:04.1978240+08:00",
+  "decision": "4 screening runs, then 2 seeds for S11 winner",
+  "phase1_tta": "No axis satisfies specified sub-mm flipped/plain criterion; no TTA adopted",
+  "phase1_plain_stacking": "pending",
+  "training": "launched",
+  "selection": "S11 only, never S5",
+  "final_stacking": "pending prediction members and S11-only freeze"
+}

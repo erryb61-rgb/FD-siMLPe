@@ -1,0 +1,85 @@
+import time
+import torch
+from lib.models.fd_simlpe import rollout
+from lib.geometry.skeleton import JOINTS
+from lib.datasets.fd_h36m import ACTIONS
+
+TIMES = (80, 160, 320, 400, 560, 720, 880, 1000)
+FRAMES = (1, 3, 7, 9, 13, 17, 21, 24)
+
+
+@torch.no_grad()
+def evaluate(model, loader, device):
+    was_training = model.training
+    model.eval()
+    sums = torch.zeros(15, 25, dtype=torch.float64)
+    counts = torch.zeros(15, dtype=torch.float64)
+    diagnostics, total_samples, elapsed = {}, 0, 0.
+    variance_sums = torch.zeros(15, 25, dtype=torch.float64)
+    has_hypotheses = False
+    if str(device).startswith('cuda'):
+        torch.cuda.reset_peak_memory_stats(device)
+    for history, target, actions in loader:
+        history = history[:, :, JOINTS].to(device)
+        target = target.to(device)
+        if str(device).startswith('cuda'):
+            torch.cuda.synchronize(device)
+        start = time.perf_counter()
+        pred, aux_list = rollout(model, history, 25)
+        if str(device).startswith('cuda'):
+            torch.cuda.synchronize(device)
+        elapsed += time.perf_counter()-start
+        if not torch.isfinite(pred).all():
+            raise FloatingPointError('Nonfinite evaluation prediction')
+        # EXACT legacy score: fill 32-joint target array, then copy redundant joints.
+        filled = target.clone()
+        filled[:, :, JOINTS] = pred
+        filled[:, :, [16, 20, 23, 24, 28, 31]] = filled[:, :, [13, 19, 22, 13, 27, 30]]
+        error = (filled-target).norm(dim=-1).mean(-1)*1000
+        for action in actions.unique():
+            selector = actions == action
+            sums[action] += error[selector.to(device)].double().sum(0).cpu()
+            counts[action] += selector.sum()
+            if aux_list and 'hypothesis_variance' in aux_list[0]:
+                has_hypotheses = True
+                variance = torch.cat([a['hypothesis_variance'] for a in aux_list], 1)
+                variance_sums[action] += variance[selector.to(device)].double().sum(0).cpu()
+        b = len(history)
+        total_samples += b
+        def add(name, value):
+            diagnostics[name] = diagnostics.get(name, 0.)+float(value)*b
+        selected_gt = target[:, :, JOINTS]
+        add('selected22_mpjpe_mm', (pred-selected_gt).norm(dim=-1).mean()*1000)
+        add('xyz_velocity_error_m_per_s', ((pred[:, 1:]-pred[:, :-1])-(selected_gt[:, 1:]-selected_gt[:, :-1])).norm(dim=-1).mean()*model.config['fps'])
+        ends = [JOINTS.index(j) for j in (5, 10, 21, 22, 29, 30)]
+        add('hand_foot_error_mm', (pred[:, :, ends]-selected_gt[:, :, ends]).norm(dim=-1).mean()*1000)
+        parents, children = zip(*model.skeleton.edges)
+        observed_lengths = (history[:, :, children]-history[:, :, parents]).norm(dim=-1)
+        lengths = observed_lengths.sort(dim=1, stable=True).values[:, (history.shape[1]-1)//2]
+        length_error = ((pred[:, :, children]-pred[:, :, parents]).norm(dim=-1)-lengths[:, None]).abs()
+        valid = lengths > 1e-7
+        add('modeled_edge_length_error_mm', (length_error*valid[:, None]).sum()/(valid.sum()*25).clamp_min(1)*1000)
+        # Block means are horizon-weighted (10,10,5), not three equal weights.
+        for key in ('energy_residual', 'active_power', 'damping_power', 'projected_control', 'removed_control',
+                    'invalid_edge_fraction', 'ambiguous_increment_fraction', 'damping', 'kappa'):
+            values = [(a[key].float().abs().mean() if key == 'energy_residual' else a[key].float().mean(),
+                       a['u'].shape[1]) for a in aux_list if key in a]
+            if values:
+                add(key, sum(v*n for v,n in values)/sum(n for _,n in values))
+        if aux_list and 'history_reconstruction_error' in aux_list[0]:
+            add('observed_history_reconstruction_mm', aux_list[0]['history_reconstruction_error']*1000)
+            add('raw_control_norm', sum(a['controls_raw'].norm(dim=-1).mean()*a['u'].shape[1]
+                                       for a in aux_list)/25)
+    if not counts.min() > 0:
+        raise ValueError('Evaluation must include all 15 actions')
+    per_action = sums/counts[:, None]
+    average = per_action.mean(0)
+    model.train(was_training)
+    return dict(time_ms=TIMES, mpjpe_mm=average[list(FRAMES)].tolist(),
+                hypothesis_variance_m2=(variance_sums/counts[:, None]).mean(0)[list(FRAMES)].tolist() if has_hypotheses else None,
+                per_action_mm={name: per_action[i, list(FRAMES)].tolist() for i,name in enumerate(ACTIONS)},
+                samples_per_action=counts.int().tolist(), protocol='legacy32_fill; single-frame MPJPE; equal action average',
+                diagnostics={k:v/total_samples for k,v in diagnostics.items()},
+                parameters=sum(p.numel() for p in model.parameters()),
+                milliseconds_per_sample=elapsed*1000/total_samples,
+                peak_allocated_mb=torch.cuda.max_memory_allocated(device)/2**20 if str(device).startswith('cuda') else None)

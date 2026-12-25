@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "zero_init_exact_equality": true,
+  "chain_gradients": true,
+  "optimizer_updates": 0,
+  "gradient_diagnostics": [
+    {
+      "action": "walking",
+      "iteration": 0,
+      "xyz_control_grad": 0.007674339693039656,
+      "xyz_root_grad": 0.15550190210342407,
+      "direction_control_grad": 0.005747439805418253
+    },
+    {
+      "action": "walking",
+      "iteration": 5000,
+      "xyz_control_grad": 0.029726078733801842,
+      "xyz_root_grad": 0.6441285610198975,
+      "direction_control_grad": 0.021345579996705055
+    },
+    {
+      "action": "walking",
+      "iteration": 35000,
+      "xyz_control_grad": 0.01909768395125866,
+      "xyz_root_grad": 0.3810003101825714,
+      "direction_control_grad": 0.01517545711249113
+    },
+    {
+      "action": "eating",
+      "iteration": 0,
+      "xyz_control_grad": 0.006398825906217098,
+      "xyz_root_grad": 0.098455049097538,
+      "direction_control_grad": 0.0031147953122854233
+    },
+    {
+      "action": "eating",
+      "iteration": 5000,
+      "xyz_control_grad": 0.00559639185667038,
+      "xyz_root_grad": 0.12708525359630585,
+      "direction_control_grad": 0.003206722205504775
+    },
+    {
+      "action": "eating",
+      "iteration": 35000,
+      "xyz_control_grad": 0.004006239119917154,
+      "xyz_root_grad": 0.06828872859477997,
+      "direction_control_grad": 0.0027379533275961876
+    },
+    {
+      "action": "discussion",
+      "iteration": 0,
+      "xyz_control_grad": 0.005081317387521267,
+      "xyz_root_grad": 0.06057589873671532,
+      "direction_control_grad": 0.002817572094500065
+    },
+    {
+      "action": "discussion",
+      "iteration": 5000,
+      "xyz_control_grad": 0.007759063038975,
+      "xyz_root_grad": 0.16661450266838074,
+      "direction_control_grad": 0.005109008401632309
+    },
+    {
+      "action": "discussion",
+      "iteration": 35000,
+      "xyz_control_grad": 0.009898805990815163,
+      "xyz_root_grad": 0.13991020619869232,
+      "direction_control_grad": 0.0030826248694211245
+    },
+    {
+      "action": "walkingdog",
+      "iteration": 0,
+      "xyz_control_grad": 0.005609207320958376,
+      "xyz_root_grad": 0.10846389830112457,
+      "direction_control_grad": 0.006282845977693796
+    },
+    {
+      "action": "walkingdog",
+      "iteration": 5000,
+      "xyz_control_grad": 0.031199986115098,
+      "xyz_root_grad": 0.7394988536834717,
+      "direction_control_grad": 0.028062408789992332
+    },
+    {
+      "action": "walkingdog",
+      "iteration": 35000,
+      "xyz_control_grad": 0.020398085936903954,
+      "xyz_root_grad": 0.431956022977829,
+      "direction_control_grad": 0.017614634707570076
+    }
+  ]
+}

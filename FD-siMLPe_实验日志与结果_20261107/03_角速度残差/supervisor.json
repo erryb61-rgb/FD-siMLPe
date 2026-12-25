@@ -1,0 +1,37 @@
+{
+  "state": "completed",
+  "supervisor_pid": 85720,
+  "child_pid": null,
+  "completed": [
+    "velocity_residual35k"
+  ],
+  "trial": "velocity_residual35k",
+  "workspace": "D:\\siMLPe1\\experiments\\fd_diagnosis_20261029_v2\\trials\\velocity_residual35k\\workspace",
+  "output_dir": "D:\\siMLPe1\\experiments\\fd_diagnosis_20261029_v2\\trials\\velocity_residual35k\\workspace\\runs\\velocity_residual35k",
+  "command": [
+    "exps/fd_simlpe_h36m/test.py",
+    "--model-pth",
+    "D:\\siMLPe1\\experiments\\fd_diagnosis_20261029_v2\\trials\\velocity_residual35k\\workspace\\runs\\velocity_residual35k\\model-iter-35000.pth",
+    "--split",
+    "test",
+    "--output",
+    "D:\\siMLPe1\\experiments\\fd_diagnosis_20261029_v2\\trials\\velocity_residual35k\\workspace\\runs\\velocity_residual35k\\test_best.json"
+  ],
+  "updated_at": "2026-10-30T10:01:57.219641+08:00",
+  "last_progress": {
+    "iteration": 35000,
+    "lr": 1e-05,
+    "losses": {
+      "xyz": 0.029444863786920905,
+      "velocity": 0.00880362547468394,
+      "control": 0.0,
+      "control_smooth": 0.0,
+      "total": 0.038248488679528236
+    },
+    "gradient_norm": 0.27614542841911316,
+    "elapsed_seconds": 44875.74107129988
+  },
+  "best_trial_by_validation": "velocity_residual35k",
+  "improved_validation": false,
+  "comparison": "D:\\siMLPe1\\experiments\\fd_diagnosis_20261029_v2\\comparison.json"
+}

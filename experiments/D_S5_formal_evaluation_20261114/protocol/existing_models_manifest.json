@@ -1,0 +1,48 @@
+{
+  "models": [
+    {
+      "model": "full_304",
+      "seed": 304,
+      "original_run": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_next_20261109\\trials\\B_full_304\\workspace\\runs\\full",
+      "checkpoint": "model-iter-35000.pth",
+      "sha256": "86cfb37fada8eaccec4572ae4c85e7c773c0c84a2a8a245eabf9caf022d3e62a",
+      "s11": 55.179346906633384
+    },
+    {
+      "model": "full_2026",
+      "seed": 2026,
+      "original_run": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_next_20261109\\trials\\B_full_2026\\workspace\\runs\\full",
+      "checkpoint": "model-iter-35000.pth",
+      "sha256": "831cb2ec4ce87db4c81296c1debd4f9491dc8f78d5a8c701136209548cde30bc",
+      "s11": 55.06576514514939
+    },
+    {
+      "model": "full_888",
+      "seed": 888,
+      "original_run": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_s11_s5_20261111\\C3_candidate_multiseed\\fd_888\\workspace\\runs\\full",
+      "checkpoint": "model-iter-35000.pth",
+      "sha256": "dbe7e56cdb2faeb199ce4b6bf66d1a1c5406c8f39694a9f9b8efcea49ec41dbd",
+      "s11": 54.92981541151724
+    },
+    {
+      "model": "lie_304",
+      "seed": 304,
+      "original_run": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_s11_s5_20261111\\C2_rng_factorial\\R1\\workspace\\runs\\lie",
+      "checkpoint": "model-iter-35000.pth",
+      "sha256": "3423996ac9b8c46558befb31fec507f8a753bf37027395702e29a2121da8631a",
+      "s11": 53.59328277568759
+    },
+    {
+      "model": "lie_2026",
+      "seed": 2026,
+      "original_run": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_s11_s5_20261111\\C2_rng_factorial\\R4\\workspace\\runs\\lie",
+      "checkpoint": "model-iter-35000.pth",
+      "sha256": "bd49a776b62149b769405bf631d94fc428d1ed39baf4cabce7e48229a94a619d",
+      "s11": 57.76096014634434
+    }
+  ],
+  "simlpe_weight_sha256": "0e1da54b110d5834dc6c93e785dbe853a7b365c53c393a7b468efdd6b6d6f972",
+  "simlpe_seed": "unknown; external reference",
+  "lie_888": "pending retraining",
+  "final_freeze_complete": false
+}

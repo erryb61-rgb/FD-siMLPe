@@ -1,0 +1,12 @@
+[
+  {
+    "seed": 304,
+    "max_horizon_difference_mm": 0.0,
+    "checkpoint_sha256": "86cfb37fada8eaccec4572ae4c85e7c773c0c84a2a8a245eabf9caf022d3e62a"
+  },
+  {
+    "seed": 2026,
+    "max_horizon_difference_mm": 0.0,
+    "checkpoint_sha256": "831cb2ec4ce87db4c81296c1debd4f9491dc8f78d5a8c701136209548cde30bc"
+  }
+]

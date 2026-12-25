@@ -1,0 +1,18 @@
+[
+  {
+    "target_updates": 35000,
+    "workspace": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_ab_20261118\\A_gcn_304\\workspace",
+    "config": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_ab_20261118\\A_gcn_304\\config.json",
+    "experiment": "A_gcn_304",
+    "started": "2026-11-18T20:17:53.4001308+08:00",
+    "pid": 43132
+  },
+  {
+    "target_updates": 35000,
+    "workspace": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_ab_20261118\\B_cnn_304\\workspace",
+    "config": "G:\\siMLPe1\\siMLPe1\\experiments\\fd_ab_20261118\\B_cnn_304\\config.json",
+    "experiment": "B_cnn_304",
+    "started": "2026-11-18T20:17:53.4646032+08:00",
+    "pid": 20544
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "only_changed": "backbone.motion_fc_in.weight",
+  "identical_rng": true,
+  "condition_number": 1.000000048939707,
+  "parameter_count": 144991
+}

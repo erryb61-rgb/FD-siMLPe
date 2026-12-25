@@ -1,0 +1,32 @@
+[
+  {
+    "config": "exps/fd_simlpe_h36m/configs/s1_rollout_seed304.json",
+    "output_dir": "runs/longhorizon/s1_rollout_seed304",
+    "gpu": 0
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/s1_rollout_seed2026.json",
+    "output_dir": "runs/longhorizon/s1_rollout_seed2026",
+    "gpu": 0
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/s1_rollout_seed888.json",
+    "output_dir": "runs/longhorizon/s1_rollout_seed888",
+    "gpu": 0
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/s2_lambdamin_seed304.json",
+    "output_dir": "runs/longhorizon/s2_lambdamin_seed304",
+    "gpu": 0
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/s2_lambdamin_seed2026.json",
+    "output_dir": "runs/longhorizon/s2_lambdamin_seed2026",
+    "gpu": 0
+  },
+  {
+    "config": "exps/fd_simlpe_h36m/configs/s2_lambdamin_seed888.json",
+    "output_dir": "runs/longhorizon/s2_lambdamin_seed888",
+    "gpu": 0
+  }
+]

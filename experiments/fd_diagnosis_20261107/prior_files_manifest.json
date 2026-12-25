@@ -1,0 +1,1038 @@
+{
+  "00_原始完整FD/日志/supervisor_full_20261026_175415_stderr.log": {
+    "original": "runs/launch_logs/supervisor_full_20261026_175415_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "00_原始完整FD/日志/supervisor_full_20261026_175415_stdout.log": {
+    "original": "runs/launch_logs/supervisor_full_20261026_175415_stdout.log",
+    "sha256": "1ec66e0ace6b99f964b8dd8edf73c196291d02b27d1e278169293d7479ae0b5f"
+  },
+  "00_原始完整FD/日志/full_seed888_20261026_175415/evaluation_stderr.log": {
+    "original": "runs/launch_logs/full_seed888_20261026_175415/evaluation_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "00_原始完整FD/日志/full_seed888_20261026_175415/evaluation_stdout.log": {
+    "original": "runs/launch_logs/full_seed888_20261026_175415/evaluation_stdout.log",
+    "sha256": "75f0e47bfe720cc7b1943c38acaeed44d4ba3ed45dea26c4a9f3e96acc1c26bd"
+  },
+  "00_原始完整FD/日志/full_seed888_20261026_175415/training_stderr.log": {
+    "original": "runs/launch_logs/full_seed888_20261026_175415/training_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "00_原始完整FD/日志/full_seed888_20261026_175415/training_stdout.log": {
+    "original": "runs/launch_logs/full_seed888_20261026_175415/training_stdout.log",
+    "sha256": "47b7ed91d91ad6fec0c0cde7056d09c598ac83f2e32d3fa4dd3e486d24559445"
+  },
+  "00_原始完整FD/supervisor.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888.supervisor.json",
+    "sha256": "a6fc7a4ed1296098ceb1546b5f062d07a1dcaaec75acc59062a17a34a9b8f4d9"
+  },
+  "运行前检查/data_check.json": {
+    "original": "runs/fd_checks/data_check.json",
+    "sha256": "edda50960ec1d4f097fd45460c80c0e4b57b95c2b4daa6705e4216f3d92f4712"
+  },
+  "运行前检查/preflight.json": {
+    "original": "runs/fd_checks/preflight.json",
+    "sha256": "2d5f52947278359d85554432e421a728110ad3090032b1c973d3d96e6d66ba28"
+  },
+  "运行前检查/unit_tests.log": {
+    "original": "runs/fd_checks/unit_tests.log",
+    "sha256": "d1800dc487f162183d29c69903fa14dcfc3c23e2144f1e46c37bcbdb8287d63a"
+  },
+  "01_中断批次/original_hashes.json": {
+    "original": "experiments/fd_validation_20261027_090624/original_hashes.json",
+    "sha256": "1eda183ce2e4005dd72a3d0d1e5a6ebcb382ee674cef21d22331def9d3b0b168"
+  },
+  "01_中断批次/plan.json": {
+    "original": "experiments/fd_validation_20261027_090624/plan.json",
+    "sha256": "da718efbf9431a29825be4c4de3ab85e50a0114016b146cfac4e638e51517e4f"
+  },
+  "01_中断批次/README.md": {
+    "original": "experiments/fd_validation_20261027_090624/README.md",
+    "sha256": "7bfeb02419773ee5d8d0896fbab150aac899d17351076d1a975d8761b14800a9"
+  },
+  "01_中断批次/reference_fd_test.json": {
+    "original": "experiments/fd_validation_20261027_090624/reference_fd_test.json",
+    "sha256": "37388ddaaa50e73f6c3b56908c941a92df42fbadb42db52ce69108e146a4b852"
+  },
+  "01_中断批次/reference_fd_validation.json": {
+    "original": "experiments/fd_validation_20261027_090624/reference_fd_validation.json",
+    "sha256": "cc5c893001d82b942562d0b0f0bfc4d468535605a83f10b6a071bbb30810bfdc"
+  },
+  "01_中断批次/supervisor.json": {
+    "original": "experiments/fd_validation_20261027_090624/supervisor.json",
+    "sha256": "9b706abf32165bc78a7d93bdc36760288fb10386c7a1c1d4868ad4464233beef"
+  },
+  "01_中断批次/supervisor_stderr.log": {
+    "original": "experiments/fd_validation_20261027_090624/supervisor_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "01_中断批次/supervisor_stdout.log": {
+    "original": "experiments/fd_validation_20261027_090624/supervisor_stdout.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "01_中断批次/trials/extend50k/code_manifest.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/code_manifest.json",
+    "sha256": "c355c76fad1383b0b0efafd9b05d3d092c2b1280ed6e747c08c449cfac0db6cd"
+  },
+  "01_中断批次/trials/extend50k/config.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/config.json",
+    "sha256": "9554ee8debbdc0e5423270c6c856df7b1ad5eac771d739a672932931d0841043"
+  },
+  "01_中断批次/trials/extend50k/parent.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/parent.json",
+    "sha256": "e97cafeb9b101477b13f362d7fa5fab4d3206b7a168a5c0fe8d8d8eb07609db7"
+  },
+  "01_中断批次/trials/extend50k/parent_train.jsonl": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/parent_train.jsonl",
+    "sha256": "2bdf260bf1fab62423a3c9d1f20b21dc897eb2cb46395320199ac6ec71a09fcb"
+  },
+  "01_中断批次/trials/extend50k/smoke.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/smoke.json",
+    "sha256": "77bf4656ecbb30925302011943a6729a4ff7e9fb116d18a8a74b261ffc592e5a"
+  },
+  "01_中断批次/trials/extend50k/logs/training_stderr.log": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/logs/training_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "01_中断批次/trials/extend50k/logs/training_stdout.log": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/logs/training_stdout.log",
+    "sha256": "6b3da8bbed54c79b09da9bd0d8b1c75cd835b845c1c002530608429d163bfb5f"
+  },
+  "01_中断批次/trials/free_control35k/code_manifest.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/free_control35k/code_manifest.json",
+    "sha256": "a12764b3004d69bf7d224b3a42ae79cee0f47afefa8cef0bf76a89fa7553d483"
+  },
+  "01_中断批次/trials/free_control35k/config.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/free_control35k/config.json",
+    "sha256": "40e85a5e08c6a90ea96170559e32b264e0ce2922d5f6f52485b421ad3c42e97d"
+  },
+  "01_中断批次/trials/free_control35k/smoke.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/free_control35k/smoke.json",
+    "sha256": "fc15c2b52bbd73753204b66a63e6e2845073bf324eb44541a307c05fa6a7fc2d"
+  },
+  "01_中断批次/trials/omega_history35k/code_manifest.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/omega_history35k/code_manifest.json",
+    "sha256": "a81b76b31ac63fb9b4dc36be4f3904e46fe870bba86cb3e13bc501d70851e54f"
+  },
+  "01_中断批次/trials/omega_history35k/config.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/omega_history35k/config.json",
+    "sha256": "579a5c1966ed2760cfd6aef1d6cbe02c0e59e71196788c7b7d93ff4c343028bd"
+  },
+  "01_中断批次/trials/omega_history35k/smoke.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/omega_history35k/smoke.json",
+    "sha256": "60b653984960f9bd12c83a395a71482ba3ae807a2f3a3def958818503c0cff55"
+  },
+  "01_中断批次/trials/omega_history35k/unit_tests.log": {
+    "original": "experiments/fd_validation_20261027_090624/trials/omega_history35k/unit_tests.log",
+    "sha256": "04a38509e35cd8a80434cc1cbe9c6814ad2d1d2cfaf084263f3f671ba476e085"
+  },
+  "02_恢复批次/comparison.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/comparison.json",
+    "sha256": "d4da0574ba9563590e6150aa4217ae858c7e6e892433082884cb92fd35c7f7ba"
+  },
+  "02_恢复批次/comparison.txt": {
+    "original": "experiments/fd_validation_20261027_recovery01/comparison.txt",
+    "sha256": "bc80099d46b3f47cffb7bd75a32c98ea770bbdacf9ea5006caf377f10fabb878"
+  },
+  "02_恢复批次/original_hashes.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/original_hashes.json",
+    "sha256": "1eda183ce2e4005dd72a3d0d1e5a6ebcb382ee674cef21d22331def9d3b0b168"
+  },
+  "02_恢复批次/plan.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/plan.json",
+    "sha256": "823445d06b79974a6d206d8fff803d37fc3fee401148446463210c969c4f0857"
+  },
+  "02_恢复批次/README.md": {
+    "original": "experiments/fd_validation_20261027_recovery01/README.md",
+    "sha256": "5b6b07243728e5a80ea9cf79a581e1ef720394d958817581c01ce9dd9730c0bb"
+  },
+  "02_恢复批次/recovery.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/recovery.json",
+    "sha256": "c42683d60d092e6a30974f4ad7729c5c8da9179db97c453914547b808a718d0c"
+  },
+  "02_恢复批次/reference_fd_test.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/reference_fd_test.json",
+    "sha256": "37388ddaaa50e73f6c3b56908c941a92df42fbadb42db52ce69108e146a4b852"
+  },
+  "02_恢复批次/reference_fd_validation.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/reference_fd_validation.json",
+    "sha256": "cc5c893001d82b942562d0b0f0bfc4d468535605a83f10b6a071bbb30810bfdc"
+  },
+  "02_恢复批次/supervisor.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/supervisor.json",
+    "sha256": "d3dec3b86f0e75f2dbe84c18116d5070e068dc0af9cb320bba07af90d5a28f2b"
+  },
+  "02_恢复批次/supervisor_stderr.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/supervisor_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "02_恢复批次/supervisor_stdout.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/supervisor_stdout.log",
+    "sha256": "2df2ac97034216a3538e18fe190bb9437ca6d79ed562323f9f350b6d3c2b6135"
+  },
+  "02_恢复批次/trials/extend50k/code_manifest.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/code_manifest.json",
+    "sha256": "c355c76fad1383b0b0efafd9b05d3d092c2b1280ed6e747c08c449cfac0db6cd"
+  },
+  "02_恢复批次/trials/extend50k/config.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/config.json",
+    "sha256": "9554ee8debbdc0e5423270c6c856df7b1ad5eac771d739a672932931d0841043"
+  },
+  "02_恢复批次/trials/extend50k/smoke.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/smoke.json",
+    "sha256": "77bf4656ecbb30925302011943a6729a4ff7e9fb116d18a8a74b261ffc592e5a"
+  },
+  "02_恢复批次/trials/extend50k/logs/evaluation_stderr.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/logs/evaluation_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "02_恢复批次/trials/extend50k/logs/evaluation_stdout.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/logs/evaluation_stdout.log",
+    "sha256": "4073a26083c106fea5c7451d2a596a2ead59bf9f428012250df4a7138be91958"
+  },
+  "02_恢复批次/trials/extend50k/logs/training_stderr.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/logs/training_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "02_恢复批次/trials/extend50k/logs/training_stdout.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/logs/training_stdout.log",
+    "sha256": "89c4a63d1aa283f32a98f2842cf7afc1d04b39413382a007f09b775ddbd38cbf"
+  },
+  "02_恢复批次/trials/free_control35k/code_manifest.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/code_manifest.json",
+    "sha256": "a12764b3004d69bf7d224b3a42ae79cee0f47afefa8cef0bf76a89fa7553d483"
+  },
+  "02_恢复批次/trials/free_control35k/config.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/config.json",
+    "sha256": "40e85a5e08c6a90ea96170559e32b264e0ce2922d5f6f52485b421ad3c42e97d"
+  },
+  "02_恢复批次/trials/free_control35k/smoke.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/smoke.json",
+    "sha256": "fc15c2b52bbd73753204b66a63e6e2845073bf324eb44541a307c05fa6a7fc2d"
+  },
+  "02_恢复批次/trials/free_control35k/logs/evaluation_stderr.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/logs/evaluation_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "02_恢复批次/trials/free_control35k/logs/evaluation_stdout.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/logs/evaluation_stdout.log",
+    "sha256": "74fd192046a88816ba53f90511f47b77a6318ee6291e2e26783e2b81a9b23273"
+  },
+  "02_恢复批次/trials/free_control35k/logs/training_stderr.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/logs/training_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "02_恢复批次/trials/free_control35k/logs/training_stdout.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/logs/training_stdout.log",
+    "sha256": "14d3a32529fc404668c3baa93b8e763b199aef4f738bfa1a4c749c0b3fc34d41"
+  },
+  "02_恢复批次/trials/omega_history35k/code_manifest.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/code_manifest.json",
+    "sha256": "a81b76b31ac63fb9b4dc36be4f3904e46fe870bba86cb3e13bc501d70851e54f"
+  },
+  "02_恢复批次/trials/omega_history35k/config.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/config.json",
+    "sha256": "579a5c1966ed2760cfd6aef1d6cbe02c0e59e71196788c7b7d93ff4c343028bd"
+  },
+  "02_恢复批次/trials/omega_history35k/smoke.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/smoke.json",
+    "sha256": "60b653984960f9bd12c83a395a71482ba3ae807a2f3a3def958818503c0cff55"
+  },
+  "02_恢复批次/trials/omega_history35k/logs/evaluation_stderr.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/logs/evaluation_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "02_恢复批次/trials/omega_history35k/logs/evaluation_stdout.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/logs/evaluation_stdout.log",
+    "sha256": "9726cf08d234123be264b4b7ca79e1e786d84b1c54d6a645a5b17f2bad049863"
+  },
+  "02_恢复批次/trials/omega_history35k/logs/training_stderr.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/logs/training_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "02_恢复批次/trials/omega_history35k/logs/training_stdout.log": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/logs/training_stdout.log",
+    "sha256": "45211cb4221fa317ea09b5a497354ea3ac49ee90cd6a1208740dd091ee078a4c"
+  },
+  "03_角速度残差/changes.diff": {
+    "original": "experiments/fd_diagnosis_20261029_v2/changes.diff",
+    "sha256": "2775b1da625734f81d028b19a13d43427024339af32baab39041aaec2f2c33b5"
+  },
+  "03_角速度残差/comparison.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/comparison.json",
+    "sha256": "7897ad55bc51baef0451a189b75d9565dd321d5eb4b47cbd792a04f344a99ed4"
+  },
+  "03_角速度残差/comparison.txt": {
+    "original": "experiments/fd_diagnosis_20261029_v2/comparison.txt",
+    "sha256": "5a9f43955a8d63801fc1faa146401c997a23a366a7b67205473642526eb8a9fc"
+  },
+  "03_角速度残差/diagnosis_plan.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/diagnosis_plan.json",
+    "sha256": "f680d2e647ccc2c91cce31ad85e593cd79760f6f66e75fc9cf33d2d84e082894"
+  },
+  "03_角速度残差/diagnosis_status.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/diagnosis_status.json",
+    "sha256": "33f6c7b8e450f43b86295bf0f1a54768a5c46cfcc5dd943a8215c535cb53109c"
+  },
+  "03_角速度残差/diagnosis_stderr.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/diagnosis_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "03_角速度残差/diagnosis_stdout.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/diagnosis_stdout.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "03_角速度残差/launch_manifest.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/launch_manifest.json",
+    "sha256": "ea6f5acbda30f8b0b62b21e04c22ec3aad6d6e7d313c09e44eeffed890958517"
+  },
+  "03_角速度残差/original_hashes.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/original_hashes.json",
+    "sha256": "1eda183ce2e4005dd72a3d0d1e5a6ebcb382ee674cef21d22331def9d3b0b168"
+  },
+  "03_角速度残差/plan.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/plan.json",
+    "sha256": "e08dafa6979d861d5ebd99fa3f328e573e34aef6e5e60701d1ff26c8fcc11cd8"
+  },
+  "03_角速度残差/README.md": {
+    "original": "experiments/fd_diagnosis_20261029_v2/README.md",
+    "sha256": "6d78843608d0ef16ba74deb20ff96755b3f55ac48d631f96a65e16b881e7fa71"
+  },
+  "03_角速度残差/reference_E2_test.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/reference_E2_test.json",
+    "sha256": "d38e9a73a82e98ee69f18c55013c35a88c44646a59665c731ece81dcb162523b"
+  },
+  "03_角速度残差/reference_E2_validation.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/reference_E2_validation.json",
+    "sha256": "226c983c5f708a38d7549da3650722175d42c19f5eaa64e91d606bc3472fde0c"
+  },
+  "03_角速度残差/reference_fd_test.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/reference_fd_test.json",
+    "sha256": "37388ddaaa50e73f6c3b56908c941a92df42fbadb42db52ce69108e146a4b852"
+  },
+  "03_角速度残差/reference_fd_validation.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/reference_fd_validation.json",
+    "sha256": "cc5c893001d82b942562d0b0f0bfc4d468535605a83f10b6a071bbb30810bfdc"
+  },
+  "03_角速度残差/supervisor.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/supervisor.json",
+    "sha256": "aaf5139846135fe484d326e6408ad4d91efac11fc02166874fc4852ca3bbbe84"
+  },
+  "03_角速度残差/supervisor_stderr.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/supervisor_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "03_角速度残差/supervisor_stdout.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/supervisor_stdout.log",
+    "sha256": "2df2ac97034216a3538e18fe190bb9437ca6d79ed562323f9f350b6d3c2b6135"
+  },
+  "03_角速度残差/diagnostics/E3_omega35k.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/diagnostics/E3_omega35k.json",
+    "sha256": "e91204ea4172670b8ccd5cc3664cb468da60e9065f1ecfa62f6ba94e0a129f03"
+  },
+  "03_角速度残差/diagnostics/original_full35k.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/diagnostics/original_full35k.json",
+    "sha256": "b3cb46c9ec9aec9562959e14f4235f50ac5633b259039086d151b899840434ae"
+  },
+  "03_角速度残差/logs/E3_omega35k_stderr.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/logs/E3_omega35k_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "03_角速度残差/logs/E3_omega35k_stdout.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/logs/E3_omega35k_stdout.log",
+    "sha256": "68c5c17305a699710fcf85acdd6417702a1b0d701f05b3b31c4699adc9cb4e04"
+  },
+  "03_角速度残差/logs/original_full35k_stderr.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/logs/original_full35k_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "03_角速度残差/logs/original_full35k_stdout.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/logs/original_full35k_stdout.log",
+    "sha256": "5042c52fbc549970f57c3a4b199b28b63caaa89ad3ddc42e34de237c9fd8cbb8"
+  },
+  "03_角速度残差/trials/velocity_residual35k/code_manifest.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/code_manifest.json",
+    "sha256": "96095e28dbabe3afa35c53955571b4b8f38665d553f32ddfe285a5f2af6871b6"
+  },
+  "03_角速度残差/trials/velocity_residual35k/config.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/config.json",
+    "sha256": "1aaad5dec00facf7a447054e871a86b195709d342d62d9b8d2610100dc9deea4"
+  },
+  "03_角速度残差/trials/velocity_residual35k/smoke.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/smoke.json",
+    "sha256": "6964829834aa3d66b2e53d07149976fd6a9f246519624937b8bb318b2b23d9db"
+  },
+  "03_角速度残差/trials/velocity_residual35k/unit_tests.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/unit_tests.log",
+    "sha256": "b834049518de7357f40fbc068ae5d0480d8305245875f03d04d841b54d9c198e"
+  },
+  "03_角速度残差/trials/velocity_residual35k/logs/evaluation_stderr.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/logs/evaluation_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "03_角速度残差/trials/velocity_residual35k/logs/evaluation_stdout.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/logs/evaluation_stdout.log",
+    "sha256": "9ad6a129b56ef973ae3ba31f00c7190c85e9e21c71012f9ce1c0a0a70e4eae1a"
+  },
+  "03_角速度残差/trials/velocity_residual35k/logs/training_stderr.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/logs/training_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "03_角速度残差/trials/velocity_residual35k/logs/training_stdout.log": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/logs/training_stdout.log",
+    "sha256": "217e8d504e5ec40c5a35456ade555a492cb77c5505973d4d81891c22039ef0de"
+  },
+  "04_方向监督/comparison.json": {
+    "original": "experiments/fd_direction_20261102/comparison.json",
+    "sha256": "2b160a8a6860a6b669c5a81416d49fb1485b28e15cdbdb5b2ac0dc10d638225e"
+  },
+  "04_方向监督/comparison.txt": {
+    "original": "experiments/fd_direction_20261102/comparison.txt",
+    "sha256": "1f67b7c41b597a59f3232412a75a89c9ecab21676efd8d2f3294340e7c804af7"
+  },
+  "04_方向监督/original_hashes.json": {
+    "original": "experiments/fd_direction_20261102/original_hashes.json",
+    "sha256": "4dda076c8258f8c5c018a4fad382f12bb14669d5bea37c5d1c40da74761665e4"
+  },
+  "04_方向监督/plan.json": {
+    "original": "experiments/fd_direction_20261102/plan.json",
+    "sha256": "fda01acb84dd073c4a968ca83209d388206aa99bae4ddb76c488b59e886f01b9"
+  },
+  "04_方向监督/README.md": {
+    "original": "experiments/fd_direction_20261102/README.md",
+    "sha256": "f4188a2063a9b94ee86ca20560ed0c9fd20886460d49fcf5e92ef4babd18ad4a"
+  },
+  "04_方向监督/reference_E2_test.json": {
+    "original": "experiments/fd_direction_20261102/reference_E2_test.json",
+    "sha256": "d38e9a73a82e98ee69f18c55013c35a88c44646a59665c731ece81dcb162523b"
+  },
+  "04_方向监督/reference_E2_validation.json": {
+    "original": "experiments/fd_direction_20261102/reference_E2_validation.json",
+    "sha256": "226c983c5f708a38d7549da3650722175d42c19f5eaa64e91d606bc3472fde0c"
+  },
+  "04_方向监督/reference_fd_test.json": {
+    "original": "experiments/fd_direction_20261102/reference_fd_test.json",
+    "sha256": "37388ddaaa50e73f6c3b56908c941a92df42fbadb42db52ce69108e146a4b852"
+  },
+  "04_方向监督/reference_fd_validation.json": {
+    "original": "experiments/fd_direction_20261102/reference_fd_validation.json",
+    "sha256": "cc5c893001d82b942562d0b0f0bfc4d468535605a83f10b6a071bbb30810bfdc"
+  },
+  "04_方向监督/supervisor.json": {
+    "original": "experiments/fd_direction_20261102/supervisor.json",
+    "sha256": "a2c8d166e87c0011f035be0a571d64975885d3665f9094bfda99d8034f5c67ef"
+  },
+  "04_方向监督/supervisor_stderr.log": {
+    "original": "experiments/fd_direction_20261102/supervisor_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "04_方向监督/supervisor_stdout.log": {
+    "original": "experiments/fd_direction_20261102/supervisor_stdout.log",
+    "sha256": "2df2ac97034216a3538e18fe190bb9437ca6d79ed562323f9f350b6d3c2b6135"
+  },
+  "04_方向监督/trials/direction35k/calibration.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/calibration.json",
+    "sha256": "15c64afed012ea5324ec881ad8c6cefe2f954326a23cc544a655b18b77271f27"
+  },
+  "04_方向监督/trials/direction35k/code_manifest.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/code_manifest.json",
+    "sha256": "bdba8f681c496ecb9470d76dba3954d2fe641135845bc2b7f22f990b26147949"
+  },
+  "04_方向监督/trials/direction35k/config.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/config.json",
+    "sha256": "34937e75ff34004ccbb7296c5b8d76c1addcb96c43814c8a333fc73d24a85216"
+  },
+  "04_方向监督/trials/direction35k/smoke.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/smoke.json",
+    "sha256": "120d34841050631290f20a754a31f0be4b93deaa2204614d73b1e9316a8c9b93"
+  },
+  "04_方向监督/trials/direction35k/logs/evaluation_stderr.log": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/logs/evaluation_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "04_方向监督/trials/direction35k/logs/evaluation_stdout.log": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/logs/evaluation_stdout.log",
+    "sha256": "f2faeff11853270ceb4efaee6434ef1e4693dbff443cbd35aaec693d43063a83"
+  },
+  "04_方向监督/trials/direction35k/logs/training_stderr.log": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/logs/training_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "04_方向监督/trials/direction35k/logs/training_stdout.log": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/logs/training_stdout.log",
+    "sha256": "8a5dd6381b8718b511939ec0e03d0377c674fc52bf303c620890460bdfb6b8a0"
+  },
+  "05_骨链对照/comparison.json": {
+    "original": "experiments/fd_chain_20261103/comparison.json",
+    "sha256": "8665fb99b9ac56b0e1478ec20c791f34d1e2b6aab190179280b4f30693b22000"
+  },
+  "05_骨链对照/comparison.txt": {
+    "original": "experiments/fd_chain_20261103/comparison.txt",
+    "sha256": "b4609e48f4aa7942be13e293b7bbc4e55d6161ee6c6c391b83b5e213083c8fd6"
+  },
+  "05_骨链对照/launch_manifest.json": {
+    "original": "experiments/fd_chain_20261103/launch_manifest.json",
+    "sha256": "62dc98ab82c39ecfc03afd68e2d3367ee1dcf66635414f70707c59cf6d0c560c"
+  },
+  "05_骨链对照/original_hashes.json": {
+    "original": "experiments/fd_chain_20261103/original_hashes.json",
+    "sha256": "4dda076c8258f8c5c018a4fad382f12bb14669d5bea37c5d1c40da74761665e4"
+  },
+  "05_骨链对照/plan.json": {
+    "original": "experiments/fd_chain_20261103/plan.json",
+    "sha256": "ae6f33272ac5983a8cae8995ece3c44d72a6fd45ba0bce20f339f61533c87c71"
+  },
+  "05_骨链对照/README.md": {
+    "original": "experiments/fd_chain_20261103/README.md",
+    "sha256": "16170e1726d46eb6f560f8121d848196548c6096a2090345da9e782a43a907de"
+  },
+  "05_骨链对照/reference_E2_test.json": {
+    "original": "experiments/fd_chain_20261103/reference_E2_test.json",
+    "sha256": "d38e9a73a82e98ee69f18c55013c35a88c44646a59665c731ece81dcb162523b"
+  },
+  "05_骨链对照/reference_E2_validation.json": {
+    "original": "experiments/fd_chain_20261103/reference_E2_validation.json",
+    "sha256": "226c983c5f708a38d7549da3650722175d42c19f5eaa64e91d606bc3472fde0c"
+  },
+  "05_骨链对照/reference_fd_test.json": {
+    "original": "experiments/fd_chain_20261103/reference_fd_test.json",
+    "sha256": "37388ddaaa50e73f6c3b56908c941a92df42fbadb42db52ce69108e146a4b852"
+  },
+  "05_骨链对照/reference_fd_validation.json": {
+    "original": "experiments/fd_chain_20261103/reference_fd_validation.json",
+    "sha256": "cc5c893001d82b942562d0b0f0bfc4d468535605a83f10b6a071bbb30810bfdc"
+  },
+  "05_骨链对照/supervisor.json": {
+    "original": "experiments/fd_chain_20261103/supervisor.json",
+    "sha256": "2214f38fe5281aa1bc7da48b1106c570414f906b849ec95009d2b27eff8e7974"
+  },
+  "05_骨链对照/supervisor_stderr.log": {
+    "original": "experiments/fd_chain_20261103/supervisor_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "05_骨链对照/supervisor_stdout.log": {
+    "original": "experiments/fd_chain_20261103/supervisor_stdout.log",
+    "sha256": "2df2ac97034216a3538e18fe190bb9437ca6d79ed562323f9f350b6d3c2b6135"
+  },
+  "05_骨链对照/verification.json": {
+    "original": "experiments/fd_chain_20261103/verification.json",
+    "sha256": "1fca1ef0de150d166de3ac972fd681b2191ae87453fbfd350955f227529cec9e"
+  },
+  "05_骨链对照/trials/chain_control35k/changes.diff": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/changes.diff",
+    "sha256": "33c32eb32887c131da8cb409e8c60de4cb0933e11150d0f49d9bfb01ddaec66f"
+  },
+  "05_骨链对照/trials/chain_control35k/code_manifest.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/code_manifest.json",
+    "sha256": "10cc424bedeb3305d3502841a72f728b75a9b711aee17fea876918303366ebac"
+  },
+  "05_骨链对照/trials/chain_control35k/config.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/config.json",
+    "sha256": "ca70643ed5f4a0891b3b8198fd0ded05bb6f56db393f66f9e502578913688925"
+  },
+  "05_骨链对照/trials/chain_control35k/smoke.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/smoke.json",
+    "sha256": "c380887546e619122f77c81aae8cd613c891ce7fda1b28896edb261152207839"
+  },
+  "05_骨链对照/trials/chain_control35k/logs/evaluation_stderr.log": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/logs/evaluation_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "05_骨链对照/trials/chain_control35k/logs/evaluation_stdout.log": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/logs/evaluation_stdout.log",
+    "sha256": "c4c09712119894cfc7437a708c08f5f8dca18afd2bfb88ef9d8999bc2a185998"
+  },
+  "05_骨链对照/trials/chain_control35k/logs/training_stderr.log": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/logs/training_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "05_骨链对照/trials/chain_control35k/logs/training_stdout.log": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/logs/training_stdout.log",
+    "sha256": "3aa2c4e902d3c51b48f919ad14e01d3b2a07bd028a53d31743e7503617202be7"
+  },
+  "05_骨链对照/trials/full_control35k/code_manifest.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/code_manifest.json",
+    "sha256": "ccfff281dec591f46b9864cc437cfc2fd21cfb5daa05a91d12013b992b4a29ee"
+  },
+  "05_骨链对照/trials/full_control35k/config.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/config.json",
+    "sha256": "2ba6f0829d9dced620d4d2539ba9ea50db2665c64ef2ce4398fb2e49573c4d16"
+  },
+  "05_骨链对照/trials/full_control35k/smoke.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/smoke.json",
+    "sha256": "a489c5c3b37373e38b8e3f8fedd503804579ffce377bdbf1c3b81a5445e078b9"
+  },
+  "05_骨链对照/trials/full_control35k/logs/evaluation_stderr.log": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/logs/evaluation_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "05_骨链对照/trials/full_control35k/logs/evaluation_stdout.log": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/logs/evaluation_stdout.log",
+    "sha256": "826308e573844fa3c160f7f825cefa133f0f4959918daecb16316fe0a8076f0d"
+  },
+  "05_骨链对照/trials/full_control35k/logs/training_stderr.log": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/logs/training_stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "05_骨链对照/trials/full_control35k/logs/training_stdout.log": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/logs/training_stdout.log",
+    "sha256": "6860d04156831b7d783ac9494916e154b6f1e6f60f4dc0548ecb97e41f25b53e"
+  },
+  "00_原始完整FD/结果/best.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/best.json",
+    "sha256": "9dd185714f788481ab526a9378cbeb7c656834c98a3cc73ab48235ea60238de0"
+  },
+  "00_原始完整FD/结果/config.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/config.json",
+    "sha256": "9a2639fdd7db6a60ea8e54a8d3e5fb3966713f899ec93e94ee429b1772839779"
+  },
+  "00_原始完整FD/结果/environment.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/environment.json",
+    "sha256": "794acc986d11dbcae1e934cdadd61f03ba243967e77371af45e5db4437e6ff84"
+  },
+  "00_原始完整FD/结果/status.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/status.json",
+    "sha256": "73e334aa3baed020f03591a6916a1719a046e25e10a248ec655f5ac1b0a90146"
+  },
+  "00_原始完整FD/结果/test_best.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/test_best.json",
+    "sha256": "37388ddaaa50e73f6c3b56908c941a92df42fbadb42db52ce69108e146a4b852"
+  },
+  "00_原始完整FD/结果/test_best.txt": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/test_best.txt",
+    "sha256": "75f0e47bfe720cc7b1943c38acaeed44d4ba3ed45dea26c4a9f3e96acc1c26bd"
+  },
+  "00_原始完整FD/结果/train.jsonl": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/train.jsonl",
+    "sha256": "2bdf260bf1fab62423a3c9d1f20b21dc897eb2cb46395320199ac6ec71a09fcb"
+  },
+  "00_原始完整FD/结果/validation-10000.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/validation-10000.json",
+    "sha256": "6e99aae5d02845579f90f546f8989d2b2f2ccfa758771b052ee678f88ef476a8"
+  },
+  "00_原始完整FD/结果/validation-15000.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/validation-15000.json",
+    "sha256": "6d75466ce04a1302a6800954c6e2481738b97eef105b0298be5f00090dc7f018"
+  },
+  "00_原始完整FD/结果/validation-20000.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/validation-20000.json",
+    "sha256": "b1c21d70268c0cf72a2dfa3107f6acf5701f593b83e275432fa0b57a78519c51"
+  },
+  "00_原始完整FD/结果/validation-25000.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/validation-25000.json",
+    "sha256": "4fb35cc122a293ce4921e0f6907f2060001ba527e0368c78e93a388af7168d30"
+  },
+  "00_原始完整FD/结果/validation-30000.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/validation-30000.json",
+    "sha256": "15c2c3bb1c9df7c490ead22eb9eb52f5daf31ed5dfcb1e6da6a26ba6c6b97382"
+  },
+  "00_原始完整FD/结果/validation-35000.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/validation-35000.json",
+    "sha256": "cc5c893001d82b942562d0b0f0bfc4d468535605a83f10b6a071bbb30810bfdc"
+  },
+  "00_原始完整FD/结果/validation-5000.json": {
+    "original": "runs/fd_simlpe_h36m/full_seed888/validation-5000.json",
+    "sha256": "cfbb89c64c8e4a2c43a1b17092b6b3160cdebdd136b1442eb90697515183f0fc"
+  },
+  "01_中断批次/trials/extend50k/结果/best.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/best.json",
+    "sha256": "9dd185714f788481ab526a9378cbeb7c656834c98a3cc73ab48235ea60238de0"
+  },
+  "01_中断批次/trials/extend50k/结果/config.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/config.json",
+    "sha256": "9554ee8debbdc0e5423270c6c856df7b1ad5eac771d739a672932931d0841043"
+  },
+  "01_中断批次/trials/extend50k/结果/environment.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/environment.json",
+    "sha256": "794acc986d11dbcae1e934cdadd61f03ba243967e77371af45e5db4437e6ff84"
+  },
+  "01_中断批次/trials/extend50k/结果/train.jsonl": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/train.jsonl",
+    "sha256": "8314c84a457a28f3deb9c2883d6c8e6e900cad5a8a4108a6057ceba97e7a1bf0"
+  },
+  "01_中断批次/trials/extend50k/结果/validation-35000.json": {
+    "original": "experiments/fd_validation_20261027_090624/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-35000.json",
+    "sha256": "cc5c893001d82b942562d0b0f0bfc4d468535605a83f10b6a071bbb30810bfdc"
+  },
+  "02_恢复批次/trials/extend50k/结果/best.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/best.json",
+    "sha256": "ed342a2c06d3edbd32245c98c8d23a1bb3027f12cdca91a906b92bbda6c4fd66"
+  },
+  "02_恢复批次/trials/extend50k/结果/config.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/config.json",
+    "sha256": "9554ee8debbdc0e5423270c6c856df7b1ad5eac771d739a672932931d0841043"
+  },
+  "02_恢复批次/trials/extend50k/结果/environment.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/environment.json",
+    "sha256": "794acc986d11dbcae1e934cdadd61f03ba243967e77371af45e5db4437e6ff84"
+  },
+  "02_恢复批次/trials/extend50k/结果/status.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/status.json",
+    "sha256": "7d0de900c3e6498ee892e74cdea8b3c66913eb251e79117cb7620fd0163a4869"
+  },
+  "02_恢复批次/trials/extend50k/结果/test_best.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/test_best.json",
+    "sha256": "7175e7bb72b3cf334efd31b82327e416e8a5e41dca137116f1b08944c06801ca"
+  },
+  "02_恢复批次/trials/extend50k/结果/test_best.txt": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/test_best.txt",
+    "sha256": "4073a26083c106fea5c7451d2a596a2ead59bf9f428012250df4a7138be91958"
+  },
+  "02_恢复批次/trials/extend50k/结果/train.jsonl": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/train.jsonl",
+    "sha256": "325a99b8a3b1f478dbd1839ebad65cb2c9dfb9f7d2b994650d69106360dfb8a5"
+  },
+  "02_恢复批次/trials/extend50k/结果/validation-35000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-35000.json",
+    "sha256": "cc5c893001d82b942562d0b0f0bfc4d468535605a83f10b6a071bbb30810bfdc"
+  },
+  "02_恢复批次/trials/extend50k/结果/validation-40000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-40000.json",
+    "sha256": "4a9d3fb0dc51ac9d9e425aef4b79707e94cc70ca60c303876240a1c63b7c6829"
+  },
+  "02_恢复批次/trials/extend50k/结果/validation-45000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-45000.json",
+    "sha256": "0035b2413414fc1837cf28ac07f58b667bb972a8e43dab9f097463b341e757cc"
+  },
+  "02_恢复批次/trials/extend50k/结果/validation-50000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/extend50k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-50000.json",
+    "sha256": "45916c7970e4ef6b26321ac464524073f19cb720bd2d20f72182197eefe23e7c"
+  },
+  "02_恢复批次/trials/free_control35k/结果/best.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/best.json",
+    "sha256": "2258ed5309c3171ee6c990446422731230ab256b7ee02518b22722615df68fed"
+  },
+  "02_恢复批次/trials/free_control35k/结果/config.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/config.json",
+    "sha256": "40e85a5e08c6a90ea96170559e32b264e0ce2922d5f6f52485b421ad3c42e97d"
+  },
+  "02_恢复批次/trials/free_control35k/结果/environment.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/environment.json",
+    "sha256": "794acc986d11dbcae1e934cdadd61f03ba243967e77371af45e5db4437e6ff84"
+  },
+  "02_恢复批次/trials/free_control35k/结果/status.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/status.json",
+    "sha256": "73e334aa3baed020f03591a6916a1719a046e25e10a248ec655f5ac1b0a90146"
+  },
+  "02_恢复批次/trials/free_control35k/结果/test_best.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/test_best.json",
+    "sha256": "d38e9a73a82e98ee69f18c55013c35a88c44646a59665c731ece81dcb162523b"
+  },
+  "02_恢复批次/trials/free_control35k/结果/test_best.txt": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/test_best.txt",
+    "sha256": "74fd192046a88816ba53f90511f47b77a6318ee6291e2e26783e2b81a9b23273"
+  },
+  "02_恢复批次/trials/free_control35k/结果/train.jsonl": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/train.jsonl",
+    "sha256": "cc9c51b97cd17d7b40fbed8149c928903f0c0dc085e0454c258250ac1d1ff9ee"
+  },
+  "02_恢复批次/trials/free_control35k/结果/validation-10000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-10000.json",
+    "sha256": "ee28a637b991782bf4c7da09906cc9a33b4bd411b184a4a89b8faac7789a5551"
+  },
+  "02_恢复批次/trials/free_control35k/结果/validation-15000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-15000.json",
+    "sha256": "025a9b84062dfead41ad02701b6d426b9d08e5d8132368695db0c074bd56f96b"
+  },
+  "02_恢复批次/trials/free_control35k/结果/validation-20000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-20000.json",
+    "sha256": "481d9d5c79fb367059e22e0d8a1340af1da5740c69783f176acc00e147664f83"
+  },
+  "02_恢复批次/trials/free_control35k/结果/validation-25000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-25000.json",
+    "sha256": "184f89cea2f0d999c73ba1a88dbf46a0d066197d8af7adaa2a671993d8d448c4"
+  },
+  "02_恢复批次/trials/free_control35k/结果/validation-30000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-30000.json",
+    "sha256": "ac33e72cda192e60df4212af4b617cd58d77ed8419514d4fbe771bcf8335a9dd"
+  },
+  "02_恢复批次/trials/free_control35k/结果/validation-35000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-35000.json",
+    "sha256": "226c983c5f708a38d7549da3650722175d42c19f5eaa64e91d606bc3472fde0c"
+  },
+  "02_恢复批次/trials/free_control35k/结果/validation-5000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/free_control35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-5000.json",
+    "sha256": "be9885ac9f46f40782d5e0c0d8761ba79e3419cd31f69e2b079256c8d8ec0ecd"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/best.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/best.json",
+    "sha256": "13eefb23c19d4f07aa537bad1b2ca66fa3822078d79f2b40fa9f07ce8e2f4ea0"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/config.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/config.json",
+    "sha256": "579a5c1966ed2760cfd6aef1d6cbe02c0e59e71196788c7b7d93ff4c343028bd"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/environment.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/environment.json",
+    "sha256": "db1e3db9bd86d9c57fc40a0def7adb951a3c562602d60b4b6b798bf7fa02f473"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/status.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/status.json",
+    "sha256": "73e334aa3baed020f03591a6916a1719a046e25e10a248ec655f5ac1b0a90146"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/test_best.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/test_best.json",
+    "sha256": "256468ea650d67181537b9b3795f7c936b22c304cb92fc1687897fde3d4cc42f"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/test_best.txt": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/test_best.txt",
+    "sha256": "9726cf08d234123be264b4b7ca79e1e786d84b1c54d6a645a5b17f2bad049863"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/train.jsonl": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/train.jsonl",
+    "sha256": "0a76c6ec5bde03fbecb85beeb628a48f6ebb3d288d80a345572a39a006048c28"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/validation-10000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-10000.json",
+    "sha256": "29076fb6a84e4b0112df05553fd4f8f1e509a30927950da25dbb5ebbc70a78ea"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/validation-15000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-15000.json",
+    "sha256": "f4f196cd80ebf143e87c9d3ab1c9471d64d86869f11fa7c6d3fb6d20d8a646cf"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/validation-20000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-20000.json",
+    "sha256": "75d34d837bfbf61dbd3f8b6bdbeed158e5670a706f68c352362ce6255fa29eb2"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/validation-25000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-25000.json",
+    "sha256": "fea37a22b61508096635acda58e304dc2330c2b11e87b2203315fd3955809cc7"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/validation-30000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-30000.json",
+    "sha256": "b3f61863a5de699ce21c077627431ff3ccc428fca2d44738ad9964e760bf32bb"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/validation-35000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-35000.json",
+    "sha256": "d4b6573ef88590384180693f89fde8d88253f24fe22c0b825c50312644556dfb"
+  },
+  "02_恢复批次/trials/omega_history35k/结果/validation-5000.json": {
+    "original": "experiments/fd_validation_20261027_recovery01/trials/omega_history35k/workspace/runs/fd_simlpe_h36m/full_seed888/validation-5000.json",
+    "sha256": "cdffbf91c6412d7dc9f29f77938e31a6bbb22d17dec3bab3ccd8da947c2525a7"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/best.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/best.json",
+    "sha256": "cdb9e9e89de15bc5b3f1fa4c1909e60879499f92a3597bfe303c30523b6d3d66"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/config.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/config.json",
+    "sha256": "1aaad5dec00facf7a447054e871a86b195709d342d62d9b8d2610100dc9deea4"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/environment.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/environment.json",
+    "sha256": "25cebe8661a4d00634cb71962660c3491a33fd17e00c2c2f648144ae75b1aae9"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/status.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/status.json",
+    "sha256": "73e334aa3baed020f03591a6916a1719a046e25e10a248ec655f5ac1b0a90146"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/test_best.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/test_best.json",
+    "sha256": "396d4058606dfc950e91ed2864136da4b2e43b275d383eb3d30c2b9cf01dca7c"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/test_best.txt": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/test_best.txt",
+    "sha256": "9ad6a129b56ef973ae3ba31f00c7190c85e9e21c71012f9ce1c0a0a70e4eae1a"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/train.jsonl": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/train.jsonl",
+    "sha256": "9d2d2e3074fc130b2aa055504b8744e56de7f14e3ae1a0fb01c774a1e04f4588"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/validation-10000.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/validation-10000.json",
+    "sha256": "58eeff7687d2f173c10fd9d68abd6fc7ca1a19077c59b4c9ba0012c3b7403eb5"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/validation-15000.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/validation-15000.json",
+    "sha256": "3208785e87a4e6ad0b3eda7df1a918bf94132c0c97ea37979a1a18c5282f1dbe"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/validation-20000.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/validation-20000.json",
+    "sha256": "e52db674de574f39bbd94eb1d7adc80b54b5c0eeb9970be67d8ac46f78059837"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/validation-25000.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/validation-25000.json",
+    "sha256": "180b8938b27385555abe2459edb0833f107e0327ad2788cb932734576aaee24b"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/validation-30000.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/validation-30000.json",
+    "sha256": "f21ed59df1574e758bef66d11b82e380039cbad8d127b2b12cb95d1651593dfa"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/validation-35000.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/validation-35000.json",
+    "sha256": "897c4e96419f5e204954e7b478bb39c5dfe71a7c8cc89cf271439184036922da"
+  },
+  "03_角速度残差/trials/velocity_residual35k/结果/validation-5000.json": {
+    "original": "experiments/fd_diagnosis_20261029_v2/trials/velocity_residual35k/workspace/runs/velocity_residual35k/validation-5000.json",
+    "sha256": "7ebfbe6253b54641fa55ad4dea1ae5c2ddcdbb9f26746231a9d0e2d7813b171c"
+  },
+  "04_方向监督/trials/direction35k/结果/best.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/best.json",
+    "sha256": "c099fc73c07a03f62b87db64f411dde905e39aaddfaab10ac21d1ed3eb142d59"
+  },
+  "04_方向监督/trials/direction35k/结果/config.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/config.json",
+    "sha256": "34937e75ff34004ccbb7296c5b8d76c1addcb96c43814c8a333fc73d24a85216"
+  },
+  "04_方向监督/trials/direction35k/结果/environment.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/environment.json",
+    "sha256": "cb33b20c9a5933861b3b02203614e995e0ede65bf9651f1e0d2b2fb5eb18a282"
+  },
+  "04_方向监督/trials/direction35k/结果/status.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/status.json",
+    "sha256": "73e334aa3baed020f03591a6916a1719a046e25e10a248ec655f5ac1b0a90146"
+  },
+  "04_方向监督/trials/direction35k/结果/test_best.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/test_best.json",
+    "sha256": "132886cb19c37137ec0b78e58356806a37f9338bb718752b4c75a06c8e490184"
+  },
+  "04_方向监督/trials/direction35k/结果/test_best.txt": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/test_best.txt",
+    "sha256": "f2faeff11853270ceb4efaee6434ef1e4693dbff443cbd35aaec693d43063a83"
+  },
+  "04_方向监督/trials/direction35k/结果/train.jsonl": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/train.jsonl",
+    "sha256": "c40942e378f773ddebd5ffa56a31a076239b78a5a01998b4c6a2c3fd295ff2e4"
+  },
+  "04_方向监督/trials/direction35k/结果/validation-10000.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/validation-10000.json",
+    "sha256": "abac78e017a0c3245369a7afcad2cae3cf2b4b7cfa6e008b21f6c7b9088f3930"
+  },
+  "04_方向监督/trials/direction35k/结果/validation-15000.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/validation-15000.json",
+    "sha256": "3bdbc6fa9b7462a08fe1ab79aa7774b508499d4404037c3400cbe610d5acbfe4"
+  },
+  "04_方向监督/trials/direction35k/结果/validation-20000.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/validation-20000.json",
+    "sha256": "7652e67fc0f78a24c0f05d1faeae8715784c2f972fd84ff4fc75e05470ac54c0"
+  },
+  "04_方向监督/trials/direction35k/结果/validation-25000.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/validation-25000.json",
+    "sha256": "55dd20542711d1be33bffd5db204551142bb69f2dd91726da08bfd1f23cae083"
+  },
+  "04_方向监督/trials/direction35k/结果/validation-30000.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/validation-30000.json",
+    "sha256": "bb032009f74555969440dc7812cf41e01803c2b79e4761e4ac643ae6d7414704"
+  },
+  "04_方向监督/trials/direction35k/结果/validation-35000.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/validation-35000.json",
+    "sha256": "3864b9a6869ad75e78e5041e35fbf8ef3213d7302e7b6f95c8a3153a07e46b9c"
+  },
+  "04_方向监督/trials/direction35k/结果/validation-5000.json": {
+    "original": "experiments/fd_direction_20261102/trials/direction35k/workspace/runs/direction35k/validation-5000.json",
+    "sha256": "633861a9ebdbc7ec13c74ad73fdb52be20bc70f4b792f493f7841cc703067a9a"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/best.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/best.json",
+    "sha256": "522df1a3c5b8b4d5f701c04dc59d086ab1dcc89683daf0eb28ee7dc6c6576e38"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/config.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/config.json",
+    "sha256": "ca70643ed5f4a0891b3b8198fd0ded05bb6f56db393f66f9e502578913688925"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/environment.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/environment.json",
+    "sha256": "76f2c974754faec1b982213799a6f5d1cfd056d0cc9334818ed433512fa3c5f2"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/status.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/status.json",
+    "sha256": "73e334aa3baed020f03591a6916a1719a046e25e10a248ec655f5ac1b0a90146"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/test_best.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/test_best.json",
+    "sha256": "cd70549474c04a17b3c26d49e22618dac5deabcbf5d6093fc03755bb4bab0536"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/test_best.txt": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/test_best.txt",
+    "sha256": "c4c09712119894cfc7437a708c08f5f8dca18afd2bfb88ef9d8999bc2a185998"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/train.jsonl": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/train.jsonl",
+    "sha256": "a709d55eaff0ef09c01fbfd57cf6b980ec91a1120adac52c3be69bb720d81caa"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/validation-10000.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/validation-10000.json",
+    "sha256": "0b33dccdd2e56be67961fc26e560b4e431545321a0ca6c65f5989e8f2e43070d"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/validation-15000.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/validation-15000.json",
+    "sha256": "9c2e39e3445ffbd043be95034eb230c8cb9562a3289c4a063504239ff72c236c"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/validation-20000.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/validation-20000.json",
+    "sha256": "8c65448a572213e95c4bc10f9149a04b9281ba7a456b986150dc4c59952b1aa3"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/validation-25000.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/validation-25000.json",
+    "sha256": "8ef3a7088ec5bef035f348372b88bb9f3f67e2eabc2a00dde3b7657a9ba40b80"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/validation-30000.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/validation-30000.json",
+    "sha256": "1e08c156a9f70f7d120945e0446e85b1a5e31ea99ae925ee80774a6c7ba86066"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/validation-35000.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/validation-35000.json",
+    "sha256": "72fb12baabd2c590dc36353cb6d3fb84a02b92e350d80bd609dc5a880747abe9"
+  },
+  "05_骨链对照/trials/chain_control35k/结果/validation-5000.json": {
+    "original": "experiments/fd_chain_20261103/trials/chain_control35k/workspace/runs/chain_control35k/validation-5000.json",
+    "sha256": "ac1d5a1bf3c4792920370fb7c59c30c1cc1d4ff1b184f6362c594f76dba03d8e"
+  },
+  "05_骨链对照/trials/full_control35k/结果/best.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/best.json",
+    "sha256": "4722283580c544d04ecb70a9f8f9f91d5f22ecb4c710c30f7a86edfcb06cae5f"
+  },
+  "05_骨链对照/trials/full_control35k/结果/config.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/config.json",
+    "sha256": "2ba6f0829d9dced620d4d2539ba9ea50db2665c64ef2ce4398fb2e49573c4d16"
+  },
+  "05_骨链对照/trials/full_control35k/结果/environment.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/environment.json",
+    "sha256": "3da5cfe1501d35e7a776b69a6eecd7be0919e544bfcef6a95fd6eb7236d353c7"
+  },
+  "05_骨链对照/trials/full_control35k/结果/status.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/status.json",
+    "sha256": "73e334aa3baed020f03591a6916a1719a046e25e10a248ec655f5ac1b0a90146"
+  },
+  "05_骨链对照/trials/full_control35k/结果/test_best.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/test_best.json",
+    "sha256": "9c9d02d2289bf2259305b2bd924775678dc1f831f16cd3265cdb7de30305e129"
+  },
+  "05_骨链对照/trials/full_control35k/结果/test_best.txt": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/test_best.txt",
+    "sha256": "826308e573844fa3c160f7f825cefa133f0f4959918daecb16316fe0a8076f0d"
+  },
+  "05_骨链对照/trials/full_control35k/结果/train.jsonl": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/train.jsonl",
+    "sha256": "0a1a98651c88950d1a50bd697046ae16d2deaf3a8f98c1cd2c9d3b2bd09de9f3"
+  },
+  "05_骨链对照/trials/full_control35k/结果/validation-10000.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/validation-10000.json",
+    "sha256": "533cea2d8ac4a98a8040e75cda1c6ac3762a66850a596db848874b61463e7793"
+  },
+  "05_骨链对照/trials/full_control35k/结果/validation-15000.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/validation-15000.json",
+    "sha256": "60c1049f7ec5cb4ee57c8af777e096293662d49ab45848ce912551e0f789faa2"
+  },
+  "05_骨链对照/trials/full_control35k/结果/validation-20000.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/validation-20000.json",
+    "sha256": "d42e134b5da65d5ad5466a3339f273d5b7e7acac5ffdfdc584c61a53fa85649f"
+  },
+  "05_骨链对照/trials/full_control35k/结果/validation-25000.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/validation-25000.json",
+    "sha256": "3e213e8c7ff8b9ec30055149efb399085ed86f9194e41f01936a81c5bf1008c4"
+  },
+  "05_骨链对照/trials/full_control35k/结果/validation-30000.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/validation-30000.json",
+    "sha256": "3823f6c1cf1515c8d77611ca60d4636c84c2eb3b27a9704831a32b1dcf8ee68d"
+  },
+  "05_骨链对照/trials/full_control35k/结果/validation-35000.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/validation-35000.json",
+    "sha256": "c7bc0a51a0a60c7424b48e8f31882a04b19e482c947e858516760951fa3f6deb"
+  },
+  "05_骨链对照/trials/full_control35k/结果/validation-5000.json": {
+    "original": "experiments/fd_chain_20261103/trials/full_control35k/workspace/runs/full_control35k/validation-5000.json",
+    "sha256": "1c0f9cf239227358b989a2c389e374e85f0e8fd9f3ba92b16bd13a9ff0103cff"
+  }
+}

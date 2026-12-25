@@ -1,0 +1,43 @@
+{
+  "status": "CANDIDATES_ONLY_NOT_EXECUTED",
+  "experiments": [
+    "baseline_seed888",
+    "geometry_seed888",
+    "lie_seed888",
+    "free_control_seed888",
+    "damping_seed888",
+    "potential_seed888",
+    "full_seed888",
+    "baseline_direct25_seed888",
+    "full_direct25_seed888",
+    "baseline_seed304",
+    "geometry_seed304",
+    "lie_seed304",
+    "free_control_seed304",
+    "damping_seed304",
+    "potential_seed304",
+    "full_seed304",
+    "baseline_direct25_seed304",
+    "full_direct25_seed304",
+    "baseline_seed2026",
+    "geometry_seed2026",
+    "lie_seed2026",
+    "free_control_seed2026",
+    "damping_seed2026",
+    "potential_seed2026",
+    "full_seed2026",
+    "baseline_direct25_seed2026",
+    "full_direct25_seed2026",
+    "full_control0_seed888",
+    "full_smooth0_seed888",
+    "full_control1e-07_seed888",
+    "full_smooth1e-07_seed888",
+    "full_control1e-05_seed888",
+    "full_smooth1e-05_seed888"
+  ],
+  "selection": "S11 validation; freeze choices before S5 testing",
+  "initial_pair": [
+    "baseline_seed888",
+    "full_seed888"
+  ]
+}

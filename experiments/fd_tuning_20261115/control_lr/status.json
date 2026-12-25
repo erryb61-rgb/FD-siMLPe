@@ -1,0 +1,23 @@
+{
+  "stage": "control_lr_complete_review_required",
+  "pid": 40908,
+  "time": "2026-11-17T19:13:26.418718+08:00",
+  "screening": [
+    {
+      "experiment": "C2x",
+      "s11_15k": 56.57874011471383,
+      "baseline_15k": 56.569896423573184,
+      "gain": -0.008843691140647536,
+      "eligible": false
+    },
+    {
+      "experiment": "C4x",
+      "s11_15k": 57.24024774234276,
+      "baseline_15k": 56.569896423573184,
+      "gain": -0.6703513187695762,
+      "eligible": false
+    }
+  ],
+  "decisions": [],
+  "final_stage_report_complete": false
+}

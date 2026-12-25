@@ -1,0 +1,70 @@
+--- original/lib/models/fd_simlpe.py
++++ velocity_residual/lib/models/fd_simlpe.py
+@@ -6,9 +6,9 @@
+ from lib.geometry.skeleton import h36m_skeleton
+ from lib.geometry.motion_codec import GeometryMotionEncoder
+ from lib.geometry.so3 import exp_so3
+-from lib.models.fd_dynamics import integrate
++from lib.models.fd_dynamics import integrate, integrate_velocity_residual
+ 
+-MODES = ('baseline', 'geometry', 'lie', 'constant', 'free_control', 'damping', 'potential', 'full')
++MODES = ('baseline', 'geometry', 'lie', 'constant', 'free_control', 'damping', 'potential', 'full', 'velocity_residual')
+ 
+ 
+ def dct_matrix(n):
+@@ -88,7 +88,7 @@
+             dim_out = 66 if self.mode == 'baseline' else 3*self.k+3*self.r
+             self.backbone = ControlSiMLPe(dim_in, config['hidden_dim'], dim_out,
+                                          config['input_length'], config['num_layers'])
+-        if self.mode in ('free_control', 'damping', 'potential', 'full'):
++        if self.mode in ('free_control', 'damping', 'potential', 'full', 'velocity_residual'):
+             # Same parameter budget in all four dynamics ablations.
+             self.dynamics_head = HistoryDynamicsHead(self.skeleton)
+ 
+@@ -117,13 +117,16 @@
+         c = torch.zeros_like(k)
+         if hasattr(self, 'dynamics_head'):
+             d, k, c = self.dynamics_head(encoded)
+-            if self.mode in ('free_control', 'potential'):
++            if self.mode in ('free_control', 'potential', 'velocity_residual'):
+                 d = d*0
+-            if self.mode in ('free_control', 'damping'):
++            if self.mode in ('free_control', 'damping', 'velocity_residual'):
+                 k = k*0
+         if self.mode == 'geometry':
+             u = F.normalize(u0[:, None]+controls, dim=-1, eps=1e-7)*mask[:, None, :, None]
+             dynamics = {'u': u}
++        elif self.mode == 'velocity_residual':
++            dynamics = integrate_velocity_residual(u0, w0, controls, self.dt, mask)
++            u = dynamics['u']
+         elif self.mode == 'lie':
+             # Direct angular increments (radians), not acceleration or angular velocity.
+             states, state = [], u0
+--- original/lib/models/fd_dynamics.py
++++ velocity_residual/lib/models/fd_dynamics.py
+@@ -58,3 +58,25 @@
+                 damping_power=torch.stack(losses, 1), unit_error=torch.stack(unit_errors).amax(),
+                 horizontal_error=torch.stack(horizontal_errors).amax(),
+                 projected_control=torch.stack(projected, 1), removed_control=torch.stack(removed, 1))
++
++
++def integrate_velocity_residual(u, omega0, residuals, dt=.04, mask=None):
++    """Residual angular VELOCITY (rad/s), relative to fixed observed omega0.
++
++    No acceleration recurrence, damping or potential. Retain unit directions
++    and tangent angular velocities. This is a diagnostic kinematic variant.
++    """
++    if dt <= 0:
++        raise ValueError('dt must be positive')
++    if mask is None:
++        mask = torch.ones_like(u[..., 0], dtype=torch.bool)
++    u = u * mask[..., None]
++    states, speeds = [], []
++    for residual in residuals.unbind(1):
++        omega = tangent(omega0 + residual, u) * mask[..., None]
++        u = (exp_so3(dt * omega) @ u[..., None]).squeeze(-1)
++        u = u / u.norm(dim=-1, keepdim=True).clamp_min(1e-7)
++        u = u * mask[..., None]
++        states.append(u)
++        speeds.append(tangent(omega, u) * mask[..., None])
++    return dict(u=torch.stack(states, 1), omega=torch.stack(speeds, 1))

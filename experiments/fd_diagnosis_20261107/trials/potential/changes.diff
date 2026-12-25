@@ -1,0 +1,12 @@
+--- original/train.py
++++ trial/train.py
+@@ -81,6 +81,9 @@
+                 for key, value in parts.items():
+                     totals[key] = totals.get(key, 0.)+float(value.detach())/accum
+             grad = torch.nn.utils.clip_grad_norm_(model.parameters(), float('inf'), error_if_nonfinite=True)
++            if iteration == 1 or iteration % 500 == 0:
++                from diagnosis_stats import record
++                record(output, model, result, history, totals, iteration)
+             optimizer.step()
+             if iteration == 1 or iteration % config['print_every'] == 0:
+                 row = dict(iteration=iteration, lr=lr, losses=totals, gradient_norm=float(grad), elapsed_seconds=time.perf_counter()-total_seconds)

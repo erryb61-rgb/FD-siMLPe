@@ -1,0 +1,40 @@
+[
+  {
+    "path": "runs/tune_20261122/t3_e4_seed2026/train.jsonl",
+    "samples": 351,
+    "peak_iteration": 200,
+    "peak_gradient": 34.4429931640625,
+    "early_peak_iteration": 200,
+    "early_peak_gradient": 34.4429931640625,
+    "first_loss": 0.07892313692718744,
+    "last_loss": 0.042611591052263975
+  },
+  {
+    "path": "runs/tune_20261122/t3_e4_seed304/train.jsonl",
+    "samples": 351,
+    "peak_iteration": 100,
+    "peak_gradient": 18.92456817626953,
+    "early_peak_iteration": 100,
+    "early_peak_gradient": 18.92456817626953,
+    "first_loss": 0.08227957133203745,
+    "last_loss": 0.0404139356687665
+  },
+  {
+    "path": "runs/tune_20261122/t3_e8_seed304/train.jsonl",
+    "samples": 351,
+    "peak_iteration": 100,
+    "peak_gradient": 21.161317825317383,
+    "early_peak_iteration": 100,
+    "early_peak_gradient": 21.161317825317383,
+    "first_loss": 0.0815264075063169,
+    "last_loss": 0.043577759992331266
+  },
+  {
+    "path": "runs/lie_plus/full_seed304/train.jsonl",
+    "samples": 351,
+    "peak_iteration": 1300,
+    "peak_gradient": 12.01046085357666,
+    "first_loss": 0.08195746317505836,
+    "last_loss": 0.03641032660380006
+  }
+]

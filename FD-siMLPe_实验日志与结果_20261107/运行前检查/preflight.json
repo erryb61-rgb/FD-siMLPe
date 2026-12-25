@@ -1,0 +1,224 @@
+{
+  "status": "preflight_only_not_trained",
+  "python": "3.10.21",
+  "torch": "2.12.0.dev20260408+cu128",
+  "actual_data_dir": "D:\\siMLPe1\\data\\h3.6m",
+  "required_files_verified": 210,
+  "splits": {
+    "train": [
+      "S1",
+      "S6",
+      "S7",
+      "S8",
+      "S9"
+    ],
+    "validation": [
+      "S11"
+    ],
+    "test": [
+      "S5"
+    ]
+  },
+  "input_native_indices": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    21,
+    22,
+    25,
+    26,
+    27,
+    29,
+    30
+  ],
+  "forest_roots_native": [
+    2,
+    7,
+    12,
+    17,
+    25
+  ],
+  "native_edges": [
+    [
+      2,
+      3
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      25,
+      26
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      18,
+      19
+    ],
+    [
+      26,
+      27
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      19,
+      21
+    ],
+    [
+      19,
+      22
+    ],
+    [
+      27,
+      29
+    ],
+    [
+      27,
+      30
+    ]
+  ],
+  "zero_offset_aliases": [
+    [
+      20,
+      19
+    ],
+    [
+      28,
+      27
+    ]
+  ],
+  "K": 17,
+  "R": 5,
+  "E": 14,
+  "history_reconstruction_mm": 3.169399860780686e-05,
+  "invalid_edge_fraction": 0.0,
+  "ambiguous_increment_fraction": 0.0,
+  "feature_dim": 117,
+  "modes": {
+    "baseline": {
+      "parameters": 137580
+    },
+    "geometry": {
+      "parameters": 140946
+    },
+    "lie": {
+      "parameters": 140946
+    },
+    "constant": {
+      "parameters": 0
+    },
+    "free_control": {
+      "parameters": 144991
+    },
+    "damping": {
+      "parameters": 144991
+    },
+    "potential": {
+      "parameters": 144991
+    },
+    "full": {
+      "parameters": 144991
+    }
+  },
+  "devices": {
+    "cpu": {
+      "batch_size": 2,
+      "accumulation_steps": 8,
+      "output_shape": [
+        2,
+        10,
+        22,
+        3
+      ],
+      "rollout_shape": [
+        2,
+        25,
+        22,
+        3
+      ],
+      "seconds": 0.2676071999594569,
+      "peak_allocated_mb": null,
+      "initial_loss": 0.14297613501548767,
+      "initial_damping": 0.09998112171888351,
+      "initial_kappa": 0.1000715121626854,
+      "grad_norm_d": 0.0008194958209060133,
+      "grad_norm_kappa": 0.00014744602958671749,
+      "grad_norm_preferred": 0.00047542271204292774,
+      "grad_norm_control": 0.017180494964122772,
+      "unit_error": 1.1920928955078125e-07,
+      "horizontal_error": 2.384185791015625e-07
+    },
+    "cuda": {
+      "batch_size": 32,
+      "accumulation_steps": 8,
+      "output_shape": [
+        32,
+        10,
+        22,
+        3
+      ],
+      "rollout_shape": [
+        32,
+        25,
+        22,
+        3
+      ],
+      "seconds": 1.2373708999948576,
+      "peak_allocated_mb": 150.1337890625,
+      "initial_loss": 0.17195340991020203,
+      "initial_damping": 0.09996242076158524,
+      "initial_kappa": 0.1000816747546196,
+      "grad_norm_d": 0.001596030779182911,
+      "grad_norm_kappa": 0.00010541100346017629,
+      "grad_norm_preferred": 0.00037471757968887687,
+      "grad_norm_control": 0.005532602779567242,
+      "unit_error": 1.7881393432617188e-07,
+      "horizontal_error": 8.940696716308594e-07,
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "cpu_gpu_max_abs_xyz_m": 3.129243850708008e-07
+    }
+  }
+}

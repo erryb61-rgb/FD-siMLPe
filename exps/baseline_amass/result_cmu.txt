@@ -1,0 +1,9 @@
+CMU_test Evaluation Results (siMLPe)
+Model: log/snapshot/model-iter-60000.pth
+Train iters: 60000 | joints: 25 | dim: 75 | batch_size: 64
+
+Time (ms):     80      160      320      400      560      720      880     1000
+MPJPE (mm):  11.578   26.894   58.376   71.601   91.270  104.260  112.913  117.676
+
+Raw:
+[11.578491, 26.894021, 58.376304, 71.600629, 91.269532, 104.260197, 112.91343, 117.675712]

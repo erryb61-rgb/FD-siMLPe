@@ -1,0 +1,5 @@
+{
+  "checkpoint": "model-iter-35000.pth",
+  "iteration": 35000,
+  "validation_mean_mm": 54.54313218846801
+}
