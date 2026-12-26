@@ -2,9 +2,32 @@
 
 六组训练继续运行，训练完成后再更新最终版。未改配置、进程或 35,000 步训练计划。
 
+## 17:13 复查 · R2_2026 第 15,000 步
+
+**本次 S5 前四时点平均为 35.504506 mm，比上一版 C2 增加 0.486574 mm。** [R2 原始 JSON](final_test_backup_2026-12-26_R2_2026_step15000.json)
+
+截至本轮，六组都已保存第 15,000 步权重。R1、R2、R3 的 S11 八时点平均分别为 55.657300、55.294623、56.020190 mm。R2_2026 第 15,000 步 S11 为 55.294623236787935 mm，优于上一版 C2 的 55.49056548230292 mm，降低 0.195942 mm，故触发补测。S11 与 S5 短时指标变化方向相反，仍按 S11 选模，未依据 S5 调参或回选。
+
+| S5 MPJPE（mm） | 80 ms | 160 ms | 320 ms | 400 ms | 四时点平均 |
+|---|---:|---:|---:|---:|---:|
+| C2_2026 · 15000 | 9.811792 | 22.348054 | 48.120941 | 59.790943 | 35.017932 |
+| R2_2026 · 15000 | 10.035713 | 22.703790 | 48.783129 | 60.495392 | 35.504506 |
+
+seed 2026，权重 `anchor_lab/runs/R2_2026/model-iter-15000.pth`，使用权重内嵌的 [R2 配置](runs/R2_2026/config.json)。Human3.6M 训练 S1、S6、S7、S8、S9，验证 S11，测试 S5。15 个动作各 256 个样本，mean 聚合、legacy32_fill、单帧 MPJPE、动作等权平均。以下单线程 CPU 命令在仓库根目录执行。
+
+~~~powershell
+$env:PYTHONPATH=(Resolve-Path .runtime_fd).Path
+$env:OMP_NUM_THREADS='1'
+$env:MKL_NUM_THREADS='1'
+$env:CUBLAS_WORKSPACE_CONFIG=':4096:8'
+$env:OPENBLAS_NUM_THREADS='1'
+Set-Location anchor_lab
+E:/miniconda/envs/pdanet/python.exe -X faulthandler -u -B exps/fd_simlpe_h36m/test.py --model-pth runs/R2_2026/model-iter-15000.pth --split test --data-root ../data --device cpu --output final_test_backup_2026-12-26_R2_2026_step15000.json
+~~~
+
 ## 16:13 复查 · C2_2026 第 15,000 步
 
-**最新 S5 前四时点平均为 35.017932 mm，较初版降低 0.966787 mm。** [本次原始 JSON](final_test_backup_2026-12-26_C2_2026_step15000.json)
+**该版 S5 前四时点平均为 35.017932 mm，较初版降低 0.966787 mm。** [本次原始 JSON](final_test_backup_2026-12-26_C2_2026_step15000.json)
 
 本轮新增的 S11 八时点均值为 C1 56.567898、C2 55.490565、D 55.729379 mm。六组可用权重中，C2_2026 第 15,000 步的 S11 为 55.49056548230292 mm，比原 D_2026 第 10,000 步的 56.73900428097307 mm 降低 1.248439 mm，因此按相同协议补测。S5 未参与选择。
 
