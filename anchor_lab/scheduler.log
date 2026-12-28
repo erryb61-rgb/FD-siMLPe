@@ -20,3 +20,15 @@ S5 R3_2026 65.13138886232724
 train R4_2026 cuda:0
 train C4_2026 cuda:0
 train C3_2026 cuda:0
+All training completed. Starting S5.
+S5S5S5   C4_2026 cuda:0
+R4_2026 C3_2026cuda:0
+ cuda:0
+S5 C3_2026 65.51898105778285
+S5 C4_2026 65.342497805473
+S5 R4_2026 64.98844149882498
+S11 winner R4 53.66843393558326
+traintrain train trainR4_304 D_304  D_888 R4_888cuda:0 cuda:0 cuda:0cuda:0
+
+
+

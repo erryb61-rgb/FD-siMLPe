@@ -1,0 +1,2 @@
+{"iteration": 1, "lr": 0.0003, "losses": {"xyz": 0.06762428628280759, "velocity": 0.01683618884999305, "branch_wta": 0.1352477464824915, "total": 0.09798524901270866, "fusion_weight": 0.5}, "gradient_norm": 0.02813524752855301, "elapsed_seconds": 3.477366399951279}
+{"iteration": 100, "lr": 0.0003, "losses": {"xyz": 0.06692468281835318, "velocity": 0.020605239318683743, "branch_wta": 0.1709305513650179, "total": 0.1046229787170887, "fusion_weight": 0.49702730774879456}, "gradient_norm": 7.59268856048584, "elapsed_seconds": 297.32758539984934}
