@@ -1,5 +1,5 @@
 {
-  "checkpoint": "model-iter-20000.pth",
-  "iteration": 20000,
-  "validation_mean_mm": 55.557625928903384
+  "checkpoint": "model-iter-25000.pth",
+  "iteration": 25000,
+  "validation_mean_mm": 55.24378733110304
 }
