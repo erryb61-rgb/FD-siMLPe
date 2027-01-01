@@ -1,0 +1,1 @@
+{"iteration": 1, "lr": 0.0003, "losses": {"xyz": 0.06428320426493883, "velocity": 0.01623406622093171, "branch_wta": 0.1285655153915286, "total": 0.09337382204830647, "root_gamma": 0.0, "b1_variance": 2.362491116365134e-12, "fusion_weight": 0.5}, "gradient_norm": 0.03103715553879738, "elapsed_seconds": 5.5487599996849895}

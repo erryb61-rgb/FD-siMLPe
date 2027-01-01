@@ -14,6 +14,7 @@ def main():
     group.add_argument('--model-pth')
     group.add_argument('--legacy-model-pth', help='Original pure-MLP 48-layer state_dict')
     group.add_argument('--constant', action='store_true')
+    p.add_argument('--raw', action='store_true')
     p.add_argument('--data-root')
     p.add_argument('--bone-reproject', action='store_true')
     p.add_argument('--hypothesis-aggregate', choices=['mean','median'])
@@ -42,7 +43,8 @@ def main():
         cfg['rollout_bone_reproject'] = True
     model = FDSiMLPe(cfg).to(device)
     if checkpoint:
-        model.load_state_dict(checkpoint['model'], strict=True)
+        key = 'ema' if 'ema_decay' in cfg and not args.raw else 'model'
+        model.load_state_dict(checkpoint[key], strict=True)
     elif args.legacy_model_pth:
         state = torch.load(resolve_path(args.legacy_model_pth), map_location='cpu', weights_only=True)
         state = dict(state, dct=model.backbone.dct)
@@ -51,6 +53,8 @@ def main():
     result = evaluate(model, DataLoader(dataset, batch_size=cfg['batch_size'], num_workers=0), device, aggregate=args.aggregate)
     result.update(config=cfg, split=args.split, checkpoint=args.model_pth or args.legacy_model_pth,
                   iteration=checkpoint['iteration'] if checkpoint else None)
+    if checkpoint and 'ema_decay' in cfg:
+        result['weights'] = key
     path = resolve_path(args.output)
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.exists():

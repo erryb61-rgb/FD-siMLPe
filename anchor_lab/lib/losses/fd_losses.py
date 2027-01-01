@@ -10,6 +10,11 @@ def fd_loss(outputs, target, config):
     if 'branch_hypotheses' in outputs:
         pred = outputs['xyz']
         xyz = (pred-target).norm(dim=-1).mean()
+        if 'alpha' in config and config.get('anchor') == 'C2':
+            # C2T1: fused position only, one-based frames, no weight normalization.
+            t = torch.arange(1, pred.size(1)+1, device=pred.device, dtype=pred.dtype)
+            weights = 1 + config['alpha'] * (t / pred.size(1)).square()
+            xyz = ((pred-target).norm(dim=-1).mean(-1)*weights).mean()
         if config.get('rollout_train') and config.get('long_horizon_alpha', 1.0) > 0:
             weights = pred.new_ones(pred.shape[1])
             alpha = config.get('long_horizon_alpha', 1.0)

@@ -101,6 +101,11 @@ def run(config, resume=None):
             saved.parent.mkdir(parents=True, exist_ok=True)
             saved.write_bytes(p.read_bytes())
     model = FDSiMLPe(config).to(device)
+    ema = None
+    raw_best = float('inf')
+    if 'ema_decay' in config:
+        from copy import deepcopy
+        ema = deepcopy(model).requires_grad_(False).eval()
     optimizer = torch.optim.Adam(model.parameters(), lr=config['learning_rate'], weight_decay=config['weight_decay'])
     train = FDH36M(resolve_path(config['data_root']), 'train', config['input_length'], config.get('train_target_length', config['output_length']), config['data_aug'])
     val = FDH36M(resolve_path(config['data_root']), 'validation', config['input_length'], 25)
@@ -112,6 +117,9 @@ def run(config, resume=None):
         optimizer.load_state_dict(checkpoint['optimizer'])
         sampler.load_state_dict(checkpoint['sampler'])
         start, best = checkpoint['iteration'], checkpoint['best_validation']
+        if ema is not None:
+            ema.load_state_dict(checkpoint['ema'])
+            raw_best = checkpoint['raw_best_validation']
         restore_rng(checkpoint['rng'])
     loader = DataLoader(train, batch_sampler=sampler, num_workers=config['num_workers'],
                         generator=torch.Generator().manual_seed(config['seed']+1), pin_memory=device.startswith('cuda'))
@@ -143,6 +151,12 @@ def run(config, resume=None):
                     totals[key] = totals.get(key, 0.)+float(value.detach())/accum
             grad = torch.nn.utils.clip_grad_norm_(model.parameters(), float(config.get('grad_clip', float('inf'))), error_if_nonfinite=True)
             optimizer.step()
+            if ema is not None:
+                # Initialized at step zero. First update follows optimizer step 1.
+                with torch.no_grad():
+                    torch._foreach_lerp_(list(ema.parameters()), list(model.parameters()), 1-config['ema_decay'])
+                    for dest, src in zip(ema.buffers(), model.buffers()):
+                        dest.copy_(src)
             if iteration == 1 or iteration % config['print_every'] == 0:
                 row = dict(iteration=iteration, lr=lr, losses=totals, gradient_norm=float(grad), elapsed_seconds=time.perf_counter()-total_seconds)
                 log.write(json.dumps(row, allow_nan=False)+'\n')
@@ -150,7 +164,18 @@ def run(config, resume=None):
                 print(json.dumps(row, allow_nan=False), flush=True)
             if iteration % config['save_every'] == 0 or iteration == config['iterations']:
                 # Validation only, never select a model using S5 test errors.
-                score = evaluate(model, val_loader, device)
+                score = evaluate(ema if ema is not None else model, val_loader, device)
+                if ema is not None:
+                    state = rng_state()
+                    raw = evaluate(model, val_loader, device)
+                    restore_rng(state)
+                    raw_metric = sum(raw['mpjpe_mm'])/8
+                    raw_improved = raw_metric < raw_best
+                    raw_best = min(raw_best, raw_metric)
+                    write_json(output/f'validation-raw-{iteration}.json', raw)
+                if config.get('anchor') == 'C2' and config.get('prior_decay_tau_init') == 3000:
+                    write_json(output/f'tau-{iteration}.json', {k: p.detach().exp().item()
+                               for k,p in model.named_parameters() if k.endswith('log_prior_tau')})
                 write_json(output/f'validation-{iteration}.json', score)
                 metric = sum(score['mpjpe_mm'])/8
                 improved = metric < best
@@ -158,10 +183,14 @@ def run(config, resume=None):
                 checkpoint = dict(model=model.state_dict(), optimizer=optimizer.state_dict(), config=config,
                                   iteration=iteration, best_validation=best, rng=rng_state(), sampler=sampler.state_dict(),
                                   source_sha256=hashes)
+                if ema is not None:
+                    checkpoint.update(ema=ema.state_dict(), raw_best_validation=raw_best)
                 path = output/f'model-iter-{iteration}.pth'
                 temp = path.with_suffix('.tmp')
                 torch.save(checkpoint, temp)
                 temp.replace(path)
+                if ema is not None and raw_improved:
+                    write_json(output/'best-raw.json', dict(checkpoint=path.name, iteration=iteration, validation_mean_mm=raw_best))
                 if improved:
                     write_json(output/'best.json', dict(checkpoint=path.name, iteration=iteration, validation_mean_mm=best))
                 print(f'SAVED {path.name} validation_mean_mm={metric:.5f}', flush=True)
